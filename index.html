@@ -1,638 +1,2475 @@
 <!DOCTYPE html>
-<html lang="en" data-mode="quick">
+<html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jose Zuniga | Senior Technical Program Manager</title>
-<meta name="description" content="Senior Technical Program Manager with 18+ years in enterprise technology. Cloud transformation, DevOps, SRE, Python and Jira API automation, Agile delivery and AI enablement. Based in Costa Rica.">
-<meta name="author" content="Jose Zuniga">
-<meta property="og:title" content="Jose Zuniga | Senior Technical Program Manager">
-<meta property="og:description" content="Enterprise delivery leader who also writes the code: cloud, DevOps, SRE, automation and AI enablement. 80% less manual reporting, 30% faster MTTR, 3,000+ training hours.">
-<meta property="og:type" content="profile">
-<meta property="og:image" content="Profile.jpeg">
-<meta name="theme-color" content="#07121f">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#071421">
+    <title>Jose Zuniga | AI Workflows, Enablement &amp; Technical Delivery</title>
+    <meta name="description"
+        content="AI workflow automation and technical delivery by Jose Zuniga. Explore TUMzi, Jira analytics, practical enablement and enterprise project experience.">
+    <meta property="og:title" content="Jose Zuniga | AI Workflows, Enablement &amp; Technical Delivery">
+    <meta property="og:type" content="website">
+    <style>
+        :root {
+            --bg: #071421;
+            --panel: #10263d;
+            --panel2: #132f4b;
+            --text: #edf5ff;
+            --muted: #afc3dc;
+            --line: #29405b;
+            --accent: #59ccff;
+            --accent2: #8ba5ff;
+            --mint: #7be0bc;
+            --max: 1180px
+        }
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+        * {
+            box-sizing: border-box
+        }
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Jose Zuniga",
-  "jobTitle": "Senior Technical Program Manager",
-  "email": "mailto:josean.111@gmail.com",
-  "telephone": "+506 8897-5841",
-  "address": { "@type": "PostalAddress", "addressCountry": "CR" },
-  "sameAs": ["https://www.linkedin.com/in/jose-azuniga", "https://github.com/josean111"],
-  "knowsAbout": ["Technical Program Management", "Cloud Transformation", "DevOps", "Site Reliability Engineering", "Python", "Jira API Automation", "Agile Delivery", "AI Enablement"]
-}
-</script>
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 150px
+        }
 
-<style>
-:root{
-  --bg:#07121f; --bg2:#0b1c31; --panel:#0f2238; --panel2:#132a45;
-  --line:rgba(255,255,255,.09); --text:#eef5ff; --muted:#a9b9cf; --soft:#7e91ab;
-  --accent:#4cc2ff; --accent2:#7c8cff; --good:#3ddc97; --warn:#ffcf5c;
-  --radius:18px; --shadow:0 18px 50px rgba(0,0,0,.35);
-  --font:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{
-  font-family:var(--font);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;
-  background:
-    radial-gradient(900px 500px at 85% -10%,rgba(76,194,255,.16),transparent 60%),
-    radial-gradient(700px 500px at -10% 30%,rgba(124,140,255,.13),transparent 60%),
-    linear-gradient(180deg,#07121f,#091a2d 55%,#07121f);
-  background-attachment:fixed;
-}
-a{color:inherit;text-decoration:none}
-img{max-width:100%;display:block}
-ul{list-style:none}
-.wrap{width:min(1120px,92%);margin:0 auto}
-.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#000;padding:8px 14px;border-radius:8px;z-index:1000}
-.skip:focus{left:8px}
-:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Arial, sans-serif
+        }
 
-/* ---------- top bar ---------- */
-.top{position:sticky;top:0;z-index:50;background:rgba(7,18,31,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;gap:18px;height:64px}
-.brand{font-weight:800;letter-spacing:.4px;font-size:18px}
-.brand b{color:var(--accent)}
-.nav{display:flex;gap:4px;margin-left:8px;overflow-x:auto;scrollbar-width:none}
-.nav::-webkit-scrollbar{display:none}
-.nav a{font-size:13px;font-weight:600;color:var(--muted);padding:8px 12px;border-radius:999px;white-space:nowrap;transition:.2s}
-.nav a:hover{color:#fff;background:rgba(255,255,255,.07)}
-.spacer{flex:1}
-.switch{display:flex;background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:999px;padding:4px;gap:2px}
-.switch button{
-  font:inherit;font-size:13px;font-weight:700;border:0;cursor:pointer;color:var(--muted);
-  background:transparent;padding:8px 16px;border-radius:999px;transition:.25s;white-space:nowrap
-}
-.switch button[aria-pressed="true"]{color:#04121f;background:linear-gradient(135deg,var(--accent),#8fe0ff);box-shadow:0 6px 18px rgba(76,194,255,.35)}
-.switch button:not([aria-pressed="true"]):hover{color:#fff}
+        a {
+            color: inherit;
+            text-underline-offset: 4px
+        }
 
-/* mode visibility */
-[data-mode="quick"] .full-only{display:none !important}
-[data-mode="full"] .quick-only{display:none !important}
+        button,
+        input {
+            font: inherit
+        }
 
-/* ---------- hero ---------- */
-.hero{padding:56px 0 36px}
-.heroGrid{display:grid;grid-template-columns:1.35fr .65fr;gap:48px;align-items:center}
-.svg{width:1.1em;height:1.1em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:-.18em}
-.pill .svg{color:var(--accent)}
-.pill{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;color:#bfe8ff;background:rgba(76,194,255,.1);border:1px solid rgba(76,194,255,.28);padding:7px 14px;border-radius:999px;margin-bottom:20px}
-h1{font-size:clamp(40px,6.4vw,72px);line-height:1.02;font-weight:800;letter-spacing:-1.5px}
-h1 span{background:linear-gradient(90deg,#7fd3ff,#fff);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.role{font-size:clamp(19px,2.4vw,26px);font-weight:700;color:var(--accent);margin:12px 0 16px}
-.lead{font-size:clamp(16px,1.6vw,19px);color:var(--muted);max-width:640px}
-.lead b{color:#fff;font-weight:600}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 26px}
-.chip{font-size:12.5px;font-weight:600;color:#d6e6fa;background:rgba(255,255,255,.06);border:1px solid var(--line);padding:6px 12px;border-radius:999px}
-.btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn .svg{width:1.15em;height:1.15em}
-.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:15px;padding:14px 22px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.05);transition:.25s;cursor:pointer;font-family:inherit;color:#fff}
-.btn:hover{transform:translateY(-3px);border-color:rgba(76,194,255,.5)}
-.btn.primary{background:linear-gradient(135deg,#1d9bf0,#5b6cff);border-color:transparent;box-shadow:0 14px 30px rgba(40,120,255,.35)}
-.btn.ghost{background:transparent}
+        button {
+            cursor: pointer
+        }
 
-.photoCard{background:linear-gradient(160deg,rgba(19,42,69,.9),rgba(11,28,49,.9));border:1px solid var(--line);border-radius:28px;padding:28px;box-shadow:var(--shadow);text-align:center}
-.photo{width:210px;height:210px;margin:0 auto 18px;border-radius:50%;padding:6px;background:linear-gradient(135deg,var(--accent),var(--accent2),#1b4f8f);position:relative}
-.photo img,.photo .initials{width:100%;height:100%;border-radius:50%;object-fit:cover;border:6px solid #0a1a2e}
-.initials{display:none;place-items:center;font-size:56px;font-weight:800;background:#0f2238;color:var(--accent)}
-.photoCard h2{font-size:19px}
-.photoCard p{font-size:13.5px;color:var(--muted);margin-top:2px}
-.where{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-top:14px;font-size:13px;color:var(--muted)}
-.where .svg{color:var(--accent);margin-right:6px}
-.companies{margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
-.companies small{display:block;font-size:11px;letter-spacing:1.4px;text-transform:uppercase;color:var(--soft);margin-bottom:10px;font-weight:700}
-.companies div{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
-.companies span{font-weight:700;font-size:13px;padding:6px 12px;border-radius:10px;background:rgba(255,255,255,.06)}
+        button,
+        a,
+        summary {
+            touch-action: manipulation;
+            outline-offset: 5px
+        }
 
-/* ---------- sections ---------- */
-section{padding:34px 0}
-.eyebrow{font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
-h2.title{font-size:clamp(26px,3.4vw,38px);font-weight:800;letter-spacing:-.6px;line-height:1.15;margin-bottom:10px}
-.sub{color:var(--muted);max-width:760px;margin-bottom:26px}
-.grid{display:grid;gap:16px}
-.g4{grid-template-columns:repeat(4,1fr)}
-.g3{grid-template-columns:repeat(3,1fr)}
-.g2{grid-template-columns:repeat(2,1fr)}
-.card{background:linear-gradient(180deg,rgba(19,42,69,.7),rgba(13,30,52,.7));border:1px solid var(--line);border-radius:var(--radius);padding:22px;transition:.3s}
-.card:hover{border-color:rgba(76,194,255,.35);transform:translateY(-3px)}
-.metric .num{font-size:clamp(34px,4.4vw,48px);font-weight:800;line-height:1;background:linear-gradient(90deg,#8fe0ff,#3ddc97);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.metric .lbl{font-weight:700;margin-top:10px}
-.metric .ctx{font-size:13px;color:var(--muted);margin-top:4px}
-.hint{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:linear-gradient(135deg,rgba(76,194,255,.1),rgba(124,140,255,.1));border:1px solid rgba(76,194,255,.25);border-radius:var(--radius);padding:20px 24px;margin-top:8px}
-.hint p{color:#d6e6fa;font-weight:500}
-.hint b{color:#fff}
+        :focus-visible {
+            outline: 3px solid var(--accent)
+        }
 
-/* quick contact strip */
-.contactStrip{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
-.cLink{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid var(--line);transition:.25s}
-.cLink:hover{transform:translateY(-3px);border-color:var(--accent);background:rgba(76,194,255,.08)}
-.cLink .ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,#1498ff,#6d5bff);flex:none}
-.cLink .ic .svg{width:20px;height:20px;color:#fff}
-.cLink small{display:block;font-size:11.5px;color:var(--soft);text-transform:uppercase;letter-spacing:1px;font-weight:700}
-.cLink span{font-weight:600;font-size:14.5px;word-break:break-word}
+        svg {
+            width: 22px;
+            height: 22px;
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 1.7;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+            flex-shrink: 0
+        }
 
-/* about + depth */
-.aboutGrid{display:grid;grid-template-columns:1.2fr .8fr;gap:20px}
-.aboutGrid p{color:var(--muted);margin-bottom:14px}
-.aboutGrid p b{color:#fff;font-weight:600}
-.depth li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:14.5px}
-.depth li:last-child{border-bottom:0}
-.depth li b{color:var(--good);white-space:nowrap}
-.depth h3{font-size:16px;margin-bottom:6px}
-.depth small{display:block;color:var(--soft);font-size:12px;margin-top:10px}
+        h1,
+        h2,
+        h3,
+        h4,
+        p {
+            margin: 0
+        }
 
-/* strengths */
-.strength .svg{width:26px;height:26px;color:var(--accent);margin-bottom:12px;display:block}
-.strength h3{font-size:16.5px;margin-bottom:6px}
-.strength p{font-size:14px;color:var(--muted)}
+        h1,
+        h2,
+        h3 {
+            line-height: 1.16
+        }
 
-/* impact */
-.impact .num{font-size:32px;font-weight:800;color:var(--good);line-height:1}
-.impact h3{font-size:15px;margin:8px 0 4px}
-.impact p{font-size:13.5px;color:var(--muted)}
-.impact .where2{display:inline-block;margin-top:10px;font-size:11.5px;font-weight:700;color:#bfe8ff;background:rgba(76,194,255,.1);border-radius:999px;padding:3px 10px}
+        h2 {
+            font-size: clamp(27px, 3.4vw, 40px);
+            letter-spacing: -1px
+        }
 
-/* timeline */
-.timeline{position:relative;display:grid;gap:18px}
-.timeline:before{content:"";position:absolute;left:11px;top:8px;bottom:8px;width:2px;background:linear-gradient(180deg,var(--accent),rgba(76,194,255,.05))}
-.job{position:relative;padding-left:44px}
-.job:before{content:"";position:absolute;left:3px;top:26px;width:18px;height:18px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
-.job.current:before{background:var(--good);border-color:var(--good);box-shadow:0 0 0 6px rgba(61,220,151,.18)}
-.jobHead{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:4px}
-.jobHead h3{font-size:19px}
-.when{font-size:13px;font-weight:700;color:var(--accent);white-space:nowrap}
-.org{color:var(--muted);font-size:14.5px;margin-bottom:12px}
-.org b{color:#fff}
-.job ul{display:grid;gap:8px}
-.job li{position:relative;padding-left:20px;font-size:14.5px;color:#d3e0f2}
-.job li:before{content:"";position:absolute;left:2px;top:.62em;width:7px;height:7px;border-radius:2px;background:var(--accent)}
-.job li strong{color:#fff}
-.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
-.tag{font-size:12px;font-weight:600;color:#cfe3f8;background:rgba(255,255,255,.06);padding:4px 10px;border-radius:8px}
-.tag.learn{background:transparent;border:1px dashed rgba(76,194,255,.55);color:#bfe8ff}
-.badge{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:rgba(61,220,151,.15);color:var(--good);margin-left:8px;vertical-align:middle}
+        h3 {
+            font-size: 20px;
+            letter-spacing: -.3px
+        }
 
-/* skills */
-.skill h3{font-size:15.5px;margin-bottom:4px}
-.skill .yrs{font-size:12px;font-weight:700;color:var(--good);margin-bottom:10px;display:block}
-.skill .tags{margin-top:8px}
+        ul {
+            padding-left: 20px;
+            margin: 12px 0
+        }
 
-/* education */
-.eduItem{padding:14px 0;border-bottom:1px solid var(--line)}
-.eduItem:last-child{border-bottom:0}
-.eduItem h3{font-size:16px}
-.eduItem p{font-size:13.5px;color:var(--muted)}
-.eduItem .yr{float:right;font-size:12.5px;font-weight:700;color:var(--accent)}
-.certs li{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14.5px}
-.certs li:last-child{border-bottom:0}
-.certs li b{color:var(--accent);white-space:nowrap}
-.cardTitle{font-size:13px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:var(--soft);margin-bottom:8px}
+        li+li {
+            margin-top: 7px
+        }
 
-/* closing */
-.closing{margin-top:20px;border-radius:30px;padding:46px;text-align:center;background:linear-gradient(135deg,rgba(25,80,160,.4),rgba(15,30,56,.92));border:1px solid rgba(76,194,255,.22);position:relative;overflow:hidden}
-.closing h2{font-size:clamp(24px,3.4vw,36px);font-weight:800;margin-bottom:10px}
-.closing p{color:var(--muted);max-width:620px;margin:0 auto 22px}
-.closing .btns{justify-content:center}
-footer{padding:30px 0 50px;text-align:center;color:var(--soft);font-size:13px}
+        p+p {
+            margin-top: 14px
+        }
 
-/* reveal */
-.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
-.rv.in{opacity:1;transform:none}
+        .wrap {
+            max-width: var(--max);
+            padding: 0 28px;
+            margin: auto
+        }
 
-/* responsive */
-@media(max-width:980px){
-  .heroGrid{grid-template-columns:1fr;gap:30px}
-  .photoCard{max-width:420px}
-  .g4{grid-template-columns:repeat(2,1fr)}
-  .g3{grid-template-columns:repeat(2,1fr)}
-  .aboutGrid{grid-template-columns:1fr}
-  .nav{display:none}
-}
-@media(max-width:620px){
-  .g4,.g3,.g2{grid-template-columns:1fr}
-  .g4.metrics{grid-template-columns:repeat(2,1fr)}
-  .top .wrap{height:58px}
-  .switch button{padding:8px 12px;font-size:12px}
-  .hero{padding-top:36px}
-  .closing{padding:30px 20px}
-  .job{padding-left:36px}
-}
-@media(prefers-reduced-motion:reduce){
-  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
-  .rv{opacity:1;transform:none}
-}
-@media print{
-  :root{--bg:#fff}
-  body{background:#fff;color:#111}
-  .top,.hint,.btns,.quick-only{display:none !important}
-  .full-only{display:block !important}
-  .card,.cLink,.photoCard{background:#fff;border-color:#ccc;color:#111}
-  .lead,.sub,.org,.job li,.strength p,.impact p,.metric .ctx,.aboutGrid p{color:#222}
-  h1 span,.metric .num{-webkit-text-fill-color:#0b5ea8;background:none}
-  .rv{opacity:1;transform:none}
-}
-</style>
+        body [lang=es] {
+            display: none
+        }
+
+        body[data-language=es] [lang=en] {
+            display: none
+        }
+
+        body[data-language=es] [lang=es] {
+            display: revert
+        }
+
+        .skip {
+            position: fixed;
+            left: 16px;
+            top: -80px;
+            background: var(--text);
+            color: var(--bg);
+            padding: 10px;
+            z-index: 100
+        }
+
+        .skip:focus {
+            top: 10px
+        }
+
+        .top {
+            position: sticky;
+            top: 0;
+            z-index: 30;
+            background: #09192a;
+            border-bottom: 1px solid var(--line)
+        }
+
+        .topline {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            min-height: 76px
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            white-space: nowrap;
+            font-weight: 700
+        }
+
+        .monogram {
+            display: grid;
+            place-items: center;
+            width: 40px;
+            height: 40px;
+            border: 1px solid #5376a8;
+            border-radius: 11px;
+            color: var(--accent);
+            background: #153452;
+            font-weight: 800
+        }
+
+        .brand small {
+            display: block;
+            font-size: 10px;
+            font-weight: 500;
+            letter-spacing: .6px;
+            color: var(--muted)
+        }
+
+        .controls {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap
+        }
+
+        .segment {
+            display: flex;
+            gap: 3px;
+            border: 1px solid var(--line);
+            border-radius: 9px;
+            padding: 4px;
+            background: #0c2136
+        }
+
+        .segment button {
+            border: 0;
+            background: transparent;
+            color: var(--muted);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 7px 13px;
+            border-radius: 5px;
+            white-space: nowrap
+        }
+
+        .segment button[aria-pressed=true] {
+            background: var(--accent);
+            color: #041725
+        }
+
+        .language button {
+            padding-inline: 10px
+        }
+
+        .nav {
+            border-top: 1px solid #1b324a;
+            display: flex;
+            gap: 22px;
+            overflow: auto;
+            scrollbar-width: thin;
+            align-items: center;
+            min-height: 44px
+        }
+
+        .nav a {
+            font-size: 12px;
+            text-decoration: none;
+            white-space: nowrap;
+            color: var(--muted);
+            padding: 11px 0
+        }
+
+        .nav a:hover,
+        .nav a[aria-current=page] {
+            color: var(--accent)
+        }
+
+        .nav .nav-contact {
+            margin-left: auto;
+            color: var(--text)
+        }
+
+        .eyebrow {
+            color: var(--accent);
+            font-size: 11px;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            font-weight: 750
+        }
+
+        .hero {
+            display: grid;
+            grid-template-columns: 1.35fr 1fr;
+            gap: 50px;
+            align-items: center;
+            padding: 52px 0 32px;
+            background: radial-gradient(ellipse at 30% 10%, #12315388, transparent 60%)
+        }
+
+        .hero h1 {
+            font-size: clamp(43px, 5vw, 67px);
+            letter-spacing: -2px;
+            margin: 14px 0 19px;
+            font-weight: 750
+        }
+
+        .hero h1 .accent {
+            color: var(--accent)
+        }
+
+        .hero .lead {
+            font-size: 16px;
+            color: var(--muted);
+            max-width: 600px
+        }
+
+        .hero .name {
+            font-size: 15px;
+            font-weight: 650;
+            margin: 0 0 8px
+        }
+
+        .hero .name strong {
+            color: var(--text)
+        }
+
+        .actions {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 24px
+        }
+
+        .btn {
+            display: inline-flex;
+            gap: 9px;
+            align-items: center;
+            justify-content: center;
+            padding: 11px 16px;
+            border: 1px solid #3d597b;
+            border-radius: 9px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 12px;
+            background: #122c46;
+            color: var(--text)
+        }
+
+        .btn.primary {
+            background: var(--accent);
+            border-color: var(--accent);
+            color: #062139
+        }
+
+        .btn:hover {
+            border-color: var(--accent);
+            box-shadow: 0 0 0 2px #59ccff1a
+        }
+
+        .btn svg {
+            width: 16px;
+            height: 16px
+        }
+
+        .avail {
+            display: flex;
+            gap: 9px;
+            align-items: center;
+            color: var(--muted);
+            font-size: 11px;
+            margin-top: 19px
+        }
+
+        .dot {
+            width: 6px;
+            height: 6px;
+            background: var(--mint);
+            border-radius: 100%;
+            flex-shrink: 0
+        }
+
+        .visual {
+            border: 1px solid #34547a;
+            border-radius: 18px;
+            padding: 22px;
+            background: linear-gradient(145deg, #183854, #10253e);
+            box-shadow: 0 18px 50px #0002;
+            position: relative
+        }
+
+        .visual:before {
+            content: "";
+            position: absolute;
+            inset: -1px;
+            border-radius: 18px;
+            border-top: 1px solid #7fb7e3;
+            pointer-events: none
+        }
+
+        .visual .eyebrow {
+            font-size: 10px;
+            letter-spacing: 1.2px;
+            margin-bottom: 16px
+        }
+
+        .offer {
+            display: flex;
+            gap: 14px;
+            padding: 14px;
+            background: #0a1f35aa;
+            border: 1px solid #2c4b6c;
+            border-radius: 10px
+        }
+
+        .offer+.offer {
+            margin-top: 10px
+        }
+
+        .offer .symbol {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            background: #153d5d;
+            color: var(--accent);
+            display: grid;
+            place-items: center;
+            flex-shrink: 0
+        }
+
+        .offer:nth-of-type(3) .symbol {
+            color: var(--mint)
+        }
+
+        .offer h3 {
+            font-size: 15px;
+            margin-top: 1px;
+            line-height: 1.4
+        }
+
+        .offer p {
+            font-size: 11px;
+            color: var(--muted);
+            margin-top: 4px
+        }
+
+        .visual-foot {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+            margin-top: 16px;
+            font-size: 11px;
+            color: var(--muted)
+        }
+
+        .visual-foot a {
+            color: var(--accent)
+        }
+
+        .metrics {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 14px;
+            margin: 0 0 25px
+        }
+
+        .metric {
+            display: block;
+            padding: 18px 20px;
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            background: #0d2238
+        }
+
+        .metric strong {
+            display: block;
+            margin-bottom: 9px;
+            font-size: 30px;
+            letter-spacing: -1px;
+            color: var(--accent);
+            white-space: nowrap
+        }
+
+        .metric p {
+            font-size: 11px;
+            color: var(--muted);
+            line-height: 1.5
+        }
+
+        .metric small {
+            display: block;
+            color: var(--text);
+            font-size: 12px;
+            font-weight: 650;
+            margin-bottom: 2px
+        }
+
+        .companies {
+            display: flex;
+            gap: 22px;
+            flex-wrap: wrap;
+            align-items: center;
+            border-block: 1px solid var(--line);
+            padding: 15px 0;
+            color: #dce9fa;
+            font-size: 12px
+        }
+
+        .companies .label {
+            font-size: 10px;
+            color: var(--muted);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-right: auto
+        }
+
+        .companies small {
+            font-weight: 400;
+            color: var(--muted)
+        }
+
+        section {
+            padding: 47px 0;
+            border-bottom: 1px solid var(--line)
+        }
+
+        .section-head {
+            display: flex;
+            justify-content: space-between;
+            gap: 30px;
+            align-items: end;
+            margin-bottom: 23px
+        }
+
+        .section-head .eyebrow {
+            margin-bottom: 10px
+        }
+
+        .section-head p {
+            font-size: 13px;
+            color: var(--muted);
+            max-width: 430px
+        }
+
+        .section-head .btn {
+            flex-shrink: 0
+        }
+
+        .section-note {
+            font-size: 13px;
+            color: var(--muted);
+            margin-bottom: 23px
+        }
+
+        .pill {
+            display: inline-flex;
+            gap: 7px;
+            align-items: center;
+            border: 1px solid var(--line);
+            background: #102841;
+            color: var(--muted);
+            border-radius: 20px;
+            padding: 4px 10px;
+            font-size: 10px
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px
+        }
+
+        .card {
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            background: linear-gradient(165deg, #122c46, #0d2035);
+            padding: 22px;
+            min-width: 0
+        }
+
+        .card h3 {
+            font-size: 18px;
+            margin: 14px 0 12px
+        }
+
+        .card p {
+            font-size: 13px;
+            color: var(--muted)
+        }
+
+        .card .card-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--accent);
+            margin-top: 19px;
+            text-decoration: none
+        }
+
+        .card svg {
+            color: var(--accent);
+            width: 26px;
+            height: 26px
+        }
+
+        .recent {
+            display: flex;
+            gap: 20px;
+            justify-content: space-between;
+            align-items: center;
+            margin: 22px 0 0;
+            border: 1px solid #31526d;
+            border-radius: 10px;
+            padding: 15px 19px;
+            background: #102b40
+        }
+
+        .recent p {
+            font-size: 12px;
+            color: var(--muted)
+        }
+
+        .recent strong {
+            font-size: 12px;
+            color: var(--text)
+        }
+
+        .recent a {
+            font-size: 11px;
+            white-space: nowrap;
+            color: var(--accent)
+        }
+
+        body[data-view=quick] .full-only {
+            display: none
+        }
+
+        .full-label {
+            font-size: 10px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--mint)
+        }
+
+        .job {
+            display: grid;
+            grid-template-columns: 200px 1fr;
+            gap: 30px;
+            padding: 23px 0;
+            border-top: 1px solid var(--line)
+        }
+
+        .job .meta {
+            font-size: 11px;
+            color: var(--muted)
+        }
+
+        .job .company {
+            font-size: 14px;
+            color: var(--text);
+            font-weight: 700;
+            margin-top: 7px
+        }
+
+        .job h3 {
+            font-size: 18px
+        }
+
+        .job .location {
+            font-size: 11px;
+            color: var(--muted);
+            margin-top: 6px
+        }
+
+        .job ul {
+            font-size: 13px;
+            color: var(--muted)
+        }
+
+        .skillgrid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px
+        }
+
+        .skill h3 {
+            font-size: 16px;
+            margin: 9px 0
+        }
+
+        .skill p {
+            font-size: 12px
+        }
+
+        .skill .eyebrow {
+            font-size: 9px;
+            letter-spacing: .8px
+        }
+
+        .training-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px
+        }
+
+        .training-grid p,
+        .training-grid li {
+            font-size: 13px;
+            color: var(--muted)
+        }
+
+        .training-grid h3 {
+            font-size: 19px;
+            margin-bottom: 13px
+        }
+
+        .training-list {
+            font-size: 12px;
+            color: var(--muted)
+        }
+
+        details {
+            border-top: 1px solid var(--line);
+            margin-top: 20px
+        }
+
+        summary {
+            cursor: pointer;
+            list-style: none;
+            padding: 16px 0;
+            font-size: 12px;
+            font-weight: 650;
+            color: var(--accent)
+        }
+
+        summary::-webkit-details-marker {
+            display: none
+        }
+
+        summary:after {
+            content: " +";
+            float: right
+        }
+
+        details[open]>summary:after {
+            content: " −"
+        }
+
+        .search {
+            display: block;
+            width: 100%;
+            padding: 11px 13px;
+            border: 1px solid #375775;
+            border-radius: 7px;
+            background: #091d31;
+            color: var(--text);
+            margin: 10px 0;
+            font-size: 13px
+        }
+
+        .course-list {
+            columns: 2;
+            column-gap: 30px;
+            max-height: 470px;
+            overflow: auto;
+            list-style: none;
+            padding: 0
+        }
+
+        .course-list li {
+            break-inside: avoid;
+            padding: 9px 12px 9px 0;
+            font-size: 11px;
+            color: var(--muted);
+            border-bottom: 1px solid var(--line)
+        }
+
+        .course-list li[hidden] {
+            display: none
+        }
+
+        .course-list li small {
+            display: block;
+            font-size: 9px;
+            color: var(--accent)
+        }
+
+        .course-count {
+            font-size: 11px;
+            color: var(--muted);
+            margin-top: 7px
+        }
+
+        .two-col {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 35px
+        }
+
+        .two-col h3 {
+            margin-bottom: 15px
+        }
+
+        .records {
+            list-style: none;
+            padding: 0
+        }
+
+        .records li {
+            padding: 14px 0;
+            border-top: 1px solid var(--line);
+            margin: 0
+        }
+
+        .records h4 {
+            font-size: 13px;
+            line-height: 1.5
+        }
+
+        .records p {
+            font-size: 11px;
+            color: var(--muted);
+            margin-top: 3px
+        }
+
+        .records a {
+            font-size: 11px;
+            color: var(--accent)
+        }
+
+        .records .date {
+            font-size: 10px;
+            color: var(--accent)
+        }
+
+        .record-id {
+            overflow-wrap: anywhere
+        }
+
+        .contact {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px
+        }
+
+        .contact p {
+            color: var(--muted);
+            font-size: 14px;
+            margin-top: 15px
+        }
+
+        .contacts {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px
+        }
+
+        .contact-card {
+            background: #10273f;
+            border: 1px solid var(--line);
+            border-radius: 9px;
+            padding: 13px;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            min-width: 0
+        }
+
+        .contact-card:hover {
+            border-color: var(--accent)
+        }
+
+        .contact-card small {
+            display: block;
+            font-size: 9px;
+            color: var(--muted)
+        }
+
+        .contact-card b {
+            display: block;
+            font-size: 11px;
+            font-weight: 600;
+            overflow-wrap: anywhere
+        }
+
+        .contact-card svg {
+            color: var(--accent);
+            width: 18px;
+            height: 18px
+        }
+
+        .footer {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            font-size: 10px;
+            color: var(--muted);
+            padding: 22px 0
+        }
+
+        .project-intro {
+            padding: 40px 0 25px
+        }
+
+        .project-intro h1 {
+            font-size: 43px;
+            letter-spacing: -1.5px;
+            margin: 13px 0
+        }
+
+        .project-intro p {
+            font-size: 14px;
+            color: var(--muted);
+            max-width: 800px
+        }
+
+        .filters {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin: 23px 0 13px
+        }
+
+        .filter {
+            font-size: 11px;
+            background: #10273f;
+            border: 1px solid var(--line);
+            color: var(--muted);
+            padding: 8px 12px;
+            border-radius: 20px
+        }
+
+        .filter[aria-pressed=true] {
+            background: var(--accent);
+            color: #082037;
+            border-color: var(--accent)
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+            margin-bottom: 40px
+        }
+
+        .project-card {
+            border: 1px solid var(--line);
+            border-radius: 13px;
+            padding: 25px;
+            background: linear-gradient(140deg, #142f4b, #0c2136)
+        }
+
+        .project-card[hidden] {
+            display: none
+        }
+
+        .project-card .project-meta {
+            display: flex;
+            justify-content: space-between;
+            gap: 14px;
+            font-size: 10px;
+            color: var(--muted);
+            margin-bottom: 17px
+        }
+
+        .project-card h2 {
+            font-size: 23px;
+            letter-spacing: -.5px
+        }
+
+        .project-card .intro {
+            font-size: 13px;
+            color: var(--muted);
+            margin-top: 13px
+        }
+
+        .project-card .outcome {
+            background: #163849;
+            border-left: 2px solid var(--mint);
+            padding: 13px 15px;
+            font-size: 12px;
+            margin-top: 18px
+        }
+
+        .project-card h4 {
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--accent);
+            margin: 18px 0 7px
+        }
+
+        .project-card .project-detail p {
+            font-size: 12px;
+            color: var(--muted)
+        }
+
+        .project-card .tools {
+            font-size: 11px;
+            color: var(--muted);
+            margin-top: 17px
+        }
+
+        .project-card .privacy {
+            font-size: 11px;
+            color: var(--muted);
+            padding-top: 14px
+        }
+
+        .project-card:target {
+            outline: 2px solid var(--accent);
+            outline-offset: 4px
+        }
+
+        body[data-view=quick] .project-detail {
+            display: none
+        }
+
+        .open-detail {
+            border: 0;
+            background: transparent;
+            color: var(--accent);
+            font-size: 12px;
+            font-weight: 650;
+            padding: 14px 0 0
+        }
+
+        body[data-view=full] .open-detail {
+            display: none
+        }
+
+        .empty {
+            font-size: 13px;
+            color: var(--muted);
+            padding: 20px 0
+        }
+
+        [hidden] {
+            display: none !important
+        }
+
+        @media(max-width:960px) {
+            .hero {
+                gap: 25px;
+                grid-template-columns: 1.2fr 1fr
+            }
+
+            .hero h1 {
+                font-size: 47px
+            }
+
+            .metric {
+                padding: 15px 13px;
+                gap: 11px
+            }
+
+            .metric strong {
+                font-size: 25px
+            }
+
+            .job {
+                grid-template-columns: 170px 1fr;
+                gap: 20px
+            }
+
+            .brand small {
+                display: none
+            }
+
+            .nav {
+                gap: 18px
+            }
+
+            .contact {
+                gap: 25px
+            }
+
+            .wrap {
+                padding-inline: 23px
+            }
+        }
+
+        @media(max-width:720px) {
+            html {
+                scroll-padding-top: 160px
+            }
+
+            .wrap {
+                padding-inline: 17px
+            }
+
+            .topline {
+                min-height: 90px;
+                align-items: flex-start;
+                padding-top: 12px;
+                padding-bottom: 12px;
+                gap: 10px;
+                flex-wrap: wrap
+            }
+
+            .brand {
+                font-size: 14px;
+                gap: 8px
+            }
+
+            .monogram {
+                height: 32px;
+                width: 32px;
+                font-size: 12px
+            }
+
+            .controls {
+                gap: 6px
+            }
+
+            .segment {
+                padding: 3px
+            }
+
+            .segment button {
+                font-size: 10px;
+                padding: 6px 9px
+            }
+
+            .language button {
+                padding-inline: 7px
+            }
+
+            .nav {
+                gap: 19px;
+                min-height: 40px
+            }
+
+            .nav a {
+                font-size: 11px;
+                padding-block: 9px
+            }
+
+            .hero {
+                display: block;
+                padding-top: 30px;
+                padding-bottom: 23px
+            }
+
+            .hero h1 {
+                font-size: 45px;
+                letter-spacing: -1.7px;
+                margin: 12px 0 16px
+            }
+
+            .hero .lead {
+                font-size: 14px
+            }
+
+            .hero .name {
+                font-size: 13px
+            }
+
+            .eyebrow {
+                font-size: 9px
+            }
+
+            .visual {
+                margin-top: 27px;
+                padding: 16px;
+                border-radius: 12px
+            }
+
+            .visual:before {
+                border-radius: 12px
+            }
+
+            .offer {
+                padding: 11px;
+                gap: 12px
+            }
+
+            .offer h3 {
+                font-size: 13px
+            }
+
+            .offer p {
+                font-size: 11px
+            }
+
+            .offer .symbol {
+                height: 33px;
+                width: 33px
+            }
+
+            .offer svg {
+                height: 18px;
+                width: 18px
+            }
+
+            .metrics {
+                grid-template-columns: 1fr;
+                gap: 8px
+            }
+
+            .metric {
+                padding: 13px 16px
+            }
+
+            .metric strong {
+                min-width: 100px;
+                font-size: 26px
+            }
+
+            .metric small {
+                font-size: 12px
+            }
+
+            .companies {
+                gap: 12px;
+                font-size: 11px
+            }
+
+            .companies .label {
+                width: 100%;
+                font-size: 9px
+            }
+
+            .actions {
+                gap: 8px
+            }
+
+            .btn {
+                font-size: 11px;
+                padding: 10px 13px
+            }
+
+            .grid,
+            .skillgrid,
+            .training-grid,
+            .two-col,
+            .contact,
+            .project-grid {
+                grid-template-columns: 1fr
+            }
+
+            .section-head {
+                align-items: start;
+                gap: 15px;
+                flex-wrap: wrap
+            }
+
+            .section-head p {
+                font-size: 12px
+            }
+
+            section {
+                padding: 32px 0
+            }
+
+            .card {
+                padding: 19px
+            }
+
+            .card h3 {
+                font-size: 18px
+            }
+
+            .card p {
+                font-size: 12px
+            }
+
+            .recent {
+                align-items: flex-start;
+                gap: 12px;
+                flex-direction: column;
+                padding: 14px
+            }
+
+            .recent p {
+                font-size: 11px
+            }
+
+            .job {
+                display: block;
+                padding: 20px 0
+            }
+
+            .job .meta {
+                display: flex;
+                gap: 12px;
+                align-items: center;
+                margin-bottom: 12px;
+                flex-wrap: wrap
+            }
+
+            .job .company {
+                margin: 0;
+                font-size: 12px
+            }
+
+            .job h3 {
+                font-size: 17px
+            }
+
+            .job ul {
+                font-size: 12px
+            }
+
+            .course-list {
+                columns: 1
+            }
+
+            .contact {
+                gap: 22px
+            }
+
+            .contact-card {
+                padding: 11px 9px;
+                gap: 7px
+            }
+
+            .contact-card b {
+                font-size: 10px
+            }
+
+            .footer {
+                flex-direction: column;
+                gap: 6px
+            }
+
+            .project-intro {
+                padding-top: 28px
+            }
+
+            .project-intro h1 {
+                font-size: 34px
+            }
+
+            .project-card {
+                padding: 20px
+            }
+
+            .project-card h2 {
+                font-size: 21px
+            }
+
+            .project-card .project-meta {
+                flex-wrap: wrap
+            }
+
+            .filter {
+                font-size: 10px;
+                padding: 7px 10px
+            }
+        }
+
+        @media(max-width:400px) {
+            .topline {
+                display: block
+            }
+
+            .controls {
+                margin-top: 11px;
+                justify-content: space-between
+            }
+
+            .hero h1 {
+                font-size: 39px
+            }
+
+            .contacts {
+                grid-template-columns: 1fr
+            }
+
+            .brand small {
+                display: block
+            }
+        }
+
+        @media(prefers-reduced-motion:reduce) {
+            html {
+                scroll-behavior: auto
+            }
+
+            * {
+                animation: none !important;
+                transition: none !important
+            }
+        }
+
+        @media print {
+            body {
+                color: #000;
+                background: white
+            }
+
+            .top,
+            .actions,
+            .filters,
+            .open-detail,
+            .contacts {
+                display: none
+            }
+
+            body[data-view=quick] .full-only,
+            body[data-view=quick] .project-detail {
+                display: block
+            }
+
+            .hero,
+            .contact,
+            .two-col,
+            .job,
+            .training-grid,
+            .project-grid,
+            .grid,
+            .skillgrid {
+                display: block
+            }
+
+            .card,
+            .visual,
+            .project-card,
+            .metric {
+                color: #000;
+                background: white;
+                break-inside: avoid
+            }
+
+            .hero h1,
+            .accent,
+            .eyebrow,
+            .project-card p,
+            .job li,
+            .card p {
+                color: #000 !important
+            }
+
+            .project-card {
+                margin-bottom: 16px
+            }
+
+            .wrap {
+                padding: 0
+            }
+
+            .project-detail {
+                display: block
+            }
+        }
+
+        body[data-view="full"] .quick-only {
+            display: none
+        }
+
+        .quick-only .card p {
+            font-size: 1rem
+        }
+    </style>
 </head>
 
-<body>
-<a class="skip" href="#main">Skip to content</a>
-
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="#top" aria-label="Jose Zuniga, top of page">J<b>Z</b></a>
-    <nav class="nav full-only" aria-label="Sections">
-      <a href="#about">About</a>
-      <a href="#impact">Impact</a>
-      <a href="#experience">Experience</a>
-      <a href="#teaching">Teaching</a>
-      <a href="#skills">Skills</a>
-      <a href="#education">Education</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <span class="spacer"></span>
-    <div class="switch" role="group" aria-label="Choose how much detail to show">
-      <button type="button" id="btnQuick" aria-pressed="true">Quick view</button>
-      <button type="button" id="btnFull" aria-pressed="false">Full detail</button>
-    </div>
-  </div>
-</header>
-
-<main id="main">
-
-<!-- =============== HERO (both modes) =============== -->
-<section class="hero" id="top">
-  <div class="wrap heroGrid">
-    <div>
-      <span class="pill"><svg class="svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg> Global teams across AMER, EMEA and APAC</span>
-      <h1>Jose <span>Zuniga</span></h1>
-      <p class="role">Senior Technical Program Manager</p>
-      <p class="lead"><b>Delivery leader who also writes the code.</b> I run enterprise cloud, DevOps, SRE and automation programs, and I build the Python and Jira API tooling that makes delivery measurable.</p>
-      <div class="chips" aria-label="Focus areas">
-        <span class="chip">Cloud &amp; DevOps</span>
-        <span class="chip">SRE</span>
-        <span class="chip">Python</span>
-        <span class="chip">Jira API Automation</span>
-        <span class="chip">Kubernetes</span>
-        <span class="chip">AWS</span>
-        <span class="chip">Azure</span>
-      </div>
-      <div class="btns">
-        <a class="btn primary" href="mailto:josean.111@gmail.com"><svg class="svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> Email me</a>
-        <a class="btn" href="https://calendar.app.google/YegybKZoepgHuMCa8" target="_blank" rel="noopener"><svg class="svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><polyline points="9 16 11 18 15 14"/></svg> Book a meeting</a>
-        <a class="btn" href="Jose_Zuniga_CV.pdf" target="_blank" rel="noopener"><svg class="svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Resume (PDF)</a>
-      </div>
-    </div>
-
-    <aside class="photoCard" aria-label="Profile">
-      <div class="photo">
-        <img src="Profile.jpeg" alt="Portrait of Jose Zuniga" width="198" height="198" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
-        <div class="initials" aria-hidden="true">JZ</div>
-      </div>
-      <h2>Jose Zuniga</h2>
-      <p>18+ years in enterprise technology</p>
-      <div class="where"><span><svg class="svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Costa Rica</span><span><svg class="svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>English &middot; Spanish</span></div>
-      <div class="companies">
-        <small>Experience at</small>
-        <div><span>IBM</span><span>Equifax</span><span>Optiva</span><span>HP</span><span>iTree</span></div>
-      </div>
-    </aside>
-  </div>
-</section>
-
-<!-- =============== SNAPSHOT (both modes) =============== -->
-<section aria-labelledby="snapTitle">
-  <div class="wrap">
-    <p class="eyebrow">Results in 5 seconds</p>
-    <h2 class="title" id="snapTitle">Measured impact, not just responsibilities</h2>
-    <div class="grid g4 metrics">
-      <div class="card metric rv"><div class="num">80%</div><div class="lbl">Less manual reporting</div><div class="ctx">40+ hours saved per month with Python and Jira REST API automation</div></div>
-      <div class="card metric rv"><div class="num">30%</div><div class="lbl">Faster incident recovery</div><div class="ctx">MTTR improvement as an IBM Site Reliability Engineer</div></div>
-      <div class="card metric rv"><div class="num">35%</div><div class="lbl">Fewer failed deployments</div><div class="ctx">Release and CI/CD improvements at Equifax</div></div>
-      <div class="card metric rv"><div class="num">3,000+</div><div class="lbl">Training hours taught</div><div class="ctx">Instructor-led enterprise training across AMER, EMEA and APAC</div></div>
-    </div>
-
-    <div class="hint quick-only" style="margin-top:22px">
-      <p><b>Want the full story?</b> Switch to Full detail for every role, result, skill and credential.</p>
-      <button type="button" class="btn primary" id="hintFull"><svg class="svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg> Show full detail</button>
-    </div>
-  </div>
-</section>
-
-<!-- =============== CONTACT STRIP (both modes) =============== -->
-<section id="contact" aria-labelledby="contactTitle">
-  <div class="wrap">
-    <p class="eyebrow">Contact</p>
-    <h2 class="title" id="contactTitle">Let&rsquo;s talk</h2>
-    <div class="contactStrip">
-      <a class="cLink" href="mailto:josean.111@gmail.com"><span class="ic"><svg class="svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></span><div><small>Email</small><span>josean.111@gmail.com</span></div></a>
-      <a class="cLink" href="https://www.linkedin.com/in/jose-azuniga" target="_blank" rel="noopener"><span class="ic"><svg class="svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></span><div><small>LinkedIn</small><span>linkedin.com/in/jose-azuniga</span></div></a>
-      <a class="cLink" href="https://github.com/josean111" target="_blank" rel="noopener"><span class="ic"><svg class="svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></span><div><small>GitHub</small><span>github.com/josean111</span></div></a>
-      <a class="cLink" href="https://wa.me/50688975841" target="_blank" rel="noopener"><span class="ic"><svg class="svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></span><div><small>WhatsApp / Phone</small><span>+506 8897-5841</span></div></a>
-      <a class="cLink" href="https://calendar.app.google/YegybKZoepgHuMCa8" target="_blank" rel="noopener"><span class="ic"><svg class="svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><polyline points="9 16 11 18 15 14"/></svg></span><div><small>Schedule</small><span>Book a meeting</span></div></a>
-      <a class="cLink" href="Jose_Zuniga_CV.pdf" target="_blank" rel="noopener"><span class="ic"><svg class="svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></span><div><small>Resume</small><span>Download PDF</span></div></a>
-    </div>
-  </div>
-</section>
-
-<!-- =============== FULL DETAIL ONLY =============== -->
-
-<section id="about" class="full-only" aria-labelledby="aboutTitle">
-  <div class="wrap">
-    <p class="eyebrow">About</p>
-    <h2 class="title" id="aboutTitle">Program leadership with real engineering depth</h2>
-    <div class="aboutGrid">
-      <div class="card rv">
-        <p>I am a Senior Technical Program Manager with <b>18+ years in enterprise technology</b> and <b>15+ years leading technical programs and projects</b> across enterprise software delivery, cloud transformation, infrastructure modernization and Agile engineering organizations at IBM, Equifax, Optiva and HP.</p>
-        <p>What sets me apart from a conventional program manager is hands-on engineering: <b>8+ years of programming</b> (Python, Java, JavaScript, SQL), REST API integration and Python/Jira API automation, plus <b>7&ndash;8 years of DevOps and cloud work</b> and <b>3.5+ years as a Site Reliability Engineer</b> at IBM.</p>
-        <p>I partner with executives, architects and engineering, QA, data and operations teams to turn business requirements into predictable, production-ready delivery, and I back it with executive dashboards that make progress visible.</p>
-        <p>Alongside delivery, I have taught <b>3,000+ hours</b> of instructor-led technical training across AMER, EMEA and APAC, and I am expanding into AI enablement and full-stack development.</p>
-      </div>
-      <div class="card depth rv">
-        <h3>Where my depth is</h3>
-        <ul>
-          <li><span>Technical program &amp; project leadership</span><b>15+ yrs</b></li>
-          <li><span>Programming (Python, Java, JS, SQL)</span><b>8+ yrs</b></li>
-          <li><span>DevOps, CI/CD &amp; cloud</span><b>7&ndash;8 yrs</b></li>
-          <li><span>Site Reliability Engineering</span><b>3.5+ yrs</b></li>
-          <li><span>Technical instruction</span><b>3,000+ hrs</b></li>
-        </ul>
-        <small>Years are approximate and stated as direct experience in each area.</small>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="full-only" aria-labelledby="strTitle">
-  <div class="wrap">
-    <p class="eyebrow">Strengths</p>
-    <h2 class="title" id="strTitle">What I bring to a team</h2>
-    <div class="grid g3">
-      <div class="card strength rv"><svg class="svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg><h3>Technical program leadership</h3><p>Planning, dependencies, risk and executive communication for complex, multi-team delivery.</p></div>
-      <div class="card strength rv"><svg class="svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg><h3>Cloud transformation</h3><p>AWS, Azure, GCP and IBM Cloud delivery, migration, governance and containerization work.</p></div>
-      <div class="card strength rv"><svg class="svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg><h3>DevOps &amp; CI/CD</h3><p>Release management and deployment automation that cut failures and improve consistency.</p></div>
-      <div class="card strength rv"><svg class="svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><h3>SRE &amp; incident management</h3><p>Observability, root cause analysis and escalation workflows that shorten recovery time.</p></div>
-      <div class="card strength rv"><svg class="svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg><h3>Automation &amp; APIs</h3><p>Python, Java and REST/Jira API tooling that removes manual work and exposes delivery health.</p></div>
-      <div class="card strength rv"><svg class="svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg><h3>Agile delivery</h3><p>Scrum, Kanban and SAFe practices that improve predictability without adding friction.</p></div>
-      <div class="card strength rv"><svg class="svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg><h3>AI enablement</h3><p>Chatbot and AI-enabled workflow initiatives, with AI tools used for engineering productivity.</p></div>
-      <div class="card strength rv"><svg class="svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg><h3>Executive reporting</h3><p>Dashboards and reporting platforms that turn operational data into decisions.</p></div>
-      <div class="card strength rv"><svg class="svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><h3>Technical training</h3><p>Hands-on labs and curriculum for engineering and operations teams worldwide.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="impact" class="full-only" aria-labelledby="impTitle">
-  <div class="wrap">
-    <p class="eyebrow">Impact</p>
-    <h2 class="title" id="impTitle">Results across my career</h2>
-    <p class="sub">Every number below comes from my delivered work. The tag shows where it happened.</p>
-    <div class="grid g4">
-      <div class="card impact rv"><div class="num">80%</div><h3>Reporting effort cut</h3><p>Python and Jira REST API automation; 40+ hours per month saved.</p><span class="where2">iTree &middot; Equifax</span></div>
-      <div class="card impact rv"><div class="num">70%</div><h3>Less manual operational effort</h3><p>Operational workflows automated with Python and REST APIs.</p><span class="where2">IBM</span></div>
-      <div class="card impact rv"><div class="num">60%</div><h3>Manual reporting reduced</h3><p>Operational reporting automated.</p><span class="where2">Equifax</span></div>
-      <div class="card impact rv"><div class="num">40%</div><h3>Better incident detection</h3><p>Observability with Datadog, Prometheus, ELK and cloud-native monitoring.</p><span class="where2">IBM</span></div>
-      <div class="card impact rv"><div class="num">30%</div><h3>MTTR improvement</h3><p>High-severity incidents coordinated across global engineering organizations.</p><span class="where2">IBM</span></div>
-      <div class="card impact rv"><div class="num">25%</div><h3>Fewer repeat incidents</h3><p>Recurring-incident analysis and root cause reviews.</p><span class="where2">IBM</span></div>
-      <div class="card impact rv"><div class="num">35%</div><h3>Fewer failed deployments</h3><p>Release and CI/CD improvements.</p><span class="where2">Equifax</span></div>
-      <div class="card impact rv"><div class="num">25%</div><h3>Better release consistency</h3><p>Release process and CI/CD standardization.</p><span class="where2">Equifax</span></div>
-      <div class="card impact rv"><div class="num">65&rarr;85%</div><h3>Sprint predictability</h3><p>Operational risk integrated into delivery planning.</p><span class="where2">Optiva</span></div>
-      <div class="card impact rv"><div class="num">65&rarr;85%</div><h3>On-time delivery</h3><p>Agile implementation.</p><span class="where2">Equifax</span></div>
-      <div class="card impact rv"><div class="num">70&rarr;90%</div><h3>Milestone visibility</h3><p>Standardized delivery reporting and executive dashboards.</p><span class="where2">iTree</span></div>
-      <div class="card impact rv"><div class="num">25%</div><h3>Faster ticket resolution</h3><p>Support operations improved through automation.</p><span class="where2">Equifax</span></div>
-      <div class="card impact rv"><div class="num">35</div><h3>SaaS deployments owned</h3><p>About 20 customers; scripted patching cycles completed within about a month.</p><span class="where2">IBM</span></div>
-      <div class="card impact rv"><div class="num">30%+</div><h3>Fewer support tickets</h3><p>Support chatbot across 8+ applications; about 1&ndash;1.5 FTE saved.</p><span class="where2">Equifax</span></div>
-      <div class="card impact rv"><div class="num">80</div><h3>People coordinated</h3><p>Across 2 main programs and 4&ndash;5 web and tooling projects.</p><span class="where2">iTree</span></div>
-      <div class="card impact rv"><div class="num">700+</div><h3>Learners trained (est.)</h3><p>160 course deliveries across AMER, EMEA and APAC.</p><span class="where2">Instructor</span></div>
-    </div>
-  </div>
-</section>
-
-<section id="experience" class="full-only" aria-labelledby="expTitle">
-  <div class="wrap">
-    <p class="eyebrow">Experience</p>
-    <h2 class="title" id="expTitle">Career timeline</h2>
-    <p class="sub">Most recent first. Dates are month and year.</p>
-    <div class="timeline">
-
-      <article class="job current card rv">
-        <div class="jobHead"><h3>Senior Technical Program Manager / Product Owner <span class="badge">Current</span></h3><span class="when">Sep 2024 &ndash; Present</span></div>
-        <p class="org"><b>iTree Training</b> &middot; Remote</p>
-        <ul>
-          <li>Direct end-to-end delivery of <strong>2 main programs</strong> (4&ndash;5 web and tooling projects) on AWS and Azure, coordinating about <strong>80 people</strong> across engineering, QA, infrastructure, product and business.</li>
-          <li>Built Python and Jira REST API automation that reduced manual reporting effort by <strong>80%</strong>, saving <strong>40+ hours per month</strong> of operational work.</li>
-          <li>Created <strong>2 executive dashboards</strong> (one per program, each read by 4&ndash;8 executives) tracking delivery health, MTTR, recurring issues and operational performance; lifted milestone visibility from <strong>70% to 90%</strong>.</li>
-          <li>Designed incident management workflows for both programs covering detection, escalation, communication, root cause analysis and post-mortem reviews.</li>
-          <li>Coordinate <strong>4 pipelines</strong> across 2 platforms and <strong>10+ integrations</strong> built on GitHub, GitLab, Jenkins, Bamboo, SonarQube, Terraform, CloudFormation, Docker and Kubernetes; contribute to API integration strategy and AI-enabled workflow initiatives.</li>
-          <li>Keep cross-functional teams on track to deliver production-ready implementations while managing risks, timelines, milestones and dependencies.</li>
-        </ul>
-        <div class="tags"><span class="tag">Python</span><span class="tag">Jira REST API</span><span class="tag">AWS</span><span class="tag">Azure</span><span class="tag">Jenkins</span><span class="tag">Terraform</span><span class="tag">Kubernetes</span><span class="tag">Incident Management</span><span class="tag">Executive Reporting</span></div>
-      </article>
-
-      <article class="job card rv">
-        <div class="jobHead"><h3>Site Reliability Engineer (Technical Delivery, Automation &amp; Incident Management)</h3><span class="when">Mar 2021 &ndash; Sep 2024</span></div>
-        <p class="org"><b>IBM</b> &middot; Remote &middot; 3 years 7 months</p>
-        <ul>
-          <li>Managed high-severity production incidents across global engineering organizations, improving MTTR by <strong>30%</strong>.</li>
-          <li>Deployed observability using Datadog, Prometheus, ELK and cloud-native monitoring, improving incident detection by <strong>40%</strong>.</li>
-          <li>Drove recurring-incident analysis and root cause reviews, reducing repeat incidents by <strong>25%</strong>.</li>
-          <li>Automated operational workflows with Python and REST APIs, cutting manual operational effort by <strong>70%</strong>.</li>
-          <li>Owned deployment and patching for about <strong>35 enterprise SaaS deployments</strong> serving about <strong>20 customers</strong>, scripting most steps and completing a few per day, so each patching cycle finished within about a month around customer availability.</li>
-          <li>Handled incidents and escalations for those deployments (about <strong>2 tickets per customer per week</strong>, roughly 40 weekly) on 3 cloud environments (AWS, Azure, IBM Cloud) running microservices on Kubernetes, including issues that affected every customer at once.</li>
-        </ul>
-        <div class="tags"><span class="tag">SRE</span><span class="tag">Kubernetes</span><span class="tag">Datadog</span><span class="tag">Prometheus</span><span class="tag">ELK</span><span class="tag">Python</span><span class="tag">REST APIs</span><span class="tag">Root Cause Analysis</span></div>
-      </article>
-
-      <article class="job card rv">
-        <div class="jobHead"><h3>Scrum Master / Engineering Project Manager</h3><span class="when">Sep 2019 &ndash; Mar 2021</span></div>
-        <p class="org"><b>Optiva</b> &middot; Remote &middot; Telecommunications platforms</p>
-        <ul>
-          <li>Oversaw multiple concurrent engineering initiatives for highly available telecommunications platforms, coordinating <strong>60+ engineering, QA and operations staff</strong> across the Americas, Asia, Europe and Africa through software implementation lifecycles.</li>
-          <li>Raised sprint predictability from <strong>65% to 85%</strong> by integrating operational risk management into delivery planning.</li>
-          <li>Delivered <strong>15+ API integrations</strong> between telecommunications platforms and customer-facing systems, partnering with architects on solution planning; led executive communications during production incidents and delivery reviews.</li>
-        </ul>
-        <div class="tags"><span class="tag">Scrum</span><span class="tag">Agile</span><span class="tag">API Integration</span><span class="tag">Risk Management</span><span class="tag">Jira</span></div>
-      </article>
-
-      <article class="job card rv">
-        <div class="jobHead"><h3>Engineering Project Manager</h3><span class="when">Nov 2015 &ndash; Sep 2019</span></div>
-        <p class="org"><b>Equifax</b> &middot; Costa Rica</p>
-        <ul>
-          <li>Directed cloud modernization, CI/CD transformation and automation for <strong>12 enterprise applications</strong> (including the full Atlassian suite) on <strong>36+ servers</strong> with 4&ndash;5 teams, including AWS cloud migration and cloud governance.</li>
-          <li>Cut failed deployments by <strong>35%</strong> and improved release consistency by <strong>25%</strong> through release and CI/CD improvements.</li>
-          <li>Engineered API automation using Python, JavaScript, SQL and Jira APIs, reducing reporting effort by <strong>80%</strong>; created executive reporting platforms that improved delivery visibility.</li>
-          <li>Contributed to a support chatbot covering <strong>8+ applications</strong> that cut tickets by <strong>30%+</strong> and saved about <strong>1&ndash;1.5 FTE</strong> of support effort, plus enterprise microservices and AI-enabled automation work.</li>
-        </ul>
-        <div class="tags"><span class="tag">AWS</span><span class="tag">CI/CD</span><span class="tag">Atlassian suite</span><span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">SQL</span><span class="tag">Jira APIs</span><span class="tag">Chatbot</span></div>
-      </article>
-
-      <article class="job card rv">
-        <div class="jobHead"><h3>Technical Project Manager</h3><span class="when">Mar 2012 &ndash; Nov 2015</span></div>
-        <p class="org"><b>Equifax</b> &middot; Costa Rica</p>
-        <ul>
-          <li>Executed infrastructure modernization for mission-critical systems and raised on-time delivery from <strong>65% to 85%</strong> through Agile implementation.</li>
-          <li>Streamlined operational reporting through automation, cutting manual effort by <strong>60%</strong>; coordinated REST API integrations and advanced modernization of monoliths toward service-oriented architectures.</li>
-        </ul>
-        <div class="tags"><span class="tag">Infrastructure</span><span class="tag">Agile</span><span class="tag">REST APIs</span><span class="tag">SOA</span></div>
-      </article>
-
-      <article class="job card rv">
-        <div class="jobHead"><h3>Technical Support Team Lead</h3><span class="when">Oct 2010 &ndash; Mar 2012</span></div>
-        <p class="org"><b>Equifax</b> &middot; Costa Rica</p>
-        <ul>
-          <li>Led a <strong>7-person team</strong> (support engineers and developers handling upgrades, maintenance and patching) in a 24/7 production environment, managing escalations on <strong>100&ndash;150 tickets</strong>; cut resolution time by <strong>25%</strong> through automation and light Jira customization.</li>
-        </ul>
-      </article>
-
-      <article class="job card rv">
-        <div class="jobHead"><h3>Technical Support Engineer</h3><span class="when">Jul 2008 &ndash; Oct 2010</span></div>
-        <p class="org"><b>HP</b> &middot; Costa Rica</p>
-        <ul>
-          <li>Handled <strong>2&ndash;3 application tickets per day</strong> for global customers (about 80% of ticket volume), mostly across the Americas in English and Spanish, with Asia and Europe covered on early-morning and late-night shifts.</li>
-        </ul>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="teaching" class="full-only" aria-labelledby="teachTitle">
-  <div class="wrap">
-    <p class="eyebrow">Technical instruction</p>
-    <h2 class="title" id="teachTitle">Global technical instructor</h2>
-    <article class="job current card rv" style="padding-left:22px">
-      <div class="jobHead"><h3>Global Technical Instructor / Enterprise Engineering Trainer <span class="badge">Ongoing</span></h3><span class="when">Jan 2021 &ndash; Present</span></div>
-      <p class="org"><b>Independent contract</b> via enterprise learning partners LearnQuest and Netec, for clients including IBM and Walmart &middot; Remote</p>
-      <ul>
-        <li>Taught <strong>3,000+ hours</strong> of instructor-led enterprise technical training across <strong>160 course deliveries</strong> in AMER, EMEA and APAC, alongside full-time roles.</li>
-        <li>Trained an estimated <strong>700+ learners</strong>: typically 1&ndash;3 per IBM course, groups of 15&ndash;25 at Walmart, and 10+ per course for other vendors.</li>
-        <li>Covered IBM middleware and integration (MQ, App Connect, DataPower, Sterling), data and analytics (Db2, DataStage, Cognos, Planning Analytics), security (Guardium, QRadar), observability (Instana), IBM i, VMware, AWS and CompTIA A+.</li>
-        <li>Built one hands-on lab per course across <strong>100+ courses</strong> simulating production deployments, incidents and troubleshooting.</li>
-        <li>Developed structured curriculum supporting enterprise engineering enablement and operational readiness.</li>
-      </ul>
-      <div class="tags"><span class="tag">IBM MQ</span><span class="tag">Db2</span><span class="tag">App Connect</span><span class="tag">DataPower</span><span class="tag">Guardium</span><span class="tag">QRadar</span><span class="tag">Instana</span><span class="tag">IBM i</span><span class="tag">VMware</span><span class="tag">AWS</span><span class="tag">CompTIA A+</span></div>
-    </article>
-  </div>
-</section>
-
-<section id="skills" class="full-only" aria-labelledby="skillTitle">
-  <div class="wrap">
-    <p class="eyebrow">Technical skills</p>
-    <h2 class="title" id="skillTitle">Tools and technologies</h2>
-    <div class="grid g3">
-      <div class="card skill rv"><h3>Programming &amp; Scripting</h3><span class="yrs">8+ years</span><div class="tags"><span class="tag">Python</span><span class="tag">Java</span><span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">SQL</span><span class="tag">Groovy</span><span class="tag">Shell scripting</span><span class="tag">Backend development</span></div></div>
-      <div class="card skill rv"><h3>APIs &amp; Integration</h3><span class="yrs">Hands-on</span><div class="tags"><span class="tag">REST APIs</span><span class="tag">Jira REST APIs</span><span class="tag">API integration</span><span class="tag">JSON</span><span class="tag">Webhooks</span><span class="tag">GraphQL</span><span class="tag">Postman</span><span class="tag">API Gateway</span></div></div>
-      <div class="card skill rv"><h3>Automation &amp; Productivity</h3><span class="yrs">Hands-on</span><div class="tags"><span class="tag">Python + Jira API automation</span><span class="tag">Jira automation</span><span class="tag">ScriptRunner</span><span class="tag">Reporting automation</span><span class="tag">Workflow automation</span><span class="tag">Executive dashboards</span></div></div>
-      <div class="card skill rv"><h3>Cloud &amp; Containers</h3><span class="yrs">Delivery and hands-on</span><div class="tags"><span class="tag">AWS</span><span class="tag">Microsoft Azure</span><span class="tag">Google Cloud</span><span class="tag">IBM Cloud</span><span class="tag">Kubernetes</span><span class="tag">Docker</span><span class="tag">Amazon EKS</span><span class="tag">Terraform</span><span class="tag">CloudFormation</span><span class="tag">Microservices</span></div></div>
-      <div class="card skill rv"><h3>DevOps &amp; CI/CD</h3><span class="yrs">7&ndash;8 years</span><div class="tags"><span class="tag">CI/CD pipelines</span><span class="tag">Jenkins</span><span class="tag">GitHub</span><span class="tag">GitLab</span><span class="tag">Bitbucket</span><span class="tag">Bamboo</span><span class="tag">SonarQube</span><span class="tag">Chef</span><span class="tag">Ansible</span><span class="tag">Release management</span><span class="tag">Deployment automation</span></div></div>
-      <div class="card skill rv"><h3>SRE &amp; Observability</h3><span class="yrs">3.5+ years direct SRE</span><div class="tags"><span class="tag">Incident management</span><span class="tag">Root cause analysis</span><span class="tag">MTTR improvement</span><span class="tag">Datadog</span><span class="tag">Prometheus</span><span class="tag">Grafana</span><span class="tag">ELK</span><span class="tag">Dynatrace</span><span class="tag">New Relic</span><span class="tag">CloudWatch</span><span class="tag">Azure Monitor</span><span class="tag">PagerDuty</span><span class="tag">ServiceNow</span></div></div>
-      <div class="card skill rv"><h3>Data &amp; Big Data</h3><span class="yrs">Working knowledge</span><div class="tags"><span class="tag">SQL</span><span class="tag">ETL</span><span class="tag">Data pipelines</span><span class="tag">Data warehousing</span><span class="tag">Looker</span><span class="tag">Oracle</span><span class="tag">PostgreSQL</span><span class="tag">SQL Server</span><span class="tag">MySQL</span><span class="tag">Apache Spark</span><span class="tag">Databricks</span></div></div>
-      <div class="card skill rv"><h3>Agile &amp; Delivery Tools</h3><span class="yrs">Core strength</span><div class="tags"><span class="tag">Scrum</span><span class="tag">Kanban</span><span class="tag">SAFe</span><span class="tag">Jira (Cloud, Server, Data Center)</span><span class="tag">Jira Align</span><span class="tag">Advanced Roadmaps</span><span class="tag">Confluence</span></div></div>
-      <div class="card skill rv"><h3>AI Tools</h3><span class="yrs">Applied</span><div class="tags"><span class="tag">ChatGPT</span><span class="tag">Azure OpenAI</span><span class="tag">GitHub Copilot</span><span class="tag">Amazon CodeWhisperer</span><span class="tag">Atlassian Rovo</span></div></div>
-    </div>
-  </div>
-</section>
-
-<section id="education" class="full-only" aria-labelledby="eduTitle">
-  <div class="wrap">
-    <p class="eyebrow">Education &amp; credentials</p>
-    <h2 class="title" id="eduTitle">Academic foundation and certifications</h2>
-    <div class="grid g2">
-      <div class="card rv">
-        <p class="cardTitle">Education</p>
-        <div class="eduItem"><span class="yr">2026</span><h3>Full Stack Developer Program</h3><p>Lyfter</p></div>
-        <div class="eduItem"><span class="yr">2020 &ndash; 2021</span><h3>Master of Business Administration (MBA)</h3><p>Master Cum Laude, M&aacute;laga, Spain &middot; 90+ score, academic recognition</p></div>
-        <div class="eduItem"><span class="yr">2020 &ndash; 2021</span><h3>Master of Project Management</h3><p>Master Cum Laude, M&aacute;laga, Spain &middot; 90+ score, academic recognition</p></div>
-        <div class="eduItem"><span class="yr">2007 &ndash; 2010</span><h3>Bachelor of Computer Science</h3><p>ULACIT, Costa Rica</p></div>
-      </div>
-      <div>
-        <div class="card rv">
-          <p class="cardTitle">Certifications</p>
-          <ul class="certs">
-            <li><span>Python Developer</span><b>2026</b></li>
-            <li><span>Certified ScrumMaster (CSM)</span><b>2026</b></li>
-            <li><span>Scrum Product Owner Certified (SPOC)</span><b>2026</b></li>
-            <li><span>AWS Certified Cloud Practitioner</span><b>2024</b></li>
-            <li><span>Kubernetes Fundamentals</span><b>2024</b></li>
-            <li><span>SAFe Practitioner</span><b>2017</b></li>
-          </ul>
+<body data-language="en" data-view="full"
+    data-title-en="Jose Zuniga | AI Workflows, Enablement &amp; Technical Delivery"
+    data-title-es="Jose Zuniga | Flujos de IA, formación y entrega técnica"><a class="skip" href="#main"><span
+            lang="en">Skip to content</span><span lang="es">Ir al contenido</span></a>
+    <header class="top">
+        <div class="wrap">
+            <div class="topline"><a class="brand" href="index.html"><span class="monogram">JZ</span><span>Jose
+                        Zuniga<small><span lang="en">AGILE DELIVERY &amp; COACHING</span><span lang="es">ENTREGA ÁGIL Y
+                                COACHING</span></small></span></a>
+                <div class="controls">
+                    <div class="segment" role="group" aria-label="Detail level"><button data-set-view="quick"
+                            aria-pressed="true"><span lang="en">Quick view</span><span lang="es">Vista
+                                rápida</span></button><button data-set-view="full" aria-pressed="false"><span
+                                lang="en">Full detail</span><span lang="es">Vista completa</span></button></div>
+                    <div class="segment language" role="group" aria-label="Language"><button data-set-language="en"
+                            aria-pressed="true" aria-label="English">EN</button><button data-set-language="es"
+                            aria-pressed="false" aria-label="Español">ES</button></div>
+                </div>
+            </div>
+            <nav class="nav" aria-label="Main navigation"><a href="index.html" aria-current="page"><span
+                        lang="en">Overview</span><span lang="es">Resumen</span></a><a href="projects.html"><span
+                        lang="en">Projects</span><span lang="es">Proyectos</span></a><a
+                    href="index.html#experience"><span lang="en">Career</span><span lang="es">Trayectoria</span></a><a
+                    href="index.html#skills"><span lang="en">Capabilities</span><span lang="es">Capacidades</span></a><a
+                    href="index.html#teaching"><span lang="en">Teaching</span><span lang="es">Formación</span></a><a
+                    href="index.html#credentials"><span lang="en">Credentials</span><span
+                        lang="es">Credenciales</span></a><a class="nav-contact" href="index.html#contact"><span
+                        lang="en">Contact</span><span lang="es">Contacto</span></a></nav>
         </div>
-        <div class="card rv" style="margin-top:16px">
-          <p class="cardTitle">Languages</p>
-          <ul class="certs">
-            <li><span>English</span><b>C2 &middot; Professional fluency</b></li>
-            <li><span>Spanish</span><b>Native</b></li>
-          </ul>
+    </header>
+    <main id="main" class="wrap">
+        <div class="hero" id="top">
+            <div>
+                <p class="name"><span lang="en">Hi, I'm</span><span lang="es">Hola, soy</span> <strong>Jose
+                        Zuniga</strong></p>
+                <p class="eyebrow"><span lang="en">AI Workflow Automation &amp; Enablement</span><span
+                        lang="es">Automatización y adopción de IA</span></p>
+                <h1><span lang="en">Useful AI.</span><span lang="es">IA útil.</span><br><span class="accent"><span
+                            lang="en">Better delivery.</span><span lang="es">Mejores entregas.</span></span></h1>
+                <p class="lead"><span lang="en">I build AI-assisted workflows and help teams put them to work. I combine
+                        hands-on automation with technical program management, Agile delivery and practical
+                        teaching.</span><span lang="es">Construyo flujos asistidos por IA y ayudo a los equipos a
+                        utilizarlos. Combino automatización práctica, gestión de programas técnicos, entrega ágil y
+                        formación.</span></p>
+                <div class="actions"><a class="btn primary" href="projects.html"><svg aria-hidden="true"
+                            focusable="false" viewBox="0 0 24 24">
+                            <path d="M12 3 3 8v9l9 5 9-5V8zM3 8l9 5 9-5M12 13v9M8 5l9 5"></path>
+                        </svg><span lang="en">Explore projects</span><span lang="es">Explorar proyectos</span></a><a
+                        class="btn" href="Jose_Zuniga_CV.pdf" rel="noopener" download="Jose_Zuniga_CV.pdf"><svg
+                            aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+                            <path d="M5 12h14m-6-6 6 6-6 6"></path>
+                        </svg><span lang="en">Download CV</span><span lang="es">Descargar CV</span></a><a class="btn"
+                        href="#contact"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+                            <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                            <path d="m3 6 9 7 9-7"></path>
+                        </svg><span lang="en">Contact me</span><span lang="es">Contactarme</span></a></div>
+                <p class="avail"><span lang="en">Based in Costa Rica · Open to fully remote and local roles</span><span
+                        lang="es">Costa Rica · Disponible para trabajo remoto y oportunidades locales</span></p>
+            </div>
+            <aside class="visual">
+                <p class="eyebrow"><span lang="en">How I contribute</span><span lang="es">Cómo contribuyo</span></p>
+                <div class="offer">
+                    <div class="symbol"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+                            <rect x="3" y="4" width="18" height="16" rx="3"></rect>
+                            <path d="M3 9h18M9 9v11M14 13h4M14 16h3"></path>
+                        </svg></div>
+                    <div>
+                        <h3><span lang="en">AI workflow implementation</span><span lang="es">Implementación de flujos de
+                                IA</span></h3>
+                        <p><span lang="en">Jira data, Python and JavaScript automation, reviewed AI
+                                recommendations</span><span lang="es">Datos de Jira, automatización con Python y
+                                JavaScript, recomendaciones de IA revisadas</span></p>
+                    </div>
+                </div>
+                <div class="offer">
+                    <div class="symbol"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+                            <circle cx="9" cy="8" r="3"></circle>
+                            <path d="M3 21v-3a6 6 0 0 1 12 0v3M16 5a3 3 0 0 1 0 6M20 21v-3a6 6 0 0 0-3-5"></path>
+                        </svg></div>
+                    <div>
+                        <h3><span lang="en">Technical program delivery</span><span lang="es">Entrega de programas
+                                técnicos</span></h3>
+                        <p><span lang="en">Customer priorities, capacity, risks and dependencies across distributed
+                                teams</span><span lang="es">Prioridades del cliente, capacidad, riesgos y dependencias
+                                de equipos distribuidos</span></p>
+                    </div>
+                </div>
+                <div class="offer">
+                    <div class="symbol"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+                            <path d="M12 3 3 8v9l9 5 9-5V8zM3 8l9 5 9-5M12 13v9M8 5l9 5"></path>
+                        </svg></div>
+                    <div>
+                        <h3><span lang="en">Teaching and enablement</span><span lang="es">Formación y adopción</span>
+                        </h3>
+                        <p><span lang="en">Practical demonstrations, team coaching and understandable
+                                technology</span><span lang="es">Demostraciones prácticas, acompañamiento a equipos y
+                                tecnología comprensible</span></p>
+                    </div>
+                </div>
+                <div class="visual-foot"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+                        <path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"></path>
+                    </svg><a href="#skills"><span lang="en">Explore the technical foundation</span><span
+                            lang="es">Explorar la base técnica</span></a></div>
+            </aside>
         </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="full-only" aria-label="Closing call to action">
-  <div class="wrap">
-    <div class="closing rv">
-      <h2>Let&rsquo;s build something reliable</h2>
-      <p>Complex cloud, DevOps, SRE and automation programs are where I add the most value: I can lead the delivery and I understand the code, the pipelines and the incidents behind it.</p>
-      <div class="btns">
-        <a class="btn primary" href="mailto:josean.111@gmail.com"><svg class="svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> Email me</a>
-        <a class="btn" href="https://calendar.app.google/YegybKZoepgHuMCa8" target="_blank" rel="noopener"><svg class="svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><polyline points="9 16 11 18 15 14"/></svg> Book a meeting</a>
-        <a class="btn" href="https://www.linkedin.com/in/jose-azuniga" target="_blank" rel="noopener"><svg class="svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg> LinkedIn</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-</main>
-
-<footer>
-  <div class="wrap">&copy; <span id="yr">2026</span> Jose Zuniga &middot; Senior Technical Program Manager &middot; Costa Rica</div>
-</footer>
-
-<script>
-(function(){
-  var root=document.documentElement;
-  var bQ=document.getElementById('btnQuick'), bF=document.getElementById('btnFull');
-
-  function setMode(mode,opts){
-    opts=opts||{};
-    root.setAttribute('data-mode',mode);
-    bQ.setAttribute('aria-pressed',mode==='quick');
-    bF.setAttribute('aria-pressed',mode==='full');
-    try{
-      var u=location.pathname+location.search+(mode==='full'?'#full':'');
-      history.replaceState(null,'',u);
-    }catch(e){}
-    if(!opts.silent) window.scrollTo({top:0,behavior:'smooth'});
-    observe();
-  }
-
-  bQ.addEventListener('click',function(){setMode('quick')});
-  bF.addEventListener('click',function(){setMode('full')});
-  var hint=document.getElementById('hintFull');
-  if(hint) hint.addEventListener('click',function(){setMode('full')});
-
-  // Default is quick view. A link ending in #full opens the detailed version.
-  if(location.hash==='#full'){ setMode('full',{silent:true}); }
-
-  // Scroll reveal
-  var io=null;
-  function observe(){
-    var els=document.querySelectorAll('.rv:not(.in)');
-    if(!('IntersectionObserver' in window)){ els.forEach(function(e){e.classList.add('in')}); return; }
-    if(!io){ io=new IntersectionObserver(function(entries){
-      entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
-    },{threshold:.12}); }
-    els.forEach(function(e){ io.observe(e); });
-  }
-  observe();
-
-  var y=document.getElementById('yr'); if(y) y.textContent=new Date().getFullYear();
-})();
-</script>
+        <div class="recent" id="ai-learning">
+            <div><strong><span lang="en">Recent AI learning · OpenAI Academy</span><span lang="es">Formación reciente en
+                        IA · OpenAI Academy</span></strong>
+                <p><a href="https://oaiacademy.credential.net/259fd7e7-61b6-4fa4-8aa5-629d209c9dbb" target="_blank"
+                        rel="noopener noreferrer">Agents and Workflows</a> · <a
+                        href="https://oaiacademy.credential.net/2a80a75d-92f9-4233-bc65-f0860ee3c129" target="_blank"
+                        rel="noopener noreferrer">Applied AI Foundations</a> · <a
+                        href="https://oaiacademy.credential.net/3248ace3-2fa0-4410-a9ff-d85eadae9a3d" target="_blank"
+                        rel="noopener noreferrer">AI Foundations</a></p>
+            </div><a href="#credentials" target="_blank" rel="noopener noreferrer"><span lang="en">All learning and
+                    credentials</span><span lang="es">Toda la formación y credenciales</span></a>
+        </div>
+        <div class="metrics">
+            <div class="metric"><strong>~80%</strong>
+                <p><small><span lang="en">Reporting work automated</span><span lang="es">Automatización de
+                            reportes</span></small><span lang="en">iTree · Retrospective effort estimate</span><span
+                        lang="es">iTree · Estimación del esfuerzo</span></p>
+            </div>
+            <div class="metric"><strong>65% → 85%</strong>
+                <p><small><span lang="en">Approx. sprint predictability</span><span lang="es">Predictibilidad aproximada
+                            del sprint</span></small><span lang="en">Optiva · Capacity-based planning</span><span
+                        lang="es">Optiva · Planificación según capacidad</span></p>
+            </div>
+            <div class="metric"><strong>~25%</strong>
+                <p><small><span lang="en">Higher release throughput</span><span lang="es">Mayor volumen de
+                            publicaciones</span></small><span lang="en">Equifax · Delivery improvement</span><span
+                        lang="es">Equifax · Mejora de entregas</span></p>
+            </div>
+        </div>
+        <div class="companies"><span class="label"><span lang="en">Career experience</span><span lang="es">Experiencia
+                    profesional</span></span><b>iTree Training</b><b>IBM</b><b>Optiva <small><span lang="en">via
+                        Crossover</span><span lang="es">vía Crossover</span></small></b><b>Equifax</b><b>HP</b></div>
+        <section id="overview">
+            <div class="section-head">
+                <div>
+                    <p class="eyebrow"><span lang="en">What I bring</span><span lang="es">Mi aporte</span></p>
+                    <h2><span lang="en">Turn a useful idea into a workflow people can use.</span><span
+                            lang="es">Convertir una buena idea en un flujo que las personas puedan usar.</span></h2>
+                </div>
+            </div>
+            <div class="grid">
+                <article class="card"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+                        <rect x="3" y="4" width="18" height="16" rx="3"></rect>
+                        <path d="M3 9h18M9 9v11M14 13h4M14 16h3"></path>
+                    </svg>
+                    <h3><span lang="en">AI and automation</span><span lang="es">IA y automatización</span></h3>
+                    <p><span lang="en">I connect data, scripts and AI tools to support planning, reporting and
+                            follow-through, with human review where decisions matter.</span><span lang="es">Conecto
+                            datos, scripts y herramientas de IA para apoyar la planificación, los reportes y el
+                            seguimiento, con revisión humana de las decisiones.</span></p>
+                </article>
+                <article class="card"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+                        <circle cx="9" cy="8" r="3"></circle>
+                        <path d="M3 21v-3a6 6 0 0 1 12 0v3M16 5a3 3 0 0 1 0 6M20 21v-3a6 6 0 0 0-3-5"></path>
+                    </svg>
+                    <h3><span lang="en">Delivery and product focus</span><span lang="es">Entrega y enfoque de
+                            producto</span></h3>
+                    <p><span lang="en">I translate customer needs into requirements, priorities and roadmaps, and
+                            coordinate engineering teams through changing constraints.</span><span lang="es">Traduzco
+                            necesidades del cliente en requisitos, prioridades y hojas de ruta; coordino equipos de
+                            ingeniería ante restricciones cambiantes.</span></p>
+                </article>
+                <article class="card"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+                        <path d="M12 3 3 8v9l9 5 9-5V8zM3 8l9 5 9-5M12 13v9M8 5l9 5"></path>
+                    </svg>
+                    <h3><span lang="en">Practical enablement</span><span lang="es">Formación práctica</span></h3>
+                    <p><span lang="en">I explain complex tools, facilitate teams and build confidence through
+                            demonstrations, vendor labs and hands-on exercises.</span><span lang="es">Explico
+                            herramientas complejas, facilito equipos y desarrollo confianza con demostraciones,
+                            laboratorios y ejercicios prácticos.</span></p>
+                </article>
+            </div>
+        </section>
+        <section id="selected">
+            <div class="section-head">
+                <div>
+                    <p class="eyebrow"><span lang="en">Selected evidence</span><span lang="es">Experiencia
+                            aplicada</span></p>
+                    <h2><span lang="en">See how I put it into practice.</span><span lang="es">Cómo lo llevo a la
+                            práctica.</span></h2>
+                </div><a class="btn" href="projects.html"><span lang="en">All project case studies</span><span
+                        lang="es">Todos los proyectos</span><svg aria-hidden="true" focusable="false"
+                        viewBox="0 0 24 24">
+                        <path d="M5 12h14m-6-6 6 6-6 6"></path>
+                    </svg></a>
+            </div>
+            <div class="grid">
+                <article class="card"><span class="pill"><span lang="en">Independent project · November 2026</span><span
+                            lang="es">Proyecto independiente · noviembre de 2026</span></span>
+                    <h3><span lang="en">TUMzi: building a learning experience</span><span lang="es">TUMzi: crear una
+                            experiencia de aprendizaje</span></h3>
+                    <p><span lang="en">A visual English-learning prototype, built with Python, FastAPI and JavaScript. I
+                            iterated on the reading interface and explored local coding-agent configuration through
+                            Ollama.</span><span lang="es">Un prototipo visual para aprender inglés, creado con Python,
+                            FastAPI y JavaScript. Mejoré la interfaz de lectura y exploré la configuración de un agente
+                            de código local con Ollama.</span></p><a class="card-link" href="projects.html#tumzi"><span
+                            lang="en">Read the case study</span><span lang="es">Ver el proyecto</span><svg
+                            aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+                            <path d="M5 12h14m-6-6 6 6-6 6"></path>
+                        </svg></a>
+                </article>
+                <article class="card"><span class="pill">iTree Training</span>
+                    <h3><span lang="en">Jira sprint analytics and AI-assisted delivery</span><span lang="es">Análisis de
+                            sprints de Jira y entrega asistida por IA</span></h3>
+                    <p><span lang="en">Automated an estimated 80% of my reporting effort, freeing time for planning,
+                            stakeholder communication and team support. The outputs support planning, capacity
+                            discussions, retrospectives and project-status dashboards.</span><span lang="es">Automaticé
+                            aproximadamente el 80% de mi trabajo de reportes. Los resultados apoyan planificación,
+                            capacidad, retrospectivas y seguimiento del proyecto.</span></p><a class="card-link"
+                        href="projects.html#sprint-audit"><span lang="en">Read the case study</span><span lang="es">Ver
+                            el proyecto</span><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+                            <path d="M5 12h14m-6-6 6 6-6 6"></path>
+                        </svg></a>
+                </article>
+                <article class="card"><span class="pill">Optiva via Crossover</span>
+                    <h3><span lang="en">Capacity-based sprint planning</span><span lang="es">Planificación según
+                            capacidad</span></h3>
+                    <p><span lang="en">Aligned sprint planning with changing allocations and delivery risks. Sprint
+                            predictability improved from approximately 65% to 85%.</span><span lang="es">Alineé la
+                            planificación con las asignaciones y los riesgos. La predictibilidad de los sprints pasó de
+                            aproximadamente un 65% a un 85%.</span></p><a class="card-link"
+                        href="projects.html#sprint-planning"><span lang="en">Read the case study</span><span
+                            lang="es">Ver el proyecto</span><svg aria-hidden="true" focusable="false"
+                            viewBox="0 0 24 24">
+                            <path d="M5 12h14m-6-6 6 6-6 6"></path>
+                        </svg></a>
+                </article>
+            </div>
+        </section>
+        <section class="quick-only" id="career-snapshot">
+            <div class="section-head">
+                <div>
+                    <p class="eyebrow"><span lang="en">Career snapshot</span><span lang="es">Trayectoria</span></p>
+                    <h2><span lang="en">Delivery experience with technical depth.</span><span lang="es">Experiencia de
+                            entrega con base técnica.</span></h2>
+                </div><a class="btn" href="#experience"><span lang="en">Full career history</span><span
+                        lang="es">Trayectoria completa</span></a>
+            </div>
+            <div class="grid">
+                <article class="card"><span class="pill">2024 – Present</span>
+                    <h3>iTree Training</h3>
+                    <p><span lang="en">Senior Technical Program Manager / Product Owner. Customer software delivery,
+                            team facilitation and Jira reporting automation.</span><span lang="es">Senior Technical
+                            Program Manager / Product Owner. Entrega de software para clientes, facilitación y
+                            automatización de reportes de Jira.</span></p>
+                </article>
+                <article class="card"><span class="pill">2021 – 2024 / 2019 – 2021</span>
+                    <h3>IBM / Optiva via Crossover</h3>
+                    <p><span lang="en">IBM Site Reliability Engineer; previously Scrum Master / Engineering Project
+                            Manager supporting distributed delivery at Optiva.</span><span lang="es">Site Reliability
+                            Engineer en IBM; anteriormente Scrum Master / Engineering Project Manager para equipos
+                            distribuidos en Optiva.</span></p>
+                </article>
+                <article class="card"><span class="pill">2010 – 2019 / 2008 – 2010</span>
+                    <h3>Equifax / HP</h3>
+                    <p><span lang="en">Progressed through enterprise support, technical project management and
+                            engineering delivery. Built teams, improved releases and modernized tooling.</span><span
+                            lang="es">Progresé desde soporte empresarial hacia gestión de proyectos técnicos y entregas
+                            de ingeniería. Desarrollé equipos, mejoré publicaciones y modernicé herramientas.</span></p>
+                </article>
+            </div>
+            <p><span lang="en">Four active SCRUMstudy certifications and three OpenAI Academy courses support ongoing
+                    learning. Independent instruction continues alongside delivery work.</span><span lang="es">Cuatro
+                    certificaciones activas de SCRUMstudy y tres cursos de OpenAI Academy complementan el aprendizaje.
+                    Continúo impartiendo formación independiente junto con el trabajo de entrega.</span> <a
+                    href="#credentials"><span lang="en">View credentials</span><span lang="es">Ver
+                        credenciales</span></a></p>
+        </section>
+        <section id="experience" class="full-only">
+            <div class="section-head">
+                <div>
+                    <p class="eyebrow"><span lang="en">Full detail · Career</span><span lang="es">Vista completa ·
+                            Trayectoria</span></p>
+                    <h2><span lang="en">Career and responsibilities</span><span lang="es">Trayectoria y
+                            responsabilidades</span></h2>
+                </div>
+                <p><span lang="en">Most recent first. Independent instruction runs alongside employment.</span><span
+                        lang="es">De lo más reciente a lo más antiguo. La formación independiente se desarrolla en
+                        paralelo con el empleo.</span></p>
+            </div>
+            <article class="job">
+                <div class="meta"><span><span lang="en">Sep 2024 - Present</span><span lang="es">Sep 2024 -
+                            Actualidad</span></span>
+                    <p class="company"><span lang="en">iTree Training</span><span lang="es">iTree Training</span></p>
+                </div>
+                <div>
+                    <h3>Senior Technical Program Manager / Product Owner</h3>
+                    <p class="location"><span lang="en">Remote, Costa Rica</span><span lang="es">Remoto · Costa
+                            Rica</span></p>
+                    <ul>
+                        <li><span lang="en">Lead Agile delivery across customer web, mobile and support applications,
+                                coordinating concurrent projects, managers and technical leads across distributed
+                                teams.</span><span lang="es">Lidero la entrega ágil de aplicaciones web, móviles y de
+                                soporte para clientes, coordinando proyectos simultáneos, responsables técnicos y
+                                equipos distribuidos.</span></li>
+                        <li><span lang="en">Facilitate Scrum events and manage capacity, dependencies, risks, budgets
+                                and forecasts; translate customer needs into backlog priorities, acceptance criteria and
+                                roadmaps.</span><span lang="es">Facilito los eventos Scrum y gestiono capacidad,
+                                dependencias, riesgos, presupuestos y previsiones; traduzco necesidades del cliente en
+                                prioridades, criterios de aceptación y hojas de ruta.</span></li>
+                        <li><span lang="en">Built Python and JavaScript/Google Apps Script versions of Jira sprint
+                                analytics, reconstructing issue histories and scope changes; automated an estimated 80%
+                                of reporting work, freeing time for planning, stakeholder communication and team
+                                support.</span><span lang="es">Desarrollé versiones en Python y JavaScript con Google
+                                Apps Script para analizar sprints de Jira y reconstruir historiales y cambios de
+                                alcance; automaticé aproximadamente el 80% del trabajo de reportes.</span></li>
+                        <li><span lang="en">Configure AI-assisted planning and retrospective workflows using ChatGPT,
+                                Claude and project sources; review recommendations and use connected workflows to update
+                                tasks where appropriate.</span><span lang="es">Configuro flujos de planificación y
+                                retrospectivas asistidos por IA con ChatGPT, Claude y fuentes del proyecto; reviso las
+                                recomendaciones y utilizo integraciones para actualizar tareas cuando
+                                corresponde.</span></li>
+                    </ul>
+                </div>
+            </article>
+            <article class="job">
+                <div class="meta"><span><span lang="en">Jan 2021 - Present</span><span lang="es">Ene 2021 -
+                            Actualidad</span></span>
+                    <p class="company"><span lang="en">Self-employed</span><span lang="es">Independiente</span></p>
+                </div>
+                <div>
+                    <h3>Global Technical Instructor</h3>
+                    <p class="location"><span lang="en">Remote, AMER, EMEA and APAC</span><span lang="es">Remoto · AMER,
+                            EMEA y APAC</span></p>
+                    <ul>
+                        <li><span lang="en">Deliver enterprise technical training through LearnQuest and Netec for
+                                clients including IBM and Walmart, alongside employment across AMER, EMEA and
+                                APAC.</span><span lang="es">Imparto formación técnica empresarial mediante LearnQuest y
+                                Netec para clientes como IBM y Walmart, en AMER, EMEA y APAC, en paralelo con mi
+                                empleo.</span></li>
+                        <li><span lang="en">Lead live demonstrations, supplied lab exercises and troubleshooting
+                                discussions across IBM platforms and one-week engineering onboarding bootcamps; create
+                                or adapt selected exercises.</span><span lang="es">Dirijo demostraciones, laboratorios
+                                proporcionados y discusiones de diagnóstico en plataformas IBM y programas de
+                                incorporación de ingeniería; creo o adapto ejercicios cuando es necesario.</span></li>
+                        <li><span lang="en">Partner with VMEdu to deliver Scrum Developer Certified, SCRUMstudy Agile
+                                Master Certified, Scrum Product Owner Certified and Scrum Master Certified
+                                courses.</span><span lang="es">Colaboro con VMEdu para impartir cursos Scrum Developer
+                                Certified, SCRUMstudy Agile Master Certified, Scrum Product Owner Certified y Scrum
+                                Master Certified.</span></li>
+                    </ul>
+                </div>
+            </article>
+            <article class="job">
+                <div class="meta"><span><span lang="en">Mar 2021 - Sep 2024</span><span lang="es">Mar 2021 - Sep
+                            2024</span></span>
+                    <p class="company"><span lang="en">IBM</span><span lang="es">IBM</span></p>
+                </div>
+                <div>
+                    <h3>Site Reliability Engineer</h3>
+                    <p class="location"><span lang="en">Remote, Costa Rica</span><span lang="es">Remoto · Costa
+                            Rica</span></p>
+                    <ul>
+                        <li><span lang="en">Administered IBM QRadar on Cloud SaaS customer environments, including
+                                Linux, containers and Kubernetes; handled high-severity incidents, root cause analysis
+                                and postmortems, improving MTTR by approximately 30%.</span><span lang="es">Administré
+                                entornos SaaS de IBM QRadar on Cloud, incluidos Linux, contenedores y Kubernetes; atendí
+                                incidentes críticos, análisis de causa raíz y revisiones posteriores, con una reducción
+                                aproximada del 30% en MTTR.</span></li>
+                        <li><span lang="en">Tuned Instana monitoring metrics and thresholds, used New Relic and IBM
+                                Cloud monitoring, and automated license-capacity and component-configuration checks to
+                                detect issues earlier and prevent recurrence.</span><span lang="es">Ajusté métricas y
+                                umbrales de Instana; utilicé New Relic y monitoreo de IBM Cloud y automaticé
+                                validaciones de capacidad de licencias y configuración para detectar problemas y evitar
+                                recurrencias.</span></li>
+                        <li><span lang="en">Coordinated quarterly patching for assigned enterprise customers across a
+                                global service team; executed and adjusted Ansible procedures around customer
+                                maintenance windows.</span><span lang="es">Coordiné ciclos de parches para clientes
+                                empresariales, ejecutando y ajustando procedimientos Ansible según sus ventanas de
+                                mantenimiento.</span></li>
+                    </ul>
+                </div>
+            </article>
+            <article class="job">
+                <div class="meta"><span><span lang="en">Sep 2019 - Mar 2021</span><span lang="es">Sep 2019 - Mar
+                            2021</span></span>
+                    <p class="company"><span lang="en">Crossover</span><span lang="es">Crossover</span></p>
+                </div>
+                <div>
+                    <h3>Scrum Master / Engineering Project Manager</h3>
+                    <p class="location"><span lang="en">Remote, client assignment to Optiva</span><span lang="es">Remoto
+                            · Asignación a Optiva</span></p>
+                    <ul>
+                        <li><span lang="en">Progressed from L3 Jira support into delivery and engineering leadership
+                                early in the engagement; oversaw distributed teams through managers and specialist
+                                engineers.</span><span lang="es">Pasé de soporte Jira de nivel tres a liderazgo de
+                                entrega e ingeniería; coordiné responsables de equipos y especialistas
+                                distribuidos.</span></li>
+                        <li><span lang="en">Improved sprint predictability from 65% to 85% through capacity-based
+                                planning and operational risk management.</span><span lang="es">Mejoré la
+                                predictibilidad de los sprints del 65% al 85% mediante planificación basada en capacidad
+                                y gestión del riesgo operativo.</span></li>
+                        <li><span lang="en">Consolidated multiple work-management and support tools into Jira Service
+                                Desk through a dedicated consolidation project; personally developed Groovy/ScriptRunner
+                                workflows, calculated fields, conditional behavior and migration logic.</span><span
+                                lang="es">Consolidé herramientas de trabajo y soporte en Jira Service Desk; desarrollé
+                                personalmente lógica Groovy y ScriptRunner, campos calculados, comportamientos
+                                condicionales y migración.</span></li>
+                        <li><span lang="en">Led customer infrastructure delivery across AWS and GCP using Terraform,
+                                GitLab and Jenkins; translated compute, network, access and connectivity requirements
+                                into provisioned environments and capacity adjustments.</span><span lang="es">Lideré la
+                                entrega de infraestructura para clientes en AWS y GCP con Terraform, GitLab y Jenkins;
+                                traduje requisitos de cómputo, red, acceso y conectividad en entornos y ajustes de
+                                capacidad.</span></li>
+                    </ul>
+                </div>
+            </article>
+            <article class="job">
+                <div class="meta"><span><span lang="en">Nov 2015 - Sep 2019</span><span lang="es">Nov 2015 - Sep
+                            2019</span></span>
+                    <p class="company"><span lang="en">Equifax</span><span lang="es">Equifax</span></p>
+                </div>
+                <div>
+                    <h3>Engineering Project Manager</h3>
+                    <p class="location"><span lang="en">Costa Rica</span><span lang="es">Costa Rica</span></p>
+                    <ul>
+                        <li><span lang="en">Led enterprise tooling, CI/CD and cloud modernization across support and
+                                development teams; migrated self-managed Jira and Confluence from bare metal to AWS/GCP
+                                infrastructure with the team.</span><span lang="es">Lideré modernización de herramientas
+                                empresariales, CI/CD y nube en equipos de soporte y desarrollo; migré Jira y Confluence
+                                autogestionados desde servidores físicos hacia AWS y GCP junto con el equipo.</span>
+                        </li>
+                        <li><span lang="en">Implemented and coordinated integrations using Git, Jenkins, Sonatype Nexus
+                                and Atlassian tools; improved deployment speed by approximately 34% and release
+                                throughput by approximately 25%.</span><span lang="es">Implementé y coordiné
+                                integraciones con Git, Jenkins, Sonatype Nexus y herramientas Atlassian; mejoré
+                                aproximadamente un 34% la velocidad de despliegue y un 25% el volumen de versiones
+                                publicadas.</span></li>
+                        <li><span lang="en">Automated reporting with Python, JavaScript, SQL and Jira REST APIs,
+                                reducing manual effort by approximately 80% in the later implementation.</span><span
+                                lang="es">Automaticé reportes con Python, JavaScript, SQL y las API REST de Jira,
+                                reduciendo aproximadamente un 80% el esfuerzo manual en la implementación
+                                posterior.</span></li>
+                        <li><span lang="en">Delivered secure acquisition-related Java/SVN code transfer and contributed
+                                to an Amazon Lex support chatbot through intent/request classification, knowledge-source
+                                design and configuration.</span><span lang="es">Desarrollé transferencia segura de
+                                código Java/SVN asociada a una adquisición y participé en un chatbot de soporte con
+                                Amazon Lex, clasificando solicitudes y configurando fuentes de conocimiento.</span></li>
+                    </ul>
+                </div>
+            </article>
+            <article class="job">
+                <div class="meta"><span><span lang="en">Mar 2012 - Nov 2015</span><span lang="es">Mar 2012 - Nov
+                            2015</span></span>
+                    <p class="company"><span lang="en">Equifax</span><span lang="es">Equifax</span></p>
+                </div>
+                <div>
+                    <h3>Technical Project Manager</h3>
+                    <p class="location"><span lang="en">Costa Rica</span><span lang="es">Costa Rica</span></p>
+                    <ul>
+                        <li><span lang="en">Led support and development workstreams using Kanban and Scrum; hired and
+                                onboarded junior engineers, coached English communication, and managed one-to-ones,
+                                SMART goals and performance reviews.</span><span lang="es">Lideré líneas de soporte y
+                                desarrollo con Kanban y Scrum; contraté y capacité ingenieros junior, apoyé su
+                                comunicación en inglés y gestioné reuniones individuales, objetivos SMART y
+                                evaluaciones.</span></li>
+                        <li><span lang="en">Established knowledge resources and development/UAT environments;
+                                coordinated enterprise application upgrades, LDAP role mapping and operational reporting
+                                automation that reduced manual effort by approximately 60%.</span><span
+                                lang="es">Establecí recursos de conocimiento y entornos de desarrollo y UAT; coordiné
+                                actualizaciones, mapeo de roles LDAP y automatización de reportes que redujo
+                                aproximadamente un 60% el esfuerzo manual.</span></li>
+                    </ul>
+                </div>
+            </article>
+            <article class="job">
+                <div class="meta"><span><span lang="en">Oct 2010 - Mar 2012</span><span lang="es">Oct 2010 - Mar
+                            2012</span></span>
+                    <p class="company"><span lang="en">Equifax</span><span lang="es">Equifax</span></p>
+                </div>
+                <div>
+                    <h3>Technical Support Team Lead</h3>
+                    <p class="location"><span lang="en">Costa Rica</span><span lang="es">Costa Rica</span></p>
+                    <ul>
+                        <li><span lang="en">Provided L3 support and led enterprise application operations for HP PPM and
+                                Quality Center, gaining production autonomy and coordinating a growing Costa Rica
+                                support function.</span><span lang="es">Atendí soporte de nivel tres y lideré
+                                operaciones para HP PPM y Quality Center, obteniendo autonomía en producción y
+                                coordinando la creciente función de soporte en Costa Rica.</span></li>
+                        <li><span lang="en">Improved support workflows and knowledge sharing in a 24/7 service
+                                environment; the broader support operation handled a sustained monthly ticket
+                                workload.</span><span lang="es">Mejoré flujos de atención y transferencia de
+                                conocimiento en un servicio continuo de soporte empresarial.</span></li>
+                    </ul>
+                </div>
+            </article>
+            <article class="job">
+                <div class="meta"><span><span lang="en">Jul 2008 - Oct 2010</span><span lang="es">Jul 2008 - Oct
+                            2010</span></span>
+                    <p class="company"><span lang="en">HP</span><span lang="es">HP</span></p>
+                </div>
+                <div>
+                    <h3>Technical Support Engineer</h3>
+                    <p class="location"><span lang="en">Costa Rica</span><span lang="es">Costa Rica</span></p>
+                    <ul>
+                        <li><span lang="en">Resolved HP PPM support tickets for global customers using WebEx, Java,
+                                Oracle SQL, server logs and a dedicated test installation.</span><span lang="es">Resolví
+                                solicitudes globales de soporte de HP PPM mediante WebEx, Java, Oracle SQL, registros
+                                del servidor y una instalación de pruebas dedicada.</span></li>
+                        <li><span lang="en">Built a knowledge-base structure covering approximately 80% of recurring
+                                ticket scenarios and installed a new non-production HP PPM environment for reproduction
+                                and installation testing.</span><span lang="es">Construí una base de conocimiento que
+                                cubría aproximadamente el 80% de los escenarios recurrentes e instalé un entorno nuevo
+                                de HP PPM para reproducir problemas y probar instalaciones.</span></li>
+                    </ul>
+                </div>
+            </article>
+        </section>
+        <section id="skills" class="full-only">
+            <div class="section-head">
+                <div>
+                    <p class="eyebrow"><span lang="en">Technical foundation</span><span lang="es">Base técnica</span>
+                    </p>
+                    <h2><span lang="en">The depth behind the delivery.</span><span lang="es">La experiencia detrás de la
+                            entrega.</span></h2>
+                </div>
+                <p><span lang="en">Hands-on practice, leadership and delivery coordination are distinguished
+                        below.</span><span lang="es">A continuación se distingue la práctica directa, el liderazgo y la
+                        coordinación.</span></p>
+            </div>
+            <div class="skillgrid">
+                <article class="card skill">
+                    <p class="eyebrow"><span lang="en">Applied workflows</span><span lang="es">Flujos aplicados</span>
+                    </p>
+                    <h3><span lang="en">AI workflow practice</span><span lang="es">Práctica de flujos de IA</span></h3>
+                    <p><span lang="en">ChatGPT; Claude; Azure OpenAI infrastructure checks; GitHub Copilot review and
+                            scaffolding; Rovo; Notion; Microsoft Copilot; selected Zapier workflows. Structured inputs,
+                            prompt/context configuration and human review. Local coding-agent learning with
+                            Ollama/Qwen.</span><span lang="es">ChatGPT; Claude; validaciones de infraestructura con
+                            Azure OpenAI; revisión y estructuras de código con GitHub Copilot; Rovo; Notion; Microsoft
+                            Copilot; flujos seleccionados de Zapier. Datos estructurados, configuración de contexto y
+                            revisión humana. Aprendizaje de agentes locales con Ollama/Qwen.</span></p>
+                </article>
+                <article class="card skill">
+                    <p class="eyebrow"><span lang="en">Independent project</span><span lang="es">Proyecto
+                            independiente</span></p>
+                    <h3><span lang="en">Product prototyping</span><span lang="es">Prototipos de producto</span></h3>
+                    <p><span lang="en">TUMzi: Python, FastAPI, Pydantic, HTTPX, HTML/CSS, JavaScript, JSON and the Web
+                            Speech API. Visual reading guides, local vocabulary and illustrated navigation. Full-stack
+                            studies at Lyfter are in progress.</span><span lang="es">TUMzi: Python, FastAPI, Pydantic,
+                            HTTPX, HTML/CSS, JavaScript, JSON y Web Speech API. Guías visuales de lectura, vocabulario
+                            local y navegación ilustrada. Formación full stack en Lyfter en curso.</span></p>
+                </article>
+                <article class="card skill">
+                    <p class="eyebrow"><span lang="en">Practice</span><span lang="es">Práctica</span></p>
+                    <h3><span lang="en">Agile and coaching</span><span lang="es">Agilidad y coaching</span></h3>
+                    <p><span lang="en">Scrum; Kanban; team facilitation; sprint planning; retrospectives; coaching;
+                            mentoring; stakeholder communication; Waterfall where appropriate.</span><span
+                            lang="es">Scrum; Kanban; facilitación; planificación de sprints; retrospectivas; coaching;
+                            mentoría; comunicación con interesados; Waterfall cuando corresponde.</span></p>
+                </article>
+                <article class="card skill">
+                    <p class="eyebrow"><span lang="en">Delivery and management</span><span lang="es">Entrega y
+                            gestión</span></p>
+                    <h3><span lang="en">Product and program leadership</span><span lang="es">Liderazgo de producto y
+                            programas</span></h3>
+                    <p><span lang="en">Backlog ordering; acceptance criteria; roadmaps; risk and dependency management;
+                            capacity; budgets and forecasts; hiring; performance reviews; managers and technical
+                            leads.</span><span lang="es">Priorización del backlog; criterios de aceptación; hojas de
+                            ruta; riesgos y dependencias; capacidad; presupuestos; contratación; evaluaciones;
+                            responsables técnicos y gerentes.</span></p>
+                </article>
+                <article class="card skill">
+                    <p class="eyebrow"><span lang="en">Hands-on</span><span lang="es">Uso práctico</span></p>
+                    <h3><span lang="en">Jira and enterprise platforms</span><span lang="es">Jira y plataformas
+                            empresariales</span></h3>
+                    <p><span lang="en">Jira; Confluence; ScriptRunner; Groovy; service portals; custom fields; JQL; Jira
+                            Align; Advanced Roadmaps; LDAP role mapping; Workday; Trello; HP PPM and Quality
+                            Center.</span><span lang="es">Jira; Confluence; ScriptRunner; Groovy; portales; campos
+                            personalizados; JQL; Jira Align; Advanced Roadmaps; mapeo LDAP; Workday; Trello; HP PPM y
+                            Quality Center.</span></p>
+                </article>
+                <article class="card skill">
+                    <p class="eyebrow"><span lang="en">Hands-on</span><span lang="es">Uso práctico</span></p>
+                    <h3><span lang="en">Automation and testing</span><span lang="es">Automatización y pruebas</span>
+                    </h3>
+                    <p><span lang="en">Python; JavaScript; Google Apps Script; Java; SQL; REST APIs; Postman; webhooks;
+                            JSON/XML; Selenium WebDriver; Playwright; PostgreSQL; SQL Server; MySQL.</span><span
+                            lang="es">Python; JavaScript; Google Apps Script; Java; SQL; API REST; Postman; webhooks;
+                            JSON/XML; Selenium WebDriver; Playwright; PostgreSQL; SQL Server; MySQL.</span></p>
+                </article>
+                <article class="card skill">
+                    <p class="eyebrow"><span lang="en">Implementation and delivery</span><span lang="es">Implementación
+                            y entrega</span></p>
+                    <h3><span lang="en">Cloud and CI/CD</span><span lang="es">Nube y CI/CD</span></h3>
+                    <p><span lang="en">AWS; GCP; IBM Cloud; Terraform; CloudFormation; GitLab; Jenkins; Sonatype Nexus;
+                            Git/SVN; Bamboo; OpenStack; Docker; Kubernetes; deployment validation and resource
+                            optimization.</span><span lang="es">AWS; GCP; IBM Cloud; Terraform; CloudFormation; GitLab;
+                            Jenkins; Sonatype Nexus; Git/SVN; Bamboo; OpenStack; Docker; Kubernetes; validación de
+                            despliegues y optimización de recursos.</span></p>
+                </article>
+                <article class="card skill">
+                    <p class="eyebrow"><span lang="en">Production operations</span><span lang="es">Operación de
+                            producción</span></p>
+                    <h3><span lang="en">SRE and observability</span><span lang="es">SRE y observabilidad</span></h3>
+                    <p><span lang="en">Linux; incident management; RCA; postmortems; Instana; New Relic; Dynatrace;
+                            Datadog; Prometheus; Grafana; AppDynamics; CloudWatch; PagerDuty; ServiceNow; Ansible
+                            execution and adjustments.</span><span lang="es">Linux; incidentes; causa raíz; revisiones
+                            posteriores; Instana; New Relic; Dynatrace; Datadog; Prometheus; Grafana; AppDynamics;
+                            CloudWatch; PagerDuty; ServiceNow; ejecución y ajustes de Ansible.</span></p>
+                </article>
+                <article class="card skill">
+                    <p class="eyebrow"><span lang="en">Delivery coordination</span><span lang="es">Coordinación de
+                            entrega</span></p>
+                    <h3><span lang="en">Additional engineering exposure</span><span lang="es">Experiencia de
+                            coordinación técnica</span></h3>
+                    <p><span lang="en">Node.js, React and Spark delivery coordination. Full-stack learning is in
+                            progress; these are separate from independently verified production development
+                            responsibilities.</span><span lang="es">Coordinación de entrega con Node.js, React y Spark.
+                            La formación full stack está en curso; se distingue de responsabilidades de desarrollo
+                            directo en producción.</span></p>
+                </article>
+            </div>
+        </section>
+        <section id="teaching" class="full-only">
+            <div class="section-head">
+                <div>
+                    <p class="eyebrow"><span lang="en">Ongoing independent instruction</span><span lang="es">Formación
+                            independiente actual</span></p>
+                    <h2><span lang="en">Explain clearly. Build capability.</span><span lang="es">Explicar con claridad.
+                            Desarrollar capacidades.</span></h2>
+                </div>
+            </div>
+            <div class="training-grid">
+                <div class="card">
+                    <h3><span lang="en">Scrum training and team development</span><span lang="es">Formación Scrum y
+                            desarrollo de equipos</span></h3>
+                    <p><span lang="en">Through VMEdu, I deliver Scrum Master Certified, Scrum Product Owner Certified,
+                            Scrum Developer Certified and SCRUMstudy Agile Master Certified courses.</span><span
+                            lang="es">Mediante VMEdu imparto cursos Scrum Master Certified, Scrum Product Owner
+                            Certified, Scrum Developer Certified y SCRUMstudy Agile Master Certified.</span></p>
+                    <p><span lang="en">My background includes technical onboarding, mentoring, English communication
+                            coaching and developing junior engineers.</span><span lang="es">Mi experiencia incluye
+                            incorporación técnica, mentoría, apoyo a la comunicación en inglés y desarrollo de
+                            ingenieros junior.</span></p><a class="card-link"
+                        href="mailto:josean.111@gmail.com?subject=Training%20enquiry"><span lang="en">Discuss
+                            training</span><span lang="es">Consultar sobre formación</span><svg aria-hidden="true"
+                            focusable="false" viewBox="0 0 24 24">
+                            <path d="M5 12h14m-6-6 6 6-6 6"></path>
+                        </svg></a>
+                </div>
+                <div class="card">
+                    <h3><span lang="en">Enterprise technical instruction</span><span lang="es">Formación técnica
+                            empresarial</span></h3>
+                    <p><span lang="en">I teach through LearnQuest and Netec across AMER, EMEA and APAC, including IBM
+                            enterprise courses and Walmart engineering onboarding bootcamps.</span><span
+                            lang="es">Imparto formación mediante LearnQuest y Netec en AMER, EMEA y APAC, incluidos
+                            cursos empresariales IBM y programas de incorporación de ingeniería para Walmart.</span></p>
+                    <p><span lang="en">Live demonstrations, guided vendor labs and selected original or adapted
+                            exercises connect concepts to practical operations.</span><span lang="es">Las
+                            demostraciones, laboratorios del proveedor y ejercicios originales o adaptados conectan
+                            conceptos con la operación práctica.</span></p>
+                </div>
+            </div>
+            <details class="full-only">
+                <summary><span lang="en">Technical subjects taught · latest first</span><span lang="es">Temas técnicos
+                        impartidos · más recientes primero</span></summary><label for="course-search"
+                    class="eyebrow"><span lang="en">Search course titles or codes</span><span lang="es">Buscar temas o
+                        códigos</span></label><input class="search" id="course-search" type="search"
+                    aria-label="Course search">
+                <p id="course-count" class="course-count" role="status" aria-live="polite"></p>
+                <ul class="course-list">
+                    <li><small>2026</small>WM686GRO IBM App Connect Enterprise 12 Application Development I (1543406/
+                        WM686GRO)</li>
+                    <li><small>2026</small>WA590G WebSphere Application Server v9 Administration</li>
+                    <li><small>2026</small>RPG IV Programming Advanced Workshop for IBM i</li>
+                    <li><small>2026</small>AS06G RPG IV Programming</li>
+                    <li><small>2026</small>TRIRIGA System Administration</li>
+                    <li><small>2026</small>S-s2740-ES Cybersecurity 1: Fundamentals for Employees</li>
+                    <li><small>2026</small>Mastering Virtual IO Server AN38G</li>
+                    <li><small>2026</small>CV845G DB2 for z/OS DB Admin</li>
+                    <li><small>2026</small>SS001DES Storage - Spain</li>
+                    <li><small>2026</small>AS27G Advanced System Operator Workshop for IBM i</li>
+                    <li><small>2026</small>OL20G Control Language Workshop</li>
+                    <li><small>2026</small>Developing Decision Services in IBM Operational Decision Manager I</li>
+                    <li><small>2026</small>OL66G IBM Performance Tuning</li>
+                    <li><small>2025</small>OL19G IBM i System Administratio</li>
+                    <li><small>2025</small>IBM Sterling B2b</li>
+                    <li><small>2025</small>IBM Storage Protect</li>
+                    <li><small>2025</small>OL23G IBM i Performance</li>
+                    <li><small>2025</small>QRadar SIEM Advanced</li>
+                    <li><small>2025</small>IBM App Connect</li>
+                    <li><small>2025</small>operator for IBM i</li>
+                    <li><small>2025</small>QRadar SIEM</li>
+                    <li><small>2025</small>Advanced Administering Environments with IBM Instana Observability</li>
+                    <li><small>2025</small>TN205GMX IBM Instana Foundations</li>
+                    <li><small>2025</small>WM154G IBM MQ V9 System Administration</li>
+                    <li><small>2025</small>AS24G System Operator for IBM i</li>
+                    <li><small>2025</small>QN301G IBM Engineering Requirements Management DOORS V9.6 - DXL (1317998/
+                        QN301G)</li>
+                    <li><small>2025</small>QN101G IBM Engineering Requirements Management DOORS V9.6 - Foundation
+                        (1352331/QN101G)</li>
+                    <li><small>2025</small>IBM Data Power Gateway 10</li>
+                    <li><small>2025</small>W3751G Essentials of Service Development for IBM Data Power Gateway 7.5</li>
+                    <li><small>2025</small>WE531GSI Administration of IBM DataPower Gateway 10</li>
+                    <li><small>2025</small>B6320G Cognos Analytics</li>
+                    <li><small>2025</small>BQ205GLT IBM QRadar SIEM Advanced Topics</li>
+                    <li><small>2025</small>ODC6100G Managing IBM Sterling File Gateway</li>
+                    <li><small>2025</small>BQ105GLT IBM QRadar SIEM Foundations</li>
+                    <li><small>2025</small>WM688G IBM App Connect Enterprise 12 Application Development III</li>
+                    <li><small>2024</small>IBM Engineering Requirements Management DOORS V9.6 - Practitioner</li>
+                    <li><small>2024</small>6A630GIT IBM Safer Payments Modeling Training</li>
+                    <li><small>2024</small>WM213GHU IBM MQ V9 Advanced</li>
+                    <li><small>2024</small>8G102G WTC IBM Security Guardium Data Protection Foundations</li>
+                    <li><small>2024</small>QN101G IBM Engineering Requirements Management DOORS V9.6 - Foundation</li>
+                    <li><small>2024</small>8D612G IBM Tririga Appl Platform</li>
+                    <li><small>2024</small>SS01G Introduction to Storage (1247460/SS01G)</li>
+                    <li><small>2024</small>CE032G IBM DB2 LUW Family Fundamentals</li>
+                    <li><small>2024</small>Planning Analytics</li>
+                    <li><small>2024</small>BQ105G IBM Qradar SIEM Foundations</li>
+                    <li><small>2024</small>Cloud Pack for AIOPs</li>
+                    <li><small>2024</small>IBM Engineering Requirements Management DOORS V9.6 - Foundational</li>
+                    <li><small>2024</small>IBM Security Guardium Data Protection Foundations Protection Foundations</li>
+                    <li><small>2024</small>WF200GGB - IBM FileNet P8 Platform 5.5.x Building and Configuring an Object
+                        Store</li>
+                    <li><small>2024</small>QN201G - IBM Engineering Requirements Management DOORS V9.6</li>
+                    <li><small>2024</small>TS619GAT IBM Spectrum Protect version 8.1.12 Implementation and
+                        Administration</li>
+                    <li><small>2024</small>QN101G - IBM Engineering Requirements Management DOORS V9.6</li>
+                    <li><small>2024</small>MQ Server and Adninistration</li>
+                    <li><small>2024</small>MQ - WM103G</li>
+                    <li><small>2024</small>DOORS - QN201G</li>
+                    <li><small>2023</small>Maximo</li>
+                    <li><small>2023</small>VMware Installation</li>
+                    <li><small>2023 · AWS Developing</small>AWS Developing</li>
+                    <li><small>2023 · QN101G</small>Engineering Requirements Management DOORS</li>
+                    <li><small>2023 · </small>VMware Install Configure Manage</li>
+                    <li><small>2023 · </small>VMware vSphere Fast Track</li>
+                    <li><small>2023 · 230918 WD515G WTC</small>Create, Secure, and Publish APIs with IBM API Connect 10
+                    </li>
+                    <li><small>2023 · </small>VMware</li>
+                    <li><small>2023 · TW085G</small>IBM Directory Server 6.4Fundamentals</li>
+                    <li><small>2023 · WM686G</small>IBM App Connect Enterprise 12 Application Development I</li>
+                    <li><small>2023 · F175G</small>IBM Enterprise Records 5.1 -System Administration</li>
+                    <li><small>2023 · H005G</small>IBM Spectrum Scale Basic Administration for Linux</li>
+                    <li><small>2023 · OE98G</small>Introduction to IBM i for New Users</li>
+                    <li><small>2023 · AN15G</small>Power Systems for AIX III: Advanced Administration and Problem
+                        Determination</li>
+                    <li><small>2023 · WB835G</small>Developing Workflow Solutions using IBM Business Automation Workflow
+                        V20.0.0.1</li>
+                    <li><small>2023 · P8357G</small>IBM Planing Analytics :Analyze Data and Create Reports</li>
+                    <li><small>2023 · H010G</small>IBM Spectrum LSF Basic and Administration for Linux</li>
+                    <li><small>2022 · KM404G</small>IBM InfoSphere Advanced DataStage - Parallel Framework v11.5</li>
+                    <li><small>2022 · QN101G</small>IBM Engineering Requirements Management DOORS V9.6 - Foundation</li>
+                    <li><small>2022 · AS06G</small>RPG IV Programming Fundamentals Workshop for IBM i</li>
+                    <li><small>2022 · QN101G</small>IBM Engineering Requirements Management DOORS V9.6- Foundation</li>
+                    <li><small>2022 · KM020G</small>IBM InfoSphere Data Replication - InfoSphere Change Data Capture
+                        Essentials</li>
+                    <li><small>2022 · OLEK-205</small>Getting the Results Without the Authority</li>
+                    <li><small>2022 · WF318G</small>Developing Applications in IBM Datacap V9.1.7</li>
+                    <li><small>2022 · WF262G</small>IBM Datacap 9.0.1:Configuration and Administration</li>
+                    <li><small>2022 · Comptia</small>Comptia</li>
+                    <li><small>2022 · WM666G</small>Integration Bus Development</li>
+                    <li><small>2022 · COMP-235</small>CompTIA A+ Core 1 and Core 2</li>
+                    <li><small>2022 · KM423G</small>IBM InfoSphere DataStage v11.5 - Advanced Data Processing</li>
+                    <li><small>2022 · CL810G</small>Db2 11.1 HADR Workshop</li>
+                    <li><small>2022 · KM423G</small>IBM InfoSphere DataStage Advanced</li>
+                    <li><small>2022 · 6F92G</small>IBM Sterling Order Management (V9.5) Configuring Item and Pricing
+                    </li>
+                    <li><small>2022 · 6F91G</small>IBM Sterling Order Management</li>
+                    <li><small>2021 · 0G09AG</small>Advanced Statistical Analysis Using IBM SPSS Statistics</li>
+                    <li><small>2021 · P8362G</small>IBM Planning Analytics: Design and Develop Models in Planning
+                        Analytics Workspace</li>
+                    <li><small>2021 · B6008G</small>B6008G Overview of IBM Cognos Analytics</li>
+                    <li><small>2021 · F2810G</small>IBM FileNet P8 Platform Administration</li>
+                    <li><small>2021 · 0G53BG</small>IBM SPSS Statistics Essentials</li>
+                    <li><small>2021 · U8RS204G</small>Essentials of IBM Rational ClearQuest, V7.1</li>
+                    <li><small>2021 · 6F100G</small>IBM Sterling B2B Integrator Advanced Business Process Modeling</li>
+                    <li><small>2021 · WF262G</small>IBM Datacap 9.0.1: Configuration and Administration</li>
+                    <li><small>2021 · TS618G</small>Spectrum Protect</li>
+                    <li><small>2020 · P8357G</small>IBM Planning Analytics: Analyze Data and Create Reports (V2.0.x)
+                    </li>
+                    <li><small>2020 · P8362G</small>IBM Planning Analytics: Design and Develop Models in Planning
+                        Analytics Workspace (V2.0.x)</li>
+                </ul>
+            </details>
+            <div class="recent">
+                <div><strong><span lang="en">Agile credentials · November 2026</span><span lang="es">Credenciales ágiles
+                            · noviembre de 2026</span></strong>
+                    <p><a href="https://www.scrumstudy.com/certification/verify?type=SAMC&amp;number=1209399">SCRUMstudy
+                            Agile Master Certified (SAMC)</a> · <a
+                            href="https://www.scrumstudy.com/certification/verify?type=SDC&amp;number=1209326">Scrum
+                            Developer Certified (SDC)</a></p>
+                </div>
+            </div>
+        </section>
+        <section id="credentials" class="full-only">
+            <div class="section-head">
+                <div>
+                    <p class="eyebrow"><span lang="en">Education and learning</span><span lang="es">Educación y
+                            formación</span></p>
+                    <h2><span lang="en">Most recent first.</span><span lang="es">De lo más reciente a lo más
+                            antiguo.</span></h2>
+                </div>
+            </div>
+            <div class="two-col">
+                <div>
+                    <h3><span lang="en">Credentials and professional learning</span><span lang="es">Credenciales y
+                            formación profesional</span></h3>
+                    <ul class="records">
+                        <li>
+                            <h4>Agents and Workflows</h4>
+                            <p>OpenAI · Nov 2026 · <span lang="en">Expires May 2027</span><span lang="es">Vence May
+                                    2027</span></p>
+                            <p class="record-id">ID 200362441</p><a
+                                href="https://oaiacademy.credential.net/259fd7e7-61b6-4fa4-8aa5-629d209c9dbb#acc.cmivdITY"
+                                target="_blank" rel="noopener noreferrer"><span lang="en">View credential</span><span
+                                    lang="es">Ver credencial</span></a>
+                        </li>
+                        <li>
+                            <h4>Applied AI Foundations</h4>
+                            <p>OpenAI · Nov 2026 · <span lang="en">Expires May 2027</span><span lang="es">Vence May
+                                    2027</span></p>
+                            <p class="record-id">ID 200253316</p><a
+                                href="https://oaiacademy.credential.net/2a80a75d-92f9-4233-bc65-f0860ee3c129#acc.DY2d5eRb"
+                                target="_blank" rel="noopener noreferrer"><span lang="en">View credential</span><span
+                                    lang="es">Ver credencial</span></a>
+                        </li>
+                        <li>
+                            <h4>AI Foundations</h4>
+                            <p>OpenAI · Nov 2026 · <span lang="en">Expires May 2027</span><span lang="es">Vence May
+                                    2027</span></p>
+                            <p class="record-id">ID 200148711</p><a
+                                href="https://oaiacademy.credential.net/3248ace3-2fa0-4410-a9ff-d85eadae9a3d#acc.h6Ivw2Hi"><span
+                                    lang="en">Verify credential</span><span lang="es">Ver credencial</span></a>
+                        </li>
+                        <li>
+                            <h4>SCRUMstudy Agile Master Certified (SAMC)</h4>
+                            <p>SCRUMstudy - Accreditation Body for Scrum and Agile · Nov 2026 · <span lang="en">Expires
+                                    Nov 2029</span><span lang="es">Vence nov 2029</span></p>
+                            <p class="record-id">ID 1209399</p><a
+                                href="https://www.scrumstudy.com/certification/verify?type=SAMC&amp;number=1209399"><span
+                                    lang="en">Verify credential</span><span lang="es">Ver credencial</span></a>
+                        </li>
+                        <li>
+                            <h4>Scrum Developer Certified (SDC)</h4>
+                            <p>SCRUMstudy - Accreditation Body for Scrum and Agile · Nov 2026 · <span lang="en">Expires
+                                    Nov 2029</span><span lang="es">Vence nov 2029</span></p>
+                            <p class="record-id">ID 1209326</p><a
+                                href="https://www.scrumstudy.com/certification/verify?type=SDC&amp;number=1209326"><span
+                                    lang="en">Verify credential</span><span lang="es">Ver credencial</span></a>
+                        </li>
+                        <li>
+                            <h4>Python Developer</h4>
+                            <p>Sololearn · Sep 2026</p>
+                            <p class="record-id">ID CC-NRKPRSFC</p><a
+                                href="https://www.sololearn.com/certificates/CC-NRKPRSFC" target="_blank"
+                                rel="noopener noreferrer"><span lang="en">View credential</span><span lang="es">Ver
+                                    credencial</span></a>
+                        </li>
+                        <li>
+                            <h4>Scrum Master Certified (SMC)</h4>
+                            <p>SCRUMstudy · May 2026 · <span lang="en">Expires May 2029</span><span lang="es">Vence May
+                                    2029</span></p>
+                            <p class="record-id">ID 561348</p>
+                        </li>
+                        <li>
+                            <h4>Scrum Product Owner Certified (SPOC)</h4>
+                            <p>SCRUMstudy · May 2026 · <span lang="en">Expires May 2029</span><span lang="es">Vence May
+                                    2029</span></p>
+                            <p class="record-id">ID 1163139</p>
+                        </li>
+                        <li>
+                            <h4>Containers &amp; Kubernetes Essentials</h4>
+                            <p>IBM · Sep 2025</p>
+                        </li>
+                        <li>
+                            <h4>Introduction to Containers, Kubernetes, and OpenShift</h4>
+                            <p>Cognitive Class · Sep 2025</p>
+                            <p class="record-id">ID d0d14aceb01447bc851cbb963fa78cd1</p>
+                        </li>
+                        <li>
+                            <h4>Terraform on IBM Cloud</h4>
+                            <p>IBM · Jun 2024</p><a
+                                href="https://www.credly.com/badges/ab4eb419-09d5-48dd-8f0b-0694d958dee1/public_url"
+                                target="_blank" rel="noopener noreferrer"><span lang="en">View credential</span><span
+                                    lang="es">Ver credencial</span></a>
+                        </li>
+                        <li>
+                            <h4>Kubernetes Fundamentals</h4>
+                            <p>Datadog · May 2024</p>
+                            <p class="record-id">ID 7db08789-873d-4634-9268-71e836d96b9d</p>
+                        </li>
+                        <li>
+                            <h4>Monitoring the Kubernetes Platform</h4>
+                            <p>Datadog · May 2024</p>
+                            <p class="record-id">ID ckllzyh8kb</p>
+                        </li>
+                        <li>
+                            <h4>Monitoring a Kubernetes Cluster: The Control Plane</h4>
+                            <p>Datadog · May 2024</p>
+                            <p class="record-id">ID l5fukj44u1</p>
+                        </li>
+                        <li>
+                            <h4>Progressive Delivery in Kubernetes</h4>
+                            <p>Datadog · May 2024</p>
+                            <p class="record-id">ID cbwqxgogyl</p>
+                        </li>
+                        <li>
+                            <h4>Introduction to Monitoring Kubernetes</h4>
+                            <p>Datadog · May 2024</p>
+                            <p class="record-id">ID fdetximc85</p>
+                        </li>
+                    </ul>
+                    <details>
+                        <summary><span lang="en">Historical credentials and leadership development</span><span
+                                lang="es">Credenciales anteriores y desarrollo de liderazgo</span></summary>
+                        <ul class="training-list">
+                            <li>AWS Cloud Practitioner · Aug 2023–Aug 2026 · <span lang="en">Expired</span><span
+                                    lang="es">Vencida</span></li>
+                            <li>SAFe 4 Practitioner · May 2017–Mar 2018 · <span lang="en">Expired</span><span
+                                    lang="es">Vencida</span></li>
+                            <li><span lang="en">Original SMC award December 2016; renewed May 2026</span><span
+                                    lang="es">SMC original en diciembre de 2016; renovada en mayo de 2026</span></li>
+                            <li><span lang="en">During Equifax tenure: Gamelearn Pacific; FranklinCovey 7 Habits for
+                                    Effective Managers; ADEN Managing Leadership Development; Manager Journey; SMART
+                                    Goals; STAR Behavioral Interviews. Exact dates unavailable.</span><span
+                                    lang="es">Durante Equifax: Gamelearn Pacific; FranklinCovey 7 Habits for Effective
+                                    Managers; ADEN Managing Leadership Development; Manager Journey; objetivos SMART;
+                                    entrevistas STAR. Sin fechas exactas.</span></li>
+                        </ul>
+                    </details>
+                </div>
+                <div>
+                    <h3><span lang="en">Education</span><span lang="es">Educación</span></h3>
+                    <ul class="records">
+                        <li><span class="date"><span lang="en">Sep 2026 - Present</span><span lang="es">Sep 2026 -
+                                    Actualidad</span></span>
+                            <h4><span lang="en">Full Stack Developer Program</span><span lang="es">Programa de
+                                    Desarrollo Full Stack</span></h4>
+                            <p>Lyfter</p>
+                            <p><span lang="en">In progress</span><span lang="es">En curso</span></p>
+                        </li>
+                        <li><span class="date"><span lang="en">2020 - 2021</span><span lang="es">2020 -
+                                    2021</span></span>
+                            <h4><span lang="en">Master of Business Administration</span><span lang="es">Maestría en
+                                    Administración de Empresas</span></h4>
+                            <p>Máster Cumlaude, Málaga, Spain</p>
+                            <p><span lang="en">Academic recognition; score above 90</span><span lang="es">Reconocimiento
+                                    académico; calificación superior a 90</span></p>
+                        </li>
+                        <li><span class="date"><span lang="en">2020 - 2021</span><span lang="es">2020 -
+                                    2021</span></span>
+                            <h4><span lang="en">Master of Project Management</span><span lang="es">Maestría en Dirección
+                                    de Proyectos</span></h4>
+                            <p>Máster Cumlaude, Málaga, Spain</p>
+                            <p><span lang="en">Academic recognition; score above 90</span><span lang="es">Reconocimiento
+                                    académico; calificación superior a 90</span></p>
+                        </li>
+                        <li><span class="date"><span lang="en">2007 - 2010</span><span lang="es">2007 -
+                                    2010</span></span>
+                            <h4><span lang="en">Bachelor of Computer Science</span><span lang="es">Bachillerato en
+                                    Ciencias de la Computación</span></h4>
+                            <p>ULACIT, Costa Rica</p>
+                        </li>
+                        <li><span class="date"><span lang="en">2004 - 2006</span><span lang="es">2004 -
+                                    2006</span></span>
+                            <h4><span lang="en">Technical secondary education in programming</span><span
+                                    lang="es">Formación técnica secundaria en programación</span></h4>
+                            <p>COTEPECOS, Costa Rica</p>
+                        </li>
+                    </ul>
+                    <h3 style="margin-top:25px"><span lang="en">Languages</span><span lang="es">Idiomas</span></h3>
+                    <p class="section-note"><span lang="en">Spanish: native. English: professional fluency. Portuguese:
+                            conversational.</span><span lang="es">Español: nativo. Inglés: dominio profesional.
+                            Portugués: conversacional.</span></p>
+                </div>
+            </div>
+        </section>
+        <section id="contact" class="contact">
+            <div>
+                <p class="eyebrow"><span lang="en">Let us connect</span><span lang="es">Conversemos</span></p>
+                <h2><span lang="en">A conversation about your team.</span><span lang="es">Una conversación sobre tu
+                        equipo.</span></h2>
+                <p><span lang="en">Open to AI workflow implementation, technical program delivery and enablement
+                        opportunities. Based in Costa Rica; available for remote and local teams.</span><span
+                        lang="es">Disponible para implementación de flujos de IA, entrega de programas técnicos y
+                        formación. En Costa Rica, con interés en equipos remotos y oportunidades locales.</span></p>
+            </div>
+            <div class="contacts"><a class="contact-card" href="mailto:josean.111@gmail.com"><svg aria-hidden="true"
+                        focusable="false" viewBox="0 0 24 24">
+                        <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                        <path d="m3 6 9 7 9-7"></path>
+                    </svg><span><small><span lang="en">Email</span><span lang="es">Correo</span></small><b><span
+                                lang="en">josean.111@gmail.com</span><span
+                                lang="es">josean.111@gmail.com</span></b></span></a><a class="contact-card"
+                    href="https://www.linkedin.com/in/jose-azuniga" target="_blank" rel="noopener noreferrer"><svg
+                        aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <path d="M2 12h20M12 2c6 6 6 14 0 20M12 2c-6 6-6 14 0 20"></path>
+                    </svg><span><small><span lang="en">LinkedIn</span><span lang="es">LinkedIn</span></small><b><span
+                                lang="en">jose-azuniga</span><span lang="es">jose-azuniga</span></b></span></a><a
+                    class="contact-card" href="https://wa.me/50688975841" target="_blank" rel="noopener noreferrer"><svg
+                        aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+                        <circle cx="9" cy="8" r="3"></circle>
+                        <path d="M3 21v-3a6 6 0 0 1 12 0v3M16 5a3 3 0 0 1 0 6M20 21v-3a6 6 0 0 0-3-5"></path>
+                    </svg><span><small><span lang="en">WhatsApp</span><span lang="es">WhatsApp</span></small><b><span
+                                lang="en">+506 8897-5841</span><span lang="es">+506 8897-5841</span></b></span></a><a
+                    class="contact-card" href="https://calendar.app.google/YegybKZoepgHuMCa8" target="_blank"
+                    rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+                        <rect x="3" y="4" width="18" height="16" rx="3"></rect>
+                        <path d="M3 9h18M9 9v11M14 13h4M14 16h3"></path>
+                    </svg><span><small><span lang="en">Meeting</span><span lang="es">Reunión</span></small><b><span
+                                lang="en">Book a conversation</span><span lang="es">Agendar
+                                conversación</span></b></span></a><a class="contact-card"
+                    href="https://github.com/josean111" target="_blank" rel="noopener noreferrer"><svg
+                        aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+                        <path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"></path>
+                    </svg><span><small><span lang="en">GitHub</span><span lang="es">GitHub</span></small><b><span
+                                lang="en">josean111</span><span lang="es">josean111</span></b></span></a><a
+                    class="contact-card" href="Jose_Zuniga_CV.pdf" rel="noopener noreferrer"
+                    download="Jose_Zuniga_CV.pdf"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+                        <path d="M12 3 3 8v9l9 5 9-5V8zM3 8l9 5 9-5M12 13v9M8 5l9 5"></path>
+                    </svg><span><small><span lang="en">Resume PDF</span><span lang="es">CV en PDF</span></small><b><span
+                                lang="en">Download CV</span><span lang="es">Descargar CV</span></b></span></a></div>
+        </section>
+    </main>
+    <footer class="wrap footer"><span>© <span id="year">2026</span> Jose Zuniga · Costa Rica</span><span><span
+                lang="en">AI workflows · Technical delivery · Enablement</span><span lang="es">Flujos de IA · Entrega
+                técnica · Formación</span></span></footer>
+    <script>
+        (function () {
+            'use strict'; const b = document.body; const q = new URLSearchParams(location.search); let language = 'en', view = 'quick'; try { language = localStorage.getItem('jz-language-v3') || 'en'; view = localStorage.getItem('jz-view-v3') || 'quick' } catch (e) { } language = q.get('lang') || language; view = q.get('view') || view;
+            function links() { document.querySelectorAll('a[href]').forEach(a => { const raw = a.getAttribute('href'); if (!/^(index|projects)\.html/.test(raw)) return; const u = new URL(raw, location.href); u.searchParams.set('lang', b.dataset.language); u.searchParams.set('view', b.dataset.view); a.href = u.pathname.split('/').pop() + u.search + u.hash }) }
+            function lang(v) { v = v === 'es' ? 'es' : 'en'; b.dataset.language = v; document.documentElement.lang = v; document.title = v === 'es' ? b.dataset.titleEs : b.dataset.titleEn; document.querySelectorAll('[data-set-language]').forEach(x => x.setAttribute('aria-pressed', String(x.dataset.setLanguage === v))); try { localStorage.setItem('jz-language-v3', v) } catch (e) { } links(); courseSearch(); projectCount() }
+            function detail(v) { v = v === 'full' ? 'full' : 'quick'; b.dataset.view = v; document.querySelectorAll('[data-set-view]').forEach(x => x.setAttribute('aria-pressed', String(x.dataset.setView === v))); try { localStorage.setItem('jz-view-v3', v) } catch (e) { } links() }
+            const courses = [...document.querySelectorAll('.course-list li')], search = document.getElementById('course-search'), count = document.getElementById('course-count'); function courseSearch() { if (!search) return; const value = search.value.toLocaleLowerCase().trim(); let n = 0; courses.forEach(x => { x.hidden = !x.textContent.toLocaleLowerCase().includes(value); if (!x.hidden) n++ }); count.textContent = b.dataset.language === 'es' ? n + ' registros de formación' : n + ' teaching records' }
+            const projects = [...document.querySelectorAll('.project-card')], pc = document.getElementById('project-count'); function projectCount() { if (!pc) return; const n = projects.filter(x => !x.hidden).length; pc.textContent = b.dataset.language === 'es' ? n + ' proyectos' : n + ' projects' }
+            document.querySelectorAll('[data-set-language]').forEach(x => x.addEventListener('click', () => lang(x.dataset.setLanguage))); document.querySelectorAll('[data-set-view]').forEach(x => x.addEventListener('click', () => detail(x.dataset.setView))); document.querySelectorAll('.open-detail').forEach(x => x.addEventListener('click', () => detail('full'))); if (search) search.addEventListener('input', courseSearch);
+            document.querySelectorAll('[data-filter]').forEach(x => x.addEventListener('click', () => { document.querySelectorAll('[data-filter]').forEach(y => y.setAttribute('aria-pressed', String(x === y))); projects.forEach(p => p.hidden = x.dataset.filter !== 'all' && p.dataset.category !== x.dataset.filter); projectCount() }));
+            document.querySelectorAll('a[href]').forEach(a => a.addEventListener('click', () => { const h = a.getAttribute('href'); if (/#(experience|skills|credentials|teaching)/.test(h)) detail('full') }));
+            const hash = location.hash.slice(1); if (['experience', 'skills', 'credentials', 'teaching'].includes(hash)) view = 'full'; if (hash && document.getElementById(hash)?.classList.contains('project-card')) view = 'full'; detail(view); lang(language); projectCount(); const yr = document.getElementById('year'); if (yr) yr.textContent = String(new Date().getFullYear());
+        })();
+    </script>
 </body>
+
 </html>
