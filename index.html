@@ -1,19 +1,13 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <meta name="theme-color" content="#071421" />
-    <title>Jose Zuniga | Senior Scrum Master &amp; Scrum Trainer</title>
-    <meta
-      name="description"
-      content="Senior Scrum Master and SCRUMstudy Certified Trainer in Costa Rica. Team coaching, Jira automation and practical AI, backed by enterprise delivery case studies."
-    />
-    <meta
-      property="og:title"
-      content="Jose Zuniga | Senior Scrum Master &amp; Scrum Trainer"
-    />
-    <meta property="og:type" content="website" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#071421">
+    <title>Jose Zuniga | Senior Scrum Master &amp; Technical Delivery Lead</title>
+    <meta name="description" content="Senior Scrum Master and Technical Delivery Lead in Costa Rica. Scrum, Kanban, team coaching, Jira automation and applied AI.">
+    <meta property="og:title" content="Jose Zuniga | Senior Scrum Master &amp; Technical Delivery Lead">
+    <meta property="og:type" content="website">
     <style>
       :root {
         --bg: #071421;
@@ -1206,10 +1200,7 @@
         font-size: 1rem;
       }
     </style>
-    <meta
-      property="og:image"
-      content="https://josean111.github.io/Jose_Zuniga_Portfolio/Profile.jpeg"
-    />
+    <meta property="og:image" content="https://josean111.github.io/Jose_Zuniga_Portfolio/Profile.jpeg">
     <style>
       /* Portfolio review: identity, evidence, readability and responsive portrait. */
       .segment button,
@@ -1797,7 +1788,6 @@
           gap: 22px;
         }
         body[data-view="quick"] .nav a[href*="#skills"],
-        body[data-view="quick"] .nav a[href*="#teaching"],
         body[data-view="quick"] .nav a[href*="#credentials"] {
           display: none;
         }
@@ -1897,724 +1887,384 @@
           font-size: 14px;
         }
       }
-    </style>
+    
+      /* Teaching catalog, competence cards, and credential history */
+      #course-catalog { scroll-margin-top: 160px; }
+      .training-hours { margin: 18px 0 10px; color: var(--mint); font-weight: 650; font-size: 13px; }
+      .course-catalog { border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px 14px; background: var(--panel); }
+      .catalog-heading h3 { margin: 0; color: var(--text); font-size: 20px; }
+      .catalog-heading p { margin: 4px 0 14px; color: var(--muted); font-size: 13px; }
+      .course-controls { display: grid; grid-template-columns: 1.5fr 1fr; gap: 12px; }
+      .course-controls label { display: block; margin: 0 0 4px; color: var(--muted); font-size: 12px; font-weight: 650; }
+      .course-controls .search, .course-controls select { margin: 0; display: block; width: 100%; min-width: 0; min-height: 42px; border: 1px solid #4c6c87; border-radius: 8px; padding: 8px 10px; font: inherit; font-size: 13px; color: var(--text); background: #091d31; color-scheme: dark; }
+      .course-controls select { overflow: hidden; text-overflow: ellipsis; }
+      .course-catalog .course-count { margin: 10px 0 5px; }
+      .course-scroll { max-block-size: 350px; overflow-y: auto; scrollbar-gutter: stable; scrollbar-color: #7399b8 #091d31; background: #091d31; border: 1px solid var(--line); border-radius: 9px; }
+      .course-scroll:focus-visible, .course-controls :focus-visible, .credential-archive > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+      .course-catalog .course-list { columns: auto; max-height: none; margin: 0; padding: 0 10px; overflow: visible; }
+      .course-catalog .course-list li { min-height: 67px; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 8px; font-size: 13px; }
+      .course-catalog .course-list li[hidden] { display: none; }
+      .course-row-title { min-width: 0; overflow-wrap: anywhere; }
+      .course-row-title strong { display: block; color: var(--text); line-height: 1.3; }
+      .course-meta { display: block; color: var(--muted); font-size: 11px; margin-top: 3px; }
+      .course-list time { color: var(--accent); font-size: 12px; font-weight: 650; font-variant-numeric: tabular-nums; }
+      #course-empty { margin: 14px; color: var(--muted); font-size: 13px; }
+      .capability-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; }
+      .capability-card { display: flex; flex-direction: column; min-width: 0; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); padding: 16px; }
+      .capability-card h3 { margin: 0 0 6px; color: var(--text); font-size: 16px; }
+      .capability-card p { margin: 0 0 12px; color: var(--muted); font-size: 13px; line-height: 1.5; }
+      .skill-tags { display: flex; flex-wrap: wrap; gap: 5px; margin: 0 0 4px; padding: 0; list-style: none; }
+      .skill-tags li { padding: 2px 7px; border: 1px solid var(--line); border-radius: 6px; background: #091d31; color: var(--text); font-size: 11px; overflow-wrap: anywhere; }
+      .capability-card .card-link { margin-top: auto; padding-top: 9px; align-self: flex-start; }
+      .language-heading { margin-top: 24px; }
+      .language-records { list-style: none; }
+      .language-records li { list-style: none; }
+      .credential-archive { margin-top: 16px; border: 1px solid #4c6c87; border-radius: 12px; background: var(--panel); }
+      .credential-archive > summary { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 12px; color: var(--text); border: 0; line-height: 1.4; }
+      .credential-archive > summary:hover { background: var(--panel2); border-radius: 11px; }
+      .credential-archive > summary::after { content: none; }
+      .archive-copy strong { display: block; font-size: 14px; }
+      .archive-preview { display: block; color: var(--muted); font-size: 11px; margin-top: 4px; }
+      .archive-action { flex: none; color: var(--accent); font-size: 11px; border: 1px solid var(--line); padding: 5px 8px; border-radius: 7px; background: #091d31; }
+      .archive-hide, .credential-archive[open] .archive-show { display: none; }
+      .credential-archive[open] .archive-hide { display: inline; }
+      .credential-archive .training-list { margin: 0 12px 12px; padding: 8px 0 0; }
+      @media(max-width: 890px) { .capability-grid {grid-template-columns:repeat(2,minmax(0,1fr));} }
+      @media(max-width: 560px) {
+        body[data-view="quick"] .nav { gap: 12px; }
+        body[data-view="quick"] .nav a { font-size: 12px; }
+        .capability-grid {grid-template-columns:minmax(0,1fr);}
+        .course-catalog {padding:12px;}
+        .course-controls {grid-template-columns:minmax(0,1fr); gap:8px;}
+        .credential-archive > summary {align-items:flex-start; flex-direction:column;}
+      }
+
+.portfolio-paths { margin-top:18px; }
+.portfolio-paths h3 {font-size:16px;margin:0 0 8px;}
+.portfolio-paths .skill-tags li {font-size:12px;}
+.portfolio-paths a {display:block;padding:3px 2px;}
+
+.career-project-links {display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-top:12px;} .career-project-links > span{font-weight:700;} .career-project-links a{font-size:.88rem;}
+</style>
   </head>
-  <body
-    data-language="en"
-    data-view="quick"
-    data-title-en="Jose Zuniga | Senior Scrum Master &amp; Scrum Trainer"
-    data-title-es="Jose Zuniga | Scrum Master sénior y formador Scrum"
-  >
-    <a class="skip" href="#main"
-      ><span lang="en">Skip to content</span
-      ><span lang="es">Ir al contenido</span></a
-    >
+  <body data-language="en" data-view="quick" data-title-en="Jose Zuniga | Senior Scrum Master &amp; Technical Delivery Lead" data-title-es="Jose Zuniga | Scrum Master sénior y líder de entrega técnica">
+    <a class="skip" href="#main"><span lang="en">Skip to content</span><span lang="es">Ir al contenido</span></a>
     <header class="top">
       <div class="wrap">
         <div class="topline">
-          <a class="brand" href="index.html"
-            ><span class="monogram">JZ</span
-            ><span
-              >Jose Zuniga<small
-                ><span lang="en">AGILE DELIVERY &amp; COACHING</span
-                ><span lang="es">LIDERAZGO ÁGIL Y FORMACIÓN</span></small
-              ></span
-            ></a
-          >
+          <a class="brand" href="index.html"><span class="monogram">JZ</span><span>Jose Zuniga<small><span lang="en">AGILE DELIVERY &amp; COACHING</span><span lang="es">LIDERAZGO ÁGIL Y FORMACIÓN</span></small></span></a>
           <div class="controls">
-            <div
-              class="segment"
-              role="group"
-              aria-label="Detail level"
-              data-label-en="Detail level"
-              data-label-es="Nivel de detalle"
-            >
+            <div class="segment" role="group" aria-label="Detail level" data-label-en="Detail level" data-label-es="Nivel de detalle">
               <button data-set-view="quick" aria-pressed="true">
-                <span lang="en">Quick view</span
-                ><span lang="es">Vista rápida</span></button
-              ><button data-set-view="full" aria-pressed="false">
-                <span lang="en">Full detail</span
-                ><span lang="es">Vista completa</span>
+                <span lang="en">Quick view</span><span lang="es">Vista rápida</span></button><button data-set-view="full" aria-pressed="false">
+                <span lang="en">Full detail</span><span lang="es">Vista completa</span>
               </button>
             </div>
-            <div
-              class="segment language"
-              role="group"
-              aria-label="Language"
-              data-label-en="Language"
-              data-label-es="Idioma"
-            >
-              <button
-                data-set-language="en"
-                aria-pressed="true"
-                aria-label="English"
-              >
-                EN</button
-              ><button
-                data-set-language="es"
-                aria-pressed="false"
-                aria-label="Español"
-              >
+            <div class="segment language" role="group" aria-label="Language" data-label-en="Language" data-label-es="Idioma">
+              <button data-set-language="en" aria-pressed="true" aria-label="English">
+                EN</button><button data-set-language="es" aria-pressed="false" aria-label="Español">
                 ES
               </button>
             </div>
           </div>
         </div>
-        <nav
-          class="nav"
-          aria-label="Main navigation"
-          data-label-en="Main navigation"
-          data-label-es="Navegación principal"
-        >
-          <a href="index.html" aria-current="page"
-            ><span lang="en">Overview</span><span lang="es">Resumen</span></a
-          ><a href="projects.html"
-            ><span lang="en">Projects</span><span lang="es">Proyectos</span></a
-          ><a href="index.html#experience"
-            ><span lang="en">Career</span><span lang="es">Trayectoria</span></a
-          ><a href="index.html#skills"
-            ><span lang="en">Capabilities</span
-            ><span lang="es">Competencias</span></a
-          ><a href="index.html#teaching"
-            ><span lang="en">Coaching &amp; training</span
-            ><span lang="es">Formación y coaching</span></a
-          ><a href="index.html#credentials"
-            ><span lang="en">Credentials</span
-            ><span lang="es">Certificaciones</span></a
-          ><a class="nav-contact" href="index.html#contact"
-            ><span lang="en">Contact</span><span lang="es">Contacto</span></a
-          >
+        <nav class="nav" aria-label="Main navigation" data-label-en="Main navigation" data-label-es="Navegación principal">
+          <a href="index.html" aria-current="page"><span lang="en">Overview</span><span lang="es">Resumen</span></a><a href="projects.html"><span lang="en">Projects</span><span lang="es">Proyectos</span></a><a href="index.html#experience"><span lang="en">Career</span><span lang="es">Trayectoria</span></a><a href="index.html#skills"><span lang="en">Capabilities</span><span lang="es">Competencias</span></a><a href="index.html#teaching"><span lang="en">Training</span><span lang="es">Formación</span></a><a href="index.html#credentials"><span lang="en">Credentials</span><span lang="es">Certificaciones</span></a><a class="nav-contact" href="index.html#contact"><span lang="en">Contact</span><span lang="es">Contacto</span></a>
         </nav>
       </div>
     </header>
     <main id="main" class="wrap">
-      <section
-        class="hero home-hero"
-        id="top"
-        aria-label="Professional introduction"
-        data-label-en="Professional introduction"
-        data-label-es="Presentación profesional"
-      >
+      <section class="hero home-hero" id="top" aria-label="Professional introduction" data-label-en="Professional introduction" data-label-es="Presentación profesional">
         <div class="hero-copy">
           <p class="identity">
             Jose Zuniga
             <span class="identity-location">Heredia, Costa Rica</span>
           </p>
-          <h1>
-            <span lang="en">Senior Scrum Master.</span
-            ><span lang="es">Scrum Master sénior.</span
-            ><span class="hero-promise"
-              ><span lang="en">Clear plans.<br />Stronger teams.</span
-              ><span lang="es"
-                >Prioridades claras.<br />Equipos que avanzan.</span
-              ></span
-            >
-          </h1>
-          <p class="lead">
-            <span lang="en"
-              >I help software teams plan realistic sprints, work through
-              dependencies and turn retrospective feedback into lasting
-              improvements. Jira automation and AI support the team’s
-              decisions.</span
-            ><span lang="es"
-              >Ayudo a los equipos de software a definir prioridades, planificar
-              sprints realistas y llevar las mejoras a la práctica. Con Jira y
-              la IA, reduzco el trabajo manual y facilito decisiones con
-              información clara.</span
-            >
-          </p>
+          <h1><span lang="en">Senior Scrum Master</span><span lang="es">Scrum Master sénior</span><span class="hero-promise"><span lang="en">&amp; Technical Delivery Lead</span><span lang="es">y líder de entrega técnica</span></span></h1>
+          <p class="lead"><span lang="en">I coach software teams in Scrum and Kanban, lead delivery across teams, and build AI-assisted workflows for sprint planning and retrospectives.</span><span lang="es">Acompaño a equipos de software en Scrum y Kanban, coordino el trabajo entre equipos y creo flujos con IA para preparar la planificación y las retrospectivas.</span></p>
           <div class="hero-focus">
-            <span lang="en"
-              >Scrum &amp; Kanban · Team coaching · AI-assisted delivery</span
-            ><span lang="es"
-              >Scrum y Kanban · Coaching de equipos · IA aplicada</span
-            >
+            <span lang="en">Scrum &amp; Kanban · Team coaching · AI-assisted delivery</span><span lang="es">Scrum y Kanban · Coaching de equipos · IA aplicada</span>
           </div>
           <div class="actions">
-            <a class="btn primary" href="#selected"
-              ><span lang="en">See my work</span
-              ><span lang="es">Ver mi trabajo</span></a
-            ><a
-              class="btn"
-              href="Jose_Zuniga_CV.pdf"
-              download="Jose_Zuniga_CV.pdf"
-              ><span lang="en">Download CV</span
-              ><span lang="es">Descargar CV</span></a
-            ><a class="contact-inline" href="mailto:josean.111@gmail.com"
-              ><span lang="en">Get in touch</span
-              ><span lang="es">Contactarme</span></a
-            >
+            <a class="btn primary" href="#selected"><span lang="en">See my work</span><span lang="es">Ver mi trabajo</span></a><a class="btn training-jump" href="#course-catalog"><span lang="en">Browse courses</span><span lang="es">Explorar cursos</span></a><a class="btn" href="Jose_Zuniga_CV.pdf" download="Jose_Zuniga_CV.pdf"><span lang="en">Download CV</span><span lang="es">Descargar CV</span></a><a class="contact-inline" href="mailto:josean.111@gmail.com"><span lang="en">Get in touch</span><span lang="es">Contactarme</span></a>
           </div>
           <p class="avail">
-            <span lang="en"
-              >English &amp; Spanish · Open to remote and Costa Rica
-              opportunities</span
-            ><span lang="es"
-              >Inglés y español · Disponible para trabajo remoto y oportunidades
-              en Costa Rica</span
-            >
+            <span lang="en">English &amp; Spanish · Open to remote and Costa Rica
+              opportunities</span><span lang="es">Inglés y español · Disponible para trabajo remoto y oportunidades
+              en Costa Rica</span>
           </p>
         </div>
         <figure class="portrait">
-          <img
-            src="Profile.jpeg"
-            alt="Jose Zuniga"
-            width="960"
-            height="1280"
-            fetchpriority="high"
-            decoding="async"
-          />
+          <img src="Profile.jpeg" alt="Jose Zuniga" width="960" height="1280" fetchpriority="high" decoding="async">
           <figcaption>
-            <span class="trainer-label">SCRUMstudy Certified Trainer</span
-            ><span class="trainer-detail">SCT · VMEdu / SCRUMstudy</span
-            ><a href="#credentials"
-              ><span lang="en">Training credentials</span
-              ><span lang="es">Certificación como instructor Scrum</span></a
-            >
+            <span class="trainer-label">SCRUMstudy Certified Trainer</span><span class="trainer-detail">SCT · VMEdu / SCRUMstudy</span><a href="#credentials"><span lang="en">Training credentials</span><span lang="es">Certificación como instructor Scrum</span></a>
           </figcaption>
         </figure>
       </section>
-      <section
-        class="proof-strip"
-        aria-label="Selected delivery results"
-        data-label-en="Selected delivery results"
-        data-label-es="Resultados destacados"
-      >
-        <a class="proof" href="projects.html#sprint-planning"
-          ><strong
-            ><span lang="en">65% to 85%</span
-            ><span lang="es">65% a 85%</span></strong
-          ><span class="proof-label"
-            ><span lang="en">Sprint predictability</span
-            ><span lang="es">Sprints más predecibles</span></span
-          ><span class="proof-context"
-            ><span lang="en">Optiva · Approximate reported improvement</span
-            ><span lang="es">Optiva · Resultado aproximado</span></span
-          ></a
-        ><a class="proof" href="projects.html#sprint-audit"
-          ><strong
-            ><span lang="en">~80%</span><span lang="es">~80%</span></strong
-          ><span class="proof-label"
-            ><span lang="en">Less manual reporting</span
-            ><span lang="es">Menos trabajo manual en reportes</span></span
-          ><span class="proof-context"
-            ><span lang="en">iTree · My estimated effort reduction</span
-            ><span lang="es"
-              >iTree · Estimación sobre mi propio trabajo</span
-            ></span
-          ></a
-        ><a class="proof" href="projects.html#cicd"
-          ><strong
-            ><span lang="en">~25%</span><span lang="es">~25%</span></strong
-          ><span class="proof-label"
-            ><span lang="en">Higher release throughput</span
-            ><span lang="es">Más versiones publicadas</span></span
-          ><span class="proof-context"
-            ><span lang="en">Equifax · Tooling and delivery improvement</span
-            ><span lang="es"
-              >Equifax · Mejora del proceso de publicación</span
-            ></span
-          ></a
-        >
+      <section class="proof-strip" aria-label="Selected delivery results" data-label-en="Selected delivery results" data-label-es="Resultados destacados">
+        <a class="proof" href="projects.html#sprint-planning"><strong><span lang="en">65% to 85%</span><span lang="es">65% a 85%</span></strong><span class="proof-label"><span lang="en">Sprint predictability</span><span lang="es">Sprints más predecibles</span></span><span class="proof-context"><span lang="en">Optiva · Approximate reported improvement</span><span lang="es">Optiva · Resultado aproximado</span></span></a><a class="proof" href="projects.html#sprint-audit"><strong><span lang="en">~80%</span><span lang="es">~80%</span></strong><span class="proof-label"><span lang="en">Less manual reporting</span><span lang="es">Menos trabajo manual en reportes</span></span><span class="proof-context"><span lang="en">iTree · My estimated effort reduction</span><span lang="es">iTree · Estimación sobre mi propio trabajo</span></span></a><a class="proof" href="projects.html#cicd"><strong><span lang="en">~25%</span><span lang="es">~25%</span></strong><span class="proof-label"><span lang="en">Higher release throughput</span><span lang="es">Más versiones publicadas</span></span><span class="proof-context"><span lang="en">Equifax · Tooling and delivery improvement</span><span lang="es">Equifax · Mejora del proceso de publicación</span></span></a>
       </section>
       <div class="companies">
-        <span class="label"
-          ><span lang="en">Career experience</span
-          ><span lang="es">Experiencia profesional</span></span
-        ><b>iTree Training</b><b>IBM</b
-        ><b
-          >Optiva
-          <small
-            ><span lang="en">via Crossover</span
-            ><span lang="es">a través de Crossover</span></small
-          ></b
-        ><b>Equifax</b><b>HP</b>
+        <span class="label"><span lang="en">Career experience</span><span lang="es">Experiencia profesional</span></span><b>iTree Training</b><b>IBM</b><b>Optiva
+          </b><b>Equifax</b><b>HP</b>
       </div>
       <section id="selected" class="selected-work">
         <div class="section-head">
           <div>
             <p class="eyebrow">
-              <span lang="en">Selected work</span
-              ><span lang="es">Proyectos destacados</span>
+              <span lang="en">Selected work</span><span lang="es">Proyectos destacados</span>
             </p>
             <h2>
-              <span lang="en">The work behind the profile.</span
-              ><span lang="es">Proyectos que muestran cómo trabajo.</span>
+              <span lang="en">The work behind the profile.</span><span lang="es">Proyectos que muestran cómo trabajo.</span>
             </h2>
           </div>
-          <a class="text-link" href="projects.html"
-            ><span lang="en">Explore all 11 projects</span
-            ><span lang="es">Explorar los 11 proyectos</span></a
-          >
+          <a class="text-link" href="projects.html"><span lang="en">Explore all 17 projects</span><span lang="es">Explorar los 17 proyectos</span></a>
         </div>
         <div class="case-grid">
           <article class="case">
             <p class="case-meta">
-              <span lang="en">iTree Training · 2024–present</span
-              ><span lang="es">iTree Training · 2024–actualidad</span>
+              <span lang="en">iTree Training · 2024–present</span><span lang="es">iTree Training · 2024–actualidad</span>
             </p>
             <h3>
-              <span lang="en">Jira data. Better sprint conversations.</span
-              ><span lang="es"
-                >Jira e IA para planificar con más claridad.</span
-              >
+              <span lang="en">Jira data. Better sprint conversations.</span><span lang="es">Jira e IA para planificar con más claridad.</span>
             </h3>
             <p>
-              <span lang="en"
-                >I built a sprint-history audit and use its outputs with AI to
+              <span lang="en">I built a sprint-history audit and use its outputs with AI to
                 prepare planning recommendations, charts and retrospective
-                actions for team review.</span
-              ><span lang="es"
-                >Creé una herramienta que reconstruye lo que pasó en cada
+                actions for team review.</span><span lang="es">Creé una herramienta que reconstruye lo que pasó en cada
                 sprint. A partir de esos datos, uso IA para preparar gráficos,
                 recomendaciones de planificación y acciones de mejora que
-                revisamos con el equipo.</span
-              >
+                revisamos con el equipo.</span>
             </p>
             <p class="case-result">
-              <span lang="en">~80% less manual reporting effort</span
-              ><span lang="es">~80% menos esfuerzo manual en reportes</span>
+              <span lang="en">~80% less manual reporting effort</span><span lang="es">~80% menos esfuerzo manual en reportes</span>
             </p>
-            <a class="card-link" href="projects.html#sprint-audit"
-              ><span lang="en">Read my contribution and results</span
-              ><span lang="es">Qué hice y qué cambió</span></a
-            >
+            <a class="card-link" href="projects.html#sprint-audit"><span lang="en">Read my contribution and results</span><span lang="es">Qué hice y qué cambió</span></a>
           </article>
           <article class="case">
             <p class="case-meta">
-              <span lang="en">Optiva via Crossover · 2019–2021</span
-              ><span lang="es">Optiva a través de Crossover · 2019–2021</span>
+              <span lang="en">Optiva · 2019–2021</span><span lang="es">Optiva · 2019–2021</span>
             </p>
             <h3>
-              <span lang="en">Sprint plans grounded in real capacity.</span
-              ><span lang="es">Planificar según la capacidad del equipo.</span>
+              <span lang="en">Sprint plans grounded in real capacity.</span><span lang="es">Planificar según la capacidad del equipo.</span>
             </h3>
             <p>
-              <span lang="en"
-                >I facilitated planning around changing allocations, surfaced
+              <span lang="en">I facilitated planning around changing allocations, surfaced
                 dependencies and used sprint metrics to review progress with
-                distributed teams.</span
-              ><span lang="es"
-                >Ajusté la planificación al tiempo que cada persona podía
+                distributed teams.</span><span lang="es">Ajusté la planificación al tiempo que cada persona podía
                 dedicar al proyecto, coordiné dependencias y usé métricas para
-                revisar el avance con equipos distribuidos.</span
-              >
+                revisar el avance con equipos distribuidos.</span>
             </p>
             <p class="case-result">
-              <span lang="en">Predictability: approximately 65% to 85%</span
-              ><span lang="es"
-                >Predictibilidad de los sprints: del 65% al 85%,
-                aproximadamente</span
-              >
+              <span lang="en">Predictability: approximately 65% to 85%</span><span lang="es">Predictibilidad de los sprints: del 65% al 85%,
+                aproximadamente</span>
             </p>
-            <a class="card-link" href="projects.html#sprint-planning"
-              ><span lang="en">Read my contribution and results</span
-              ><span lang="es">Qué hice y qué cambió</span></a
-            >
+            <a class="card-link" href="projects.html#sprint-planning"><span lang="en">Read my contribution and results</span><span lang="es">Qué hice y qué cambió</span></a>
           </article>
           <article class="case">
             <p class="case-meta">
-              <span lang="en">Independent app · November 2026</span
-              ><span lang="es">App propia · Noviembre de 2026</span>
+              <span lang="en">Independent app · November 2026</span><span lang="es">App propia · Noviembre de 2026</span>
             </p>
             <h3>
-              <span lang="en">TUMzi. Built, tested and improved.</span
-              ><span lang="es">TUMzi: mis hijas pusieron la app a prueba.</span>
+              <span lang="en">TUMzi. Built, tested and improved.</span><span lang="es">TUMzi: mis hijas pusieron la app a prueba.</span>
             </h3>
             <p>
-              <span lang="en"
-                >I built an English-learning app, watched my children use it and
+              <span lang="en">I built an English-learning app, watched my children use it and
                 simplified the experience with visual guidance. Submitted to the
-                Dojo AI Hackathon and listed on its marketplace.</span
-              ><span lang="es"
-                >Creé una app para que niños hispanohablantes practiquen inglés.
+                Dojo AI Hackathon and listed on its marketplace.</span><span lang="es">Creé una app para que niños hispanohablantes practiquen inglés.
                 Al observar a mis hijas usarla, reduje el texto y añadí guías
                 visuales. La presenté al Dojo AI Hackathon y está publicada en
-                su marketplace.</span
-              >
+                su marketplace.</span>
             </p>
             <p class="case-result">
-              <span lang="en">My own product · AI-assisted development</span
-              ><span lang="es"
-                >Producto propio · Desarrollado con apoyo de IA</span
-              >
+              <span lang="en">My own product · AI-assisted development</span><span lang="es">Producto propio · Desarrollado con apoyo de IA</span>
             </p>
-            <a class="card-link" href="projects.html#tumzi"
-              ><span lang="en">Read my contribution and results</span
-              ><span lang="es">Qué hice y qué cambió</span></a
-            >
+            <a class="card-link" href="projects.html#tumzi"><span lang="en">Read my contribution and results</span><span lang="es">Qué hice y qué cambió</span></a>
           </article>
         </div>
-      </section>
+      <div class="portfolio-paths"><h3><span lang="en">Explore my work by role</span><span lang="es">Explora mi trabajo por perfil</span></h3><ul class="skill-tags"><li><a href="projects.html#sprint-planning"><span lang="en">Scrum Master</span><span lang="es">Scrum Master</span></a></li><li><a href="projects.html#agile-coaching"><span lang="en">Agile Coach</span><span lang="es">Agile Coach</span></a></li><li><a href="projects.html#atlassian-migration"><span lang="en">Technical Project Manager</span><span lang="es">Gestión de proyectos técnicos</span></a></li><li><a href="projects.html#sre"><span lang="en">Site Reliability Engineer</span><span lang="es">Ingeniería de confiabilidad</span></a></li><li><a href="projects.html#technical-training"><span lang="en">Technical Trainer</span><span lang="es">Formación técnica</span></a></li><li><a href="projects.html#equifax-support-leadership"><span lang="en">Technical Support Manager</span><span lang="es">Gestión de soporte técnico</span></a></li><li><a href="projects.html#optiva-engineering"><span lang="en">DevOps &amp; Platform Engineering</span><span lang="es">DevOps e ingeniería de plataformas</span></a></li><li><a href="projects.html#product-ownership"><span lang="en">Product Owner</span><span lang="es">Product Owner</span></a></li><li><a href="projects.html#jira-consolidation"><span lang="en">Automation &amp; Integrations</span><span lang="es">Automatización e integraciones</span></a></li></ul></div></section>
       <section id="overview" class="working-method">
         <div class="section-head">
           <div>
             <p class="eyebrow">
-              <span lang="en">How I work</span
-              ><span lang="es">Cómo trabajo</span>
+              <span lang="en">How I work</span><span lang="es">Cómo trabajo</span>
             </p>
             <h2>
-              <span lang="en">Structure that helps people deliver.</span
-              ><span lang="es">Así acompaño al equipo.</span>
+              <span lang="en">Structure that helps people deliver.</span><span lang="es">Así acompaño al equipo.</span>
             </h2>
           </div>
         </div>
         <div class="method-grid">
           <div>
             <h3>
-              <span lang="en">Align on the goal</span
-              ><span lang="es">Definir un objetivo claro</span>
+              <span lang="en">Align on the goal</span><span lang="es">Definir un objetivo claro</span>
             </h3>
             <p>
-              <span lang="en"
-                >Connect priorities, backlog items and the sprint goal. Make
-                trade-offs visible.</span
-              ><span lang="es"
-                >Relacionar las prioridades y el backlog con el objetivo del
-                sprint, para que todos entiendan qué buscamos lograr.</span
-              >
+              <span lang="en">Connect priorities, backlog items and the sprint goal. Make
+                trade-offs visible.</span><span lang="es">Relacionar las prioridades y el backlog con el objetivo del
+                sprint, para que todos entiendan qué buscamos lograr.</span>
             </p>
           </div>
           <div>
             <h3>
-              <span lang="en">Plan for real capacity</span
-              ><span lang="es">Planificar con capacidad real</span>
+              <span lang="en">Plan for real capacity</span><span lang="es">Planificar con capacidad real</span>
             </h3>
             <p>
-              <span lang="en"
-                >Facilitate planning and refinement around availability,
-                dependencies and delivery risks.</span
-              ><span lang="es"
-                >Planificar y refinar el trabajo según la disponibilidad del
-                equipo, las dependencias y los riesgos.</span
-              >
+              <span lang="en">Facilitate planning and refinement around availability,
+                dependencies and delivery risks.</span><span lang="es">Planificar y refinar el trabajo según la disponibilidad del
+                equipo, las dependencias y los riesgos.</span>
             </p>
           </div>
           <div>
             <h3>
-              <span lang="en">Support the team</span
-              ><span lang="es">Ayudar a avanzar</span>
+              <span lang="en">Support the team</span><span lang="es">Ayudar a avanzar</span>
             </h3>
             <p>
-              <span lang="en"
-                >Coach, surface impediments and keep conversations focused on
-                decisions and progress.</span
-              ><span lang="es"
-                >Acompañar al equipo para identificar bloqueos, acordar
-                soluciones y convertir las conversaciones en decisiones.</span
-              >
+              <span lang="en">Coach, surface impediments and keep conversations focused on
+                decisions and progress.</span><span lang="es">Acompañar al equipo para identificar bloqueos, acordar
+                soluciones y convertir las conversaciones en decisiones.</span>
             </p>
           </div>
           <div>
             <h3>
-              <span lang="en">Follow through on learning</span
-              ><span lang="es">Llevar las mejoras a la práctica</span>
+              <span lang="en">Follow through on learning</span><span lang="es">Llevar las mejoras a la práctica</span>
             </h3>
             <p>
-              <span lang="en"
-                >Turn retrospectives and delivery data into actions to revisit
-                in the next sprint.</span
-              ><span lang="es"
-                >Acordar acciones concretas en las retrospectivas y darles
-                seguimiento durante el siguiente sprint.</span
-              >
+              <span lang="en">Turn retrospectives and delivery data into actions to revisit
+                in the next sprint.</span><span lang="es">Acordar acciones concretas en las retrospectivas y darles
+                seguimiento durante el siguiente sprint.</span>
             </p>
           </div>
         </div>
       </section>
-      <div class="recent" id="ai-learning">
-        <div>
-          <strong
-            ><span lang="en">Recent AI learning · OpenAI Academy</span
-            ><span lang="es"
-              >Formación reciente en IA · OpenAI Academy</span
-            ></strong
-          >
-          <p>
-            <a
-              href="https://oaiacademy.credential.net/259fd7e7-61b6-4fa4-8aa5-629d209c9dbb"
-              target="_blank"
-              rel="noopener noreferrer"
-              >Agents and Workflows</a
-            >
-            ·
-            <a
-              href="https://oaiacademy.credential.net/2a80a75d-92f9-4233-bc65-f0860ee3c129"
-              target="_blank"
-              rel="noopener noreferrer"
-              >Applied AI Foundations</a
-            >
-            ·
-            <a
-              href="https://oaiacademy.credential.net/3248ace3-2fa0-4410-a9ff-d85eadae9a3d"
-              target="_blank"
-              rel="noopener noreferrer"
-              >AI Foundations</a
-            >
-          </p>
-        </div>
-        <a href="#credentials" target="_blank" rel="noopener noreferrer"
-          ><span lang="en">All learning and credentials</span
-          ><span lang="es">Ver formación y certificaciones</span></a
-        >
-      </div>
+      
       <section class="quick-only" id="career-snapshot">
         <div class="section-head">
           <div>
             <p class="eyebrow">
-              <span lang="en">Career snapshot</span
-              ><span lang="es">Trayectoria</span>
+              <span lang="en">Career snapshot</span><span lang="es">Trayectoria</span>
             </p>
             <h2>
-              <span lang="en">Delivery experience with technical depth.</span
-              ><span lang="es">Liderazgo ágil con experiencia técnica.</span>
+              <span lang="en">Delivery experience with technical depth.</span><span lang="es">Liderazgo ágil con experiencia técnica.</span>
             </h2>
           </div>
-          <a class="btn" href="#experience"
-            ><span lang="en">Full career history</span
-            ><span lang="es">Trayectoria completa</span></a
-          >
+          <a class="btn" href="#experience"><span lang="en">Full career history</span><span lang="es">Trayectoria completa</span></a>
         </div>
         <div class="grid">
           <article class="card">
-            <span class="pill"
-              ><span lang="en">2024 – Present</span
-              ><span lang="es">2024 – Actualidad</span></span
-            >
+            <span class="pill"><span lang="en">2024 – Present</span><span lang="es">2024 – Actualidad</span></span>
             <h3>iTree Training</h3>
-            <p>
-              <span lang="en"
-                >Senior Technical Program Manager / Product Owner. Customer
-                software delivery, team facilitation and Jira reporting
-                automation.</span
-              ><span lang="es"
-                >Gestión de programas y producto en proyectos de software para
-                clientes. Facilitación de equipos y automatización de reportes
-                con Jira.</span
-              >
-            </p>
+            <p><span lang="en">Scrum Master for customer software teams. Led cross-team delivery and product prioritization and built Jira and AI-assisted reporting workflows.</span><span lang="es">Fui Scrum Master de equipos de software para clientes. Coordiné entregas, definí prioridades de producto y automaticé reportes con Jira e IA.</span></p>
           </article>
           <article class="card">
             <span class="pill">2021 – 2024 / 2019 – 2021</span>
             <h3>
-              <span lang="en">IBM / Optiva via Crossover</span
-              ><span lang="es">IBM / Optiva a través de Crossover</span>
+              <span lang="en">IBM / Optiva</span><span lang="es">IBM / Optiva</span>
             </h3>
-            <p>
-              <span lang="en"
-                >IBM Site Reliability Engineer; previously Scrum Master /
-                Engineering Project Manager supporting distributed delivery at
-                Optiva.</span
-              ><span lang="es"
-                >Ingeniería de confiabilidad en IBM; antes, facilitación Scrum y
-                gestión de proyectos de ingeniería para equipos distribuidos en
-                Optiva.</span
-              >
-            </p>
+            <p><span lang="en">Site Reliability Engineer and Scrum facilitator at IBM. Scrum Master and Engineering Delivery Lead at Optiva.</span><span lang="es">Facilité Scrum para el equipo de confiabilidad de IBM y lideré la entrega de ingeniería como Scrum Master en Optiva.</span></p>
           </article>
           <article class="card">
             <span class="pill">2010 – 2019 / 2008 – 2010</span>
             <h3>Equifax / HP</h3>
             <p>
-              <span lang="en"
-                >Progressed through enterprise support, technical project
+              <span lang="en">Progressed through enterprise support, technical project
                 management and engineering delivery. Built teams, improved
-                releases and modernized tooling.</span
-              ><span lang="es"
-                >Pasé del soporte empresarial a liderar proyectos técnicos y
+                releases and modernized tooling.</span><span lang="es">Pasé del soporte empresarial a liderar proyectos técnicos y
                 equipos de ingeniería. Formé equipos, mejoré los procesos de
-                publicación y modernicé herramientas.</span
-              >
+                publicación y modernicé herramientas.</span>
             </p>
           </article>
         </div>
         <p>
-          <span lang="en"
-            >Four active SCRUMstudy certifications and three OpenAI Academy
+          <span lang="en">Four SCRUMstudy certifications and three OpenAI Academy
             courses support ongoing learning. Independent instruction continues
-            alongside delivery work.</span
-          ><span lang="es"
-            >Complemento mi experiencia con cuatro certificaciones vigentes de
+            alongside delivery work.</span><span lang="es">Complemento mi experiencia con cuatro certificaciones de
             SCRUMstudy y tres cursos de OpenAI Academy. Además de mi trabajo con
             equipos de software, continúo impartiendo formación como instructor
-            independiente.</span
-          >
-          <a href="#credentials"
-            ><span lang="en">View credentials</span
-            ><span lang="es">Ver certificaciones</span></a
-          >
+            independiente.</span>
+          <a href="#credentials"><span lang="en">View credentials</span><span lang="es">Ver certificaciones</span></a>
         </p>
       </section>
       <section id="experience" class="full-only">
         <div class="section-head">
           <div>
             <p class="eyebrow">
-              <span lang="en">Full detail · Career</span
-              ><span lang="es">Vista completa · Trayectoria</span>
+              <span lang="en">Full detail · Career</span><span lang="es">Vista completa · Trayectoria</span>
             </p>
             <h2>
-              <span lang="en">Career and responsibilities</span
-              ><span lang="es">Mi recorrido profesional</span>
+              <span lang="en">Career and responsibilities</span><span lang="es">Mi recorrido profesional</span>
             </h2>
           </div>
           <p>
-            <span lang="en"
-              >Most recent first. Independent instruction runs alongside
-              employment.</span
-            ><span lang="es"
-              >De lo más reciente a lo más antiguo. Mi actividad como instructor
-              independiente se desarrolla en paralelo con el empleo.</span
-            >
+            <span lang="en">Most recent first. Independent instruction runs alongside
+              employment.</span><span lang="es">De lo más reciente a lo más antiguo. Mi actividad como instructor
+              independiente se desarrolla en paralelo con el empleo.</span>
           </p>
         </div>
-        <article class="job">
+        <article class="job" id="itree">
           <div class="meta">
-            <span
-              ><span lang="en">Sep 2024 - Present</span
-              ><span lang="es">Sept. 2024 – Actualidad</span></span
-            >
+            <span><span lang="en">Sep 2024 - Present</span><span lang="es">Sept. 2024 – Actualidad</span></span>
             <p class="company">
-              <span lang="en">iTree Training</span
-              ><span lang="es">iTree Training</span>
+              <span lang="en">iTree Training</span><span lang="es">iTree Training</span>
             </p>
           </div>
           <div>
-            <h3>Senior Technical Program Manager / Product Owner</h3>
+            <h3>Scrum Master</h3>
             <p class="location">
-              <span lang="en">Remote, Costa Rica</span
-              ><span lang="es">Remoto · Costa Rica</span>
+              <span lang="en">Remote, Costa Rica</span><span lang="es">Remoto · Costa Rica</span>
             </p>
             <ul>
-              <li>
-                <span lang="en"
-                  >Lead Agile delivery across customer web, mobile and support
-                  applications, coordinating concurrent projects, managers and
-                  technical leads across distributed teams.</span
-                ><span lang="es"
-                  >Lidero proyectos de aplicaciones web, móviles y de soporte
-                  para clientes. Coordino varias iniciativas a la vez con
-                  responsables técnicos y equipos distribuidos.</span
-                >
-              </li>
-              <li>
-                <span lang="en"
-                  >Facilitate Scrum events and manage capacity, dependencies,
-                  risks, budgets and forecasts; translate customer needs into
-                  backlog priorities, acceptance criteria and roadmaps.</span
-                ><span lang="es"
-                  >Facilito los eventos Scrum y gestiono capacidad,
-                  dependencias, riesgos, presupuestos y previsiones. Convierto
-                  las necesidades del cliente en prioridades, criterios de
-                  aceptación y planes de evolución del producto.</span
-                >
-              </li>
-              <li>
-                <span lang="en"
-                  >Built Python and JavaScript/Google Apps Script versions of
-                  Jira sprint analytics, reconstructing issue histories and
-                  scope changes; automated an estimated 80% of reporting work,
-                  freeing time for planning, stakeholder communication and team
-                  support.</span
-                ><span lang="es"
-                  >Desarrollé herramientas en Python y en JavaScript con Google
-                  Apps Script que reconstruyen el historial de los sprints de
-                  Jira y sus cambios de alcance. Automaticé aproximadamente el
-                  80% de mi trabajo de reportes.</span
-                >
-              </li>
-              <li>
-                <span lang="en"
-                  >Configure AI-assisted planning and retrospective workflows
-                  using ChatGPT, Claude and project sources; review
-                  recommendations and use connected workflows to update tasks
-                  where appropriate.</span
-                ><span lang="es"
-                  >Configuro flujos con ChatGPT y Claude para preparar la
-                  planificación y las retrospectivas a partir de datos del
-                  proyecto. Reviso las recomendaciones y, cuando corresponde,
-                  uso integraciones para actualizar tareas.</span
-                >
-              </li>
-            </ul>
-          </div>
+              <li><span lang="en">Served as Scrum Master for distributed teams delivering customer web, mobile and support applications. Facilitated sprint planning, daily scrums, reviews and retrospectives and followed up on impediments.</span><span lang="es">Fui Scrum Master de equipos distribuidos que desarrollaban aplicaciones web, móviles y de soporte para clientes. Facilité la planificación de sprints, las reuniones diarias, las revisiones y las retrospectivas, y di seguimiento a los bloqueos.</span></li>
+              <li><span lang="en">Led Agile delivery across concurrent customer projects. Coordinated managers and technical leads and managed capacity, dependencies, delivery risk, budgets and forecasts.</span><span lang="es">Coordiné la entrega ágil de varios proyectos de clientes en paralelo. Trabajé con responsables de equipos y líderes técnicos y gestioné la capacidad, las dependencias, los riesgos, los presupuestos y las proyecciones.</span></li>
+              <li><span lang="en">Led backlog prioritization and defined acceptance criteria and release priorities from customer requirements.</span><span lang="es">Definí prioridades del backlog, criterios de aceptación y el orden de las entregas a partir de las necesidades de los clientes.</span></li>
+              <li><span lang="en">Built Python and JavaScript/Google Apps Script tools that used the Jira REST API to reconstruct sprint history and changes in scope. Reduced my manual reporting effort by an estimated 80%.</span><span lang="es">Desarrollé herramientas en Python y JavaScript con Google Apps Script para reconstruir el historial y los cambios de alcance de los sprints mediante la API REST de Jira. Reduje aproximadamente un 80 % el tiempo que dedicaba a preparar reportes manualmente.</span></li>
+            <li><span lang="en">Built AI-assisted planning and retrospective workflows using ChatGPT, Claude and project data. Reviewed recommendations and worked with teams to decide what to act on.</span><span lang="es">Creé flujos con ChatGPT y Claude para preparar la planificación y las retrospectivas a partir de los datos del proyecto. Revisé las recomendaciones con los equipos y acordamos cuáles llevar a la práctica.</span></li><li><span lang="en">I set aside time during sprints to coach teams in Fist of Five, MoSCoW prioritization, relative estimation, and comparing story points. I taught each technique in the context of real decisions the teams were making. Team members learned techniques they could use in their own planning, prioritization, and discussions about commitment.</span><span lang="es">Reservé tiempo dentro de los sprints para enseñar Fist of Five, priorización MoSCoW, estimación relativa y comparación de puntos de historia. Apliqué cada técnica a decisiones reales de los equipos. Los equipos incorporaron técnicas que podían usar en su propia planificación, priorización y conversaciones sobre compromisos.</span> <a class="card-link" href="projects.html#agile-coaching"><span lang="en">Read the case</span><span lang="es">Ver el caso</span></a></li><li><span lang="en">I documented the dependencies, capacity, and release risks, then presented evidence for launching the foundational feature first. The stakeholders accepted the phased release plan. The first release exposed a compatibility issue with existing functionality despite regression testing. The team fixed it before releasing the two dependent features.</span><span lang="es">Documenté las dependencias, la capacidad y los riesgos del lanzamiento. Presenté evidencia para liberar primero la funcionalidad base y los interesados aprobaron el plan por etapas. El primer lanzamiento reveló un problema de compatibilidad con una funcionalidad existente pese a las pruebas de regresión. El equipo lo corrigió antes de liberar las dos funcionalidades dependientes.</span> <a class="card-link" href="projects.html#product-ownership"><span lang="en">Read the case</span><span lang="es">Ver el caso</span></a></li></ul>
+          <p class="career-project-links"><span lang="en">Related projects</span><span lang="es">Proyectos relacionados</span><a class="card-link" href="projects.html#sprint-audit"><span lang="en">AI-assisted retrospectives and Jira sprint reporting</span><span lang="es">Retrospectivas con IA y reportes de sprint en Jira</span></a><a class="card-link" href="projects.html#agile-coaching"><span lang="en">Coaching inside the sprint</span><span lang="es">Coaching dentro del sprint</span></a><a class="card-link" href="projects.html#product-ownership"><span lang="en">Sequencing dependent product releases</span><span lang="es">Orden de lanzamiento de funcionalidades dependientes</span></a></p></div>
         </article>
-        <article class="job">
+        <article class="job" id="independent-instruction">
           <div class="meta">
-            <span
-              ><span lang="en">Jan 2021 - Present</span
-              ><span lang="es">Ene. 2021 – Actualidad</span></span
-            >
+            <span><span lang="en">Jan 2021 - Present</span><span lang="es">Ene. 2021 – Actualidad</span></span>
             <p class="company">
-              <span lang="en">Self-employed</span
-              ><span lang="es">Independiente</span>
+              <span lang="en">Self-employed</span><span lang="es">Independiente</span>
             </p>
           </div>
           <div>
-            <h3>Global Technical Instructor</h3>
+            <h3><span lang="en">Independent Technical Instructor</span><span lang="es">Instructor técnico independiente</span></h3>
             <p class="location">
-              <span lang="en">Remote, AMER, EMEA and APAC</span
-              ><span lang="es"
-                >Remoto · América, Europa, Oriente Medio, África y
-                Asia-Pacífico</span
-              >
+              <span lang="en">Remote, AMER, EMEA and APAC</span><span lang="es">Remoto · América, Europa, Oriente Medio, África y
+                Asia-Pacífico</span>
             </p>
             <ul>
+              <li><span lang="en">Deliver enterprise training through assignments from iTree Training and other partners, including LearnQuest and Netec. Have delivered 3,000+ instructor-led hours for audiences including IBM and Walmart across the Americas, EMEA and APAC.</span><span lang="es">Imparto formación técnica para empresas en proyectos de iTree Training y de otros socios como LearnQuest y Netec. He impartido más de 3.000 horas de formación para clientes como IBM y Walmart en América, Europa, Oriente Medio, África y Asia-Pacífico.</span></li>
               <li>
-                <span lang="en"
-                  >Deliver enterprise technical training through LearnQuest and
-                  Netec for clients including IBM and Walmart, alongside
-                  employment across AMER, EMEA and APAC.</span
-                ><span lang="es"
-                  >Imparto cursos técnicos para empresas a través de LearnQuest
-                  y Netec, para clientes como IBM y Walmart. Trabajo con
-                  participantes de América, Europa, Oriente Medio, África y
-                  Asia-Pacífico, en paralelo con mi empleo.</span
-                >
-              </li>
-              <li>
-                <span lang="en"
-                  >Lead live demonstrations, supplied lab exercises and
+                <span lang="en">Lead live demonstrations, supplied lab exercises and
                   troubleshooting discussions across IBM platforms and one-week
                   engineering onboarding bootcamps; create or adapt selected
-                  exercises.</span
-                ><span lang="es"
-                  >Guío demostraciones, prácticas de laboratorio y ejercicios de
+                  exercises.</span><span lang="es">Guío demostraciones, prácticas de laboratorio y ejercicios de
                   diagnóstico en plataformas IBM y programas de incorporación de
                   ingenieros. Utilizo el material del proveedor y creo o adapto
-                  ejercicios cuando hace falta.</span
-                >
+                  ejercicios cuando hace falta.</span>
               </li>
               <li>
-                <span lang="en"
-                  >Partner with VMEdu to deliver Scrum Developer Certified,
+                <span lang="en">Partner with VMEdu to deliver Scrum Developer Certified,
                   SCRUMstudy Agile Master Certified, Scrum Product Owner
-                  Certified and Scrum Master Certified courses.</span
-                ><span lang="es"
-                  >Colaboro con VMEdu para impartir Scrum Developer Certified,
+                  Certified and Scrum Master Certified courses.</span><span lang="es">Colaboro con VMEdu para impartir Scrum Developer Certified,
                   SCRUMstudy Agile Master Certified, Scrum Product Owner
-                  Certified y Scrum Master Certified.</span
-                >
+                  Certified y Scrum Master Certified.</span>
               </li>
               <li>
-                <span lang="en"
-                  >Accredited as a SCRUMstudy Certified Trainer (SCT) in
+                <span lang="en">Accredited as a SCRUMstudy Certified Trainer (SCT) in
                   November 2026; provide SBOK Guide-based Scrum training through
-                  my VMEdu partnership.</span
-                ><span lang="es"
-                  >Desde noviembre de 2026 cuento con la acreditación SCRUMstudy
+                  my VMEdu partnership.</span><span lang="es">Desde noviembre de 2026 cuento con la acreditación SCRUMstudy
                   Certified Trainer (SCT). A través de mi alianza con VMEdu,
-                  ofrezco formación Scrum basada en la guía SBOK.</span
-                >
+                  ofrezco formación Scrum basada en la guía SBOK.</span>
               </li>
-            </ul>
-          </div>
+            <li><span lang="en">I taught GitHub, CI/CD, infrastructure, virtual machines versus containers, data and privacy handling, and company policies for AI and development. I adapted the training guide with practical examples and answered technical questions live. This bootcamp was part of 3,000+ hours of enterprise technical instruction delivered through LearnQuest and Netec, including IBM audiences.</span><span lang="es">Impartí formación sobre GitHub, CI/CD, infraestructura, máquinas virtuales frente a contenedores, manejo de datos y privacidad, y políticas de IA y desarrollo. Complementé la guía con ejemplos y respondí preguntas técnicas en vivo. El bootcamp forma parte de más de 3.000 horas de formación técnica empresarial a través de LearnQuest y Netec, también con públicos de IBM.</span> <a class="card-link" href="projects.html#technical-training"><span lang="en">Read the case</span><span lang="es">Ver el caso</span></a></li></ul>
+          <p class="career-project-links"><span lang="en">Related projects</span><span lang="es">Proyectos relacionados</span><a class="card-link" href="projects.html#technical-training"><span lang="en">Enterprise engineering onboarding</span><span lang="es">Incorporación de ingenieros a nivel empresarial</span></a></p></div>
         </article>
-        <article class="job">
+        <article class="job" id="ibm">
           <div class="meta">
-            <span
-              ><span lang="en">Mar 2021 - Sep 2024</span
-              ><span lang="es">Mar. 2021 – Sept. 2024</span></span
-            >
+            <span><span lang="en">Mar 2021 - Sep 2024</span><span lang="es">Mar. 2021 – Sept. 2024</span></span>
             <p class="company">
               <span lang="en">IBM</span><span lang="es">IBM</span>
             </p>
@@ -2622,125 +2272,85 @@
           <div>
             <h3>Site Reliability Engineer</h3>
             <p class="location">
-              <span lang="en">Remote, Costa Rica</span
-              ><span lang="es">Remoto · Costa Rica</span>
+              <span lang="en">Remote, Costa Rica</span><span lang="es">Remoto · Costa Rica</span>
             </p>
             <ul>
               <li>
-                <span lang="en"
-                  >Administered IBM QRadar on Cloud SaaS customer environments,
+                <span lang="en">Administered IBM QRadar on Cloud SaaS customer environments,
                   including Linux, containers and Kubernetes; handled
                   high-severity incidents, root cause analysis and postmortems,
-                  improving MTTR by approximately 30%.</span
-                ><span lang="es"
-                  >Administré la infraestructura de IBM QRadar on Cloud,
+                  improving MTTR by approximately 30%.</span><span lang="es">Administré la infraestructura de IBM QRadar on Cloud,
                   incluidos Linux, contenedores y Kubernetes. Atendí incidentes
                   críticos e investigué sus causas, contribuyendo a reducir
                   aproximadamente un 30% el tiempo medio de recuperación
-                  (MTTR).</span
-                >
+                  (MTTR).</span>
               </li>
               <li>
-                <span lang="en"
-                  >Tuned Instana monitoring metrics and thresholds, used New
+                <span lang="en">Tuned Instana monitoring metrics and thresholds, used New
                   Relic and IBM Cloud monitoring, and automated license-capacity
                   and component-configuration checks to detect issues earlier
-                  and prevent recurrence.</span
-                ><span lang="es"
-                  >Ajusté métricas y umbrales de Instana, y trabajé con New
+                  and prevent recurrence.</span><span lang="es">Ajusté métricas y umbrales de Instana, y trabajé con New
                   Relic y las herramientas de monitoreo de IBM Cloud. Automaticé
                   verificaciones de licencias y configuración para detectar
-                  problemas antes y evitar que se repitieran.</span
-                >
+                  problemas antes y evitar que se repitieran.</span>
               </li>
               <li>
-                <span lang="en"
-                  >Coordinated quarterly patching for assigned enterprise
+                <span lang="en">Coordinated quarterly patching for assigned enterprise
                   customers across a global service team; executed and adjusted
-                  Ansible procedures around customer maintenance windows.</span
-                ><span lang="es"
-                  >Coordiné la aplicación de parches para clientes
+                  Ansible procedures around customer maintenance windows.</span><span lang="es">Coordiné la aplicación de parches para clientes
                   empresariales. Ejecuté y ajusté procedimientos de Ansible de
                   acuerdo con las ventanas de mantenimiento de cada
-                  cliente.</span
-                >
+                  cliente.</span>
               </li>
-            </ul>
-          </div>
+            <li><span lang="en">I checked component health, links and configuration, investigated throughput, VPNs, firewall rules and provider restrictions, and followed up through root cause analysis and postmortems. I tuned Instana thresholds, adjusted Ansible scripts for repetitive checks, and used IBM Watson to support analysis. I also coordinated patching and customer maintenance windows. I contributed to an approximately 30% reduction in mean time to restore service.</span><span lang="es">Revisé salud, conexiones y configuración de componentes. Investigué rendimiento, VPN, reglas de firewall y restricciones de proveedores, con seguimiento mediante análisis de causa raíz y postmortems. Ajusté umbrales de Instana y scripts Ansible para verificaciones repetitivas, y usé IBM Watson como apoyo al análisis. También coordiné parches y ventanas de mantenimiento de clientes. Contribuí a reducir aproximadamente un 30% el tiempo medio de recuperación del servicio.</span> <a class="card-link" href="projects.html#sre"><span lang="en">Read the case</span><span lang="es">Ver el caso</span></a></li></ul>
+          <p class="career-project-links"><span lang="en">Related projects</span><span lang="es">Proyectos relacionados</span><a class="card-link" href="projects.html#sre"><span lang="en">QRadar on Cloud reliability and troubleshooting</span><span lang="es">Confiabilidad y diagnóstico de QRadar on Cloud</span></a></p></div>
         </article>
-        <article class="job">
+        <article class="job" id="optiva">
           <div class="meta">
-            <span
-              ><span lang="en">Sep 2019 - Mar 2021</span
-              ><span lang="es">Sept. 2019 – Mar. 2021</span></span
-            >
-            <p class="company">
-              <span lang="en">Crossover</span><span lang="es">Crossover</span>
-            </p>
+            <span><span lang="en">Sep 2019 - Mar 2021</span><span lang="es">Sept. 2019 – Mar. 2021</span></span>
+            <p class="company"><span lang="en">Optiva</span><span lang="es">Optiva</span></p>
           </div>
           <div>
-            <h3>Scrum Master / Engineering Project Manager</h3>
-            <p class="location">
-              <span lang="en">Remote, client assignment to Optiva</span
-              ><span lang="es">Remoto · Cliente: Optiva</span>
-            </p>
+            <h3>Scrum Master / Engineering Delivery Lead</h3>
+            <p class="location"><span lang="en">Remote</span><span lang="es">Remoto</span></p>
             <ul>
               <li>
-                <span lang="en"
-                  >Progressed from L3 Jira support into delivery and engineering
+                <span lang="en">Progressed from L3 Jira support into delivery and engineering
                   leadership early in the engagement; oversaw distributed teams
-                  through managers and specialist engineers.</span
-                ><span lang="es"
-                  >Comencé en soporte de Jira de nivel tres y pasé a liderar
+                  through managers and specialist engineers.</span><span lang="es">Comencé en soporte de Jira de nivel tres y pasé a liderar
                   equipos y proyectos de ingeniería, coordinando responsables de
-                  equipos y especialistas en distintos países.</span
-                >
+                  equipos y especialistas en distintos países.</span>
               </li>
               <li>
-                <span lang="en"
-                  >Improved sprint predictability from 65% to 85% through
-                  capacity-based planning and operational risk management.</span
-                ><span lang="es"
-                  >Mejoré la predictibilidad de los sprints del 65% al 85% al
+                <span lang="en">Improved sprint predictability from 65% to 85% through
+                  capacity-based planning and operational risk management.</span><span lang="es">Mejoré la predictibilidad de los sprints del 65% al 85% al
                   planificar según la capacidad disponible y tener en cuenta los
-                  riesgos operativos.</span
-                >
+                  riesgos operativos.</span>
               </li>
               <li>
-                <span lang="en"
-                  >Consolidated multiple work-management and support tools into
+                <span lang="en">Consolidated multiple work-management and support tools into
                   Jira Service Desk through a dedicated consolidation project;
                   personally developed Groovy/ScriptRunner workflows, calculated
-                  fields, conditional behavior and migration logic.</span
-                ><span lang="es"
-                  >Unifiqué herramientas de trabajo y soporte en Jira Service
+                  fields, conditional behavior and migration logic.</span><span lang="es">Unifiqué herramientas de trabajo y soporte en Jira Service
                   Desk. Desarrollé la personalización con Groovy y ScriptRunner:
                   campos calculados, reglas condicionales y procesos de
-                  migración.</span
-                >
+                  migración.</span>
               </li>
               <li>
-                <span lang="en"
-                  >Led customer infrastructure delivery across AWS and GCP using
+                <span lang="en">Led customer infrastructure delivery across AWS and GCP using
                   Terraform, GitLab and Jenkins; translated compute, network,
                   access and connectivity requirements into provisioned
-                  environments and capacity adjustments.</span
-                ><span lang="es"
-                  >Lideré proyectos de infraestructura para clientes en AWS y
+                  environments and capacity adjustments.</span><span lang="es">Lideré proyectos de infraestructura para clientes en AWS y
                   GCP con Terraform, GitLab y Jenkins. Coordiné la configuración
                   de entornos y los ajustes de capacidad según sus necesidades
-                  de cómputo, redes, acceso y conectividad.</span
-                >
+                  de cómputo, redes, acceso y conectividad.</span>
               </li>
-            </ul>
-          </div>
+            <li><span lang="en">I reviewed historical velocity and incomplete points, compared estimates with actual delivery, and recalibrated sprint commitments with engineering, QA, and operations. I also made delivery risks and dependencies visible before teams committed. Sprint predictability improved from 65% to 85%. The teams based commitments on their actual delivery history instead of relying on estimates alone.</span><span lang="es">Revisé la velocidad histórica y los puntos sin completar, comparé estimaciones con entregas reales y ajusté los compromisos con ingeniería, QA y operaciones. Hice visibles los riesgos y las dependencias antes de cerrar los compromisos. La predictibilidad de los sprints subió del 65% al 85%. Los equipos empezaron a basar sus compromisos en su historial de entrega además de las estimaciones.</span> <a class="card-link" href="projects.html#sprint-planning"><span lang="en">Read the case</span><span lang="es">Ver el caso</span></a></li><li><span lang="en">I coordinated work across 45–50 people through a reporting structure of approximately nine, including seven team or matrix leads. I handled hiring, one-to-ones, performance, and promotion decisions for two direct contributors. For the other teams, I led work allocation and delivery while my manager retained formal performance responsibilities. I aligned development, infrastructure, QA, and operations around shared delivery commitments and customer requirements.</span><span lang="es">Coordiné el trabajo de 45–50 personas mediante una estructura de unos nueve reportes, incluidos siete responsables de equipo o matriz. Gestioné contratación, reuniones individuales, desempeño y promociones de dos colaboradores directos. Para los demás equipos dirigí la asignación del trabajo y la entrega, mientras mi jefe conservó la gestión formal de desempeño. Alineé desarrollo, infraestructura, QA y operaciones alrededor de compromisos de entrega y requisitos de clientes.</span> <a class="card-link" href="projects.html#optiva-engineering"><span lang="en">Read the case</span><span lang="es">Ver el caso</span></a></li><li><span lang="en">I studied how each tool represented work, designed a common way to map records, and built the Groovy and ScriptRunner logic to normalize them. I configured Jira Service Desk workflows and a consolidated support portal. The integration made it possible to bring cases and tickets from the eight tools into a shared Jira workflow.</span><span lang="es">Analicé cómo representaba el trabajo cada herramienta, diseñé una forma común de mapear los registros y construí la lógica con Groovy y ScriptRunner para normalizarlos. Configuré los flujos de Jira Service Desk y un portal de soporte consolidado. La integración permitió llevar los casos y tickets de las ocho herramientas a un flujo común en Jira.</span> <a class="card-link" href="projects.html#jira-consolidation"><span lang="en">Read the case</span><span lang="es">Ver el caso</span></a></li></ul>
+          <p class="career-project-links"><span lang="en">Related projects</span><span lang="es">Proyectos relacionados</span><a class="card-link" href="projects.html#sprint-planning"><span lang="en">Capacity-based sprint planning</span><span lang="es">Planificación de sprints según capacidad</span></a><a class="card-link" href="projects.html#jira-consolidation"><span lang="en">Combining tickets from eight tools in Jira</span><span lang="es">Consolidación de tickets de ocho herramientas en Jira</span></a><a class="card-link" href="projects.html#optiva-engineering"><span lang="en">Engineering delivery across distributed teams</span><span lang="es">Coordinación de ingeniería con equipos distribuidos</span></a><a class="card-link" href="projects.html#multicloud"><span lang="en">Repeatable customer infrastructure across AWS and GCP</span><span lang="es">Infraestructura automatizada en AWS y GCP</span></a></p></div>
         </article>
-        <article class="job">
+        <article class="job" id="equifax-platform">
           <div class="meta">
-            <span
-              ><span lang="en">Nov 2015 - Sep 2019</span
-              ><span lang="es">Nov. 2015 – Sept. 2019</span></span
-            >
+            <span><span lang="en">Nov 2015 - Sep 2019</span><span lang="es">Nov. 2015 – Sept. 2019</span></span>
             <p class="company">
               <span lang="en">Equifax</span><span lang="es">Equifax</span>
             </p>
@@ -2752,65 +2362,49 @@
             </p>
             <ul>
               <li>
-                <span lang="en"
-                  >Led enterprise tooling, CI/CD and cloud modernization across
+                <span lang="en">Led enterprise tooling, CI/CD and cloud modernization across
                   support and development teams; migrated self-managed Jira and
                   Confluence from bare metal to AWS/GCP infrastructure with the
-                  team.</span
-                ><span lang="es"
-                  >Lideré la modernización de herramientas empresariales,
+                  team.</span><span lang="es">Lideré la modernización de herramientas empresariales,
                   procesos de CI/CD e infraestructura en la nube con equipos de
                   soporte y desarrollo. Junto con el equipo, migré Jira y
                   Confluence de servidores físicos a servidores propios en AWS y
-                  GCP.</span
-                >
+                  GCP.</span>
               </li>
               <li>
-                <span lang="en"
-                  >Implemented and coordinated integrations using Git, Jenkins,
+                <span lang="en">Implemented and coordinated integrations using Git, Jenkins,
                   Sonatype Nexus and Atlassian tools; improved deployment speed
                   by approximately 34% and release throughput by approximately
-                  25%.</span
-                ><span lang="es"
-                  >Implementé y coordiné integraciones con Git, Jenkins,
+                  25%.</span><span lang="es">Implementé y coordiné integraciones con Git, Jenkins,
                   Sonatype Nexus y herramientas Atlassian. Logramos despliegues
                   aproximadamente un 34% más rápidos y un aumento del 25% en el
-                  volumen de versiones publicadas.</span
-                >
+                  volumen de versiones publicadas.</span>
               </li>
               <li>
-                <span lang="en"
-                  >Automated reporting with Python, JavaScript, SQL and Jira
+                <span lang="en">Automated reporting with Python, JavaScript, SQL and Jira
                   REST APIs, reducing manual effort by approximately 80% in the
-                  later implementation.</span
-                ><span lang="es"
-                  >Automaticé reportes con Python, JavaScript, SQL y las API
+                  later implementation.</span><span lang="es">Automaticé reportes con Python, JavaScript, SQL y las API
                   REST de Jira. Con las mejoras posteriores, la reducción del
-                  esfuerzo manual llegó aproximadamente al 80%.</span
-                >
+                  esfuerzo manual llegó aproximadamente al 80%.</span>
               </li>
               <li>
-                <span lang="en"
-                  >Delivered secure acquisition-related Java/SVN code transfer
+                <span lang="en">Delivered secure acquisition-related Java/SVN code transfer
                   and contributed to an Amazon Lex support chatbot through
                   intent/request classification, knowledge-source design and
-                  configuration.</span
-                ><span lang="es"
-                  >Desarrollé un proceso de transferencia segura de código
+                  configuration.</span><span lang="es">Desarrollé un proceso de transferencia segura de código
                   Java/SVN durante una adquisición. También participé en un
                   chatbot de soporte con Amazon Lex, con clasificación de
-                  solicitudes y configuración de fuentes de conocimiento.</span
-                >
+                  solicitudes y configuración de fuentes de conocimiento.</span>
               </li>
-            </ul>
-          </div>
+            <li><span lang="en">I led both workstreams and coordinated the move to self-managed cloud infrastructure. I contributed commits, pull requests, and peer reviews, worked with Bamboo pipelines and Nexus package repositories, and followed package promotion and deployment across environments. In parallel, I oversaw application support, security fixes, vulnerability remediation, fix packs, and plugin upgrades. The platform migration and the move to reviewed, repeatable deployments were delivered together. I also managed license spend, team capacity, and resource costs.</span><span lang="es">Lideré ambos frentes y coordiné la migración a infraestructura propia en la nube. Hice commits, pull requests y revisiones, trabajé con pipelines de Bamboo y repositorios Nexus, y seguí la promoción de paquetes y los despliegues entre ambientes. En paralelo, supervisé soporte de aplicaciones, correcciones de seguridad, remediación de vulnerabilidades, fix packs y actualizaciones de plugins. La migración de plataformas se entregó junto con el cambio a despliegues repetibles y con revisión. También gestioné licencias, capacidad del equipo y costos de recursos.</span> <a class="card-link" href="projects.html#atlassian-migration"><span lang="en">Read the case</span><span lang="es">Ver el caso</span></a></li><li><span lang="en">At least eight support and development staff reported directly to me. I handled hiring, coaching, one-to-ones, and performance management. As the remit grew, I assigned work to roughly 15 additional U.S. team members and coordinated with SRE and vulnerability management. My manager retained personnel reviews for that U.S. group. I was accountable for ticket volume, resolved cases, and first-contact resolution. I used chatbot automation to handle common requests and reduce repetitive work.</span><span lang="es">Al menos ocho colaboradores de soporte y desarrollo me reportaban directamente. Gestioné contratación, coaching, reuniones individuales y desempeño. Cuando creció el alcance, asigné trabajo a unas 15 personas adicionales en Estados Unidos y coordiné con SRE y gestión de vulnerabilidades. Mi jefe conservó las evaluaciones de personal de ese grupo. Era responsable del volumen de tickets, los casos resueltos y la resolución en el primer contacto. Utilicé automatización con chatbots para atender solicitudes comunes y reducir trabajo repetitivo.</span> <a class="card-link" href="projects.html#equifax-support-leadership"><span lang="en">Read the case</span><span lang="es">Ver el caso</span></a></li></ul>
+          <p class="career-project-links"><span lang="en">Related projects</span><span lang="es">Proyectos relacionados</span><a class="card-link" href="projects.html#equifax-safe"><span lang="en">Scaling Scrum across platform teams</span><span lang="es">Scrum a escala entre equipos de plataforma</span></a><a class="card-link" href="projects.html#atlassian-migration"><span lang="en">Jira and Confluence cloud migration with CI/CD</span><span lang="es">Migración de Jira y Confluence a la nube con CI/CD</span></a><a class="card-link" href="projects.html#cicd"><span lang="en">Enterprise tooling and CI/CD improvement</span><span lang="es">Un proceso más ágil
+                        para publicar cambios con CI/CD</span></a><a class="card-link" href="projects.html#chatbot"><span lang="en">Early conversational support automation</span><span lang="es">Un chatbot para las
+                        consultas frecuentes de soporte</span></a><a class="card-link" href="projects.html#secure-transfer"><span lang="en">Secure acquisition-related code transfer</span><span lang="es">Transferencia segura
+                        de código durante una adquisición</span></a><a class="card-link" href="projects.html#equifax-support-leadership"><span lang="en">Managing enterprise support and development</span><span lang="es">Gestión de soporte y desarrollo empresarial</span></a></p></div>
         </article>
-        <article class="job">
+        <article class="job" id="equifax-technical">
           <div class="meta">
-            <span
-              ><span lang="en">Mar 2012 - Nov 2015</span
-              ><span lang="es">Mar. 2012 – Nov. 2015</span></span
-            >
+            <span><span lang="en">Mar 2012 - Nov 2015</span><span lang="es">Mar. 2012 – Nov. 2015</span></span>
             <p class="company">
               <span lang="en">Equifax</span><span lang="es">Equifax</span>
             </p>
@@ -2822,40 +2416,30 @@
             </p>
             <ul>
               <li>
-                <span lang="en"
-                  >Led support and development workstreams using Kanban and
+                <span lang="en">Led support and development workstreams using Kanban and
                   Scrum; hired and onboarded junior engineers, coached English
                   communication, and managed one-to-ones, SMART goals and
-                  performance reviews.</span
-                ><span lang="es"
-                  >Lideré equipos de soporte y desarrollo con Kanban y Scrum.
+                  performance reviews.</span><span lang="es">Lideré equipos de soporte y desarrollo con Kanban y Scrum.
                   Contraté y formé ingenieros junior, los ayudé a comunicarse en
                   inglés y gestioné reuniones individuales, objetivos SMART y
-                  evaluaciones de desempeño.</span
-                >
+                  evaluaciones de desempeño.</span>
               </li>
               <li>
-                <span lang="en"
-                  >Established knowledge resources and development/UAT
+                <span lang="en">Established knowledge resources and development/UAT
                   environments; coordinated enterprise application upgrades,
                   LDAP role mapping and operational reporting automation that
-                  reduced manual effort by approximately 60%.</span
-                ><span lang="es"
-                  >Creé una base de conocimiento y entornos de desarrollo y
+                  reduced manual effort by approximately 60%.</span><span lang="es">Creé una base de conocimiento y entornos de desarrollo y
                   pruebas de aceptación (UAT). Coordiné actualizaciones, mapeo
                   de roles en LDAP y automatización de reportes, con una
-                  reducción aproximada del 60% en el esfuerzo manual.</span
-                >
+                  reducción aproximada del 60% en el esfuerzo manual.</span>
               </li>
             </ul>
-          </div>
+          <p class="career-project-links"><span lang="en">Related projects</span><span lang="es">Proyectos relacionados</span><a class="card-link" href="projects.html#equifax-support-leadership"><span lang="en">Managing enterprise support and development</span><span lang="es">Gestión de soporte y desarrollo empresarial</span></a><a class="card-link" href="projects.html#support-foundation"><span lang="en">Support knowledge and technical team enablement</span><span lang="es">Conocimiento
+                        compartido y autonomía en soporte</span></a></p></div>
         </article>
-        <article class="job">
+        <article class="job" id="equifax-support">
           <div class="meta">
-            <span
-              ><span lang="en">Oct 2010 - Mar 2012</span
-              ><span lang="es">Oct. 2010 – Mar. 2012</span></span
-            >
+            <span><span lang="en">Oct 2010 - Mar 2012</span><span lang="es">Oct. 2010 – Mar. 2012</span></span>
             <p class="company">
               <span lang="en">Equifax</span><span lang="es">Equifax</span>
             </p>
@@ -2867,37 +2451,27 @@
             </p>
             <ul>
               <li>
-                <span lang="en"
-                  >Provided L3 support and led enterprise application operations
+                <span lang="en">Provided L3 support and led enterprise application operations
                   for HP PPM and Quality Center, gaining production autonomy and
-                  coordinating a growing Costa Rica support function.</span
-                ><span lang="es"
-                  >Atendí casos de soporte de nivel tres y lideré la operación
+                  coordinating a growing Costa Rica support function.</span><span lang="es">Atendí casos de soporte de nivel tres y lideré la operación
                   de HP PPM y Quality Center. Asumí mayor autonomía sobre
                   producción mientras coordinaba el crecimiento del equipo de
-                  soporte en Costa Rica.</span
-                >
+                  soporte en Costa Rica.</span>
               </li>
               <li>
-                <span lang="en"
-                  >Improved support workflows and knowledge sharing in a 24/7
+                <span lang="en">Improved support workflows and knowledge sharing in a 24/7
                   service environment; the broader support operation handled a
-                  sustained monthly ticket workload.</span
-                ><span lang="es"
-                  >Mejoré los procesos de atención y la transferencia de
+                  sustained monthly ticket workload.</span><span lang="es">Mejoré los procesos de atención y la transferencia de
                   conocimiento en una operación de soporte empresarial
-                  continuo.</span
-                >
+                  continuo.</span>
               </li>
             </ul>
-          </div>
+          <p class="career-project-links"><span lang="en">Related projects</span><span lang="es">Proyectos relacionados</span><a class="card-link" href="projects.html#support-foundation"><span lang="en">Support knowledge and technical team enablement</span><span lang="es">Conocimiento
+                        compartido y autonomía en soporte</span></a></p></div>
         </article>
-        <article class="job">
+        <article class="job" id="hp">
           <div class="meta">
-            <span
-              ><span lang="en">Jul 2008 - Oct 2010</span
-              ><span lang="es">Jul. 2008 – Oct. 2010</span></span
-            >
+            <span><span lang="en">Jul 2008 - Oct 2010</span><span lang="es">Jul. 2008 – Oct. 2010</span></span>
             <p class="company">
               <span lang="en">HP</span><span lang="es">HP</span>
             </p>
@@ -2909,1168 +2483,454 @@
             </p>
             <ul>
               <li>
-                <span lang="en"
-                  >Resolved HP PPM support tickets for global customers using
+                <span lang="en">Resolved HP PPM support tickets for global customers using
                   WebEx, Java, Oracle SQL, server logs and a dedicated test
-                  installation.</span
-                ><span lang="es"
-                  >Resolví casos de HP PPM para clientes de distintos países con
+                  installation.</span><span lang="es">Resolví casos de HP PPM para clientes de distintos países con
                   WebEx, Java, consultas Oracle SQL, registros del servidor y un
-                  entorno dedicado de pruebas.</span
-                >
+                  entorno dedicado de pruebas.</span>
               </li>
               <li>
-                <span lang="en"
-                  >Built a knowledge-base structure covering approximately 80%
+                <span lang="en">Built a knowledge-base structure covering approximately 80%
                   of recurring ticket scenarios and installed a new
                   non-production HP PPM environment for reproduction and
-                  installation testing.</span
-                ><span lang="es"
-                  >Creé una base de conocimiento que cubría aproximadamente el
+                  installation testing.</span><span lang="es">Creé una base de conocimiento que cubría aproximadamente el
                   80% de los casos recurrentes. También instalé desde cero un
                   entorno de HP PPM para reproducir problemas y probar el
-                  proceso de instalación.</span
-                >
+                  proceso de instalación.</span>
               </li>
             </ul>
-          </div>
+          <p class="career-project-links"><span lang="en">Related projects</span><span lang="es">Proyectos relacionados</span><a class="card-link" href="projects.html#support-foundation"><span lang="en">Support knowledge and technical team enablement</span><span lang="es">Conocimiento
+                        compartido y autonomía en soporte</span></a></p></div>
         </article>
       </section>
       <section id="skills" class="full-only">
         <div class="section-head">
           <div>
-            <p class="eyebrow">
-              <span lang="en">Technical foundation</span
-              ><span lang="es">Base técnica</span>
-            </p>
-            <h2>
-              <span lang="en">The depth behind the delivery.</span
-              ><span lang="es">La base técnica de mi trabajo con equipos.</span>
-            </h2>
+            <p class="eyebrow"><span lang="en">Skills &amp; tools</span><span lang="es">Competencias y herramientas</span></p>
+            <h2><span lang="en">Scrum, applied AI, and technical delivery</span><span lang="es">Scrum, IA aplicada y entrega técnica</span></h2>
           </div>
-          <p>
-            <span lang="en"
-              >Hands-on practice, leadership and delivery coordination are
-              distinguished below.</span
-            ><span lang="es"
-              >Estas competencias combinan experiencia práctica, liderazgo y
-              coordinación. En cada área indico cómo las he utilizado.</span
-            >
-          </p>
+          
         </div>
-        <div class="skillgrid">
-          <article class="card skill">
-            <p class="eyebrow">
-              <span lang="en">Practice</span
-              ><span lang="es">Trabajo con equipos</span>
-            </p>
-            <h3>
-              <span lang="en">Agile and coaching</span
-              ><span lang="es">Agilidad y acompañamiento</span>
-            </h3>
-            <p>
-              <span lang="en"
-                >Scrum; Kanban; team facilitation; sprint planning;
-                retrospectives; coaching; mentoring; stakeholder communication;
-                Waterfall where appropriate.</span
-              ><span lang="es"
-                >Scrum y Kanban; facilitación; planificación de sprints;
-                retrospectivas; coaching y mentoría; comunicación con clientes y
-                áreas involucradas; gestión en cascada (Waterfall) cuando el
-                proyecto lo requiere.</span
-              >
-            </p>
-          </article>
-          <article class="card skill">
-            <p class="eyebrow">
-              <span lang="en">Applied workflows</span
-              ><span lang="es">Aplicación práctica</span>
-            </p>
-            <h3>
-              <span lang="en">AI workflow practice</span
-              ><span lang="es">IA aplicada al trabajo diario</span>
-            </h3>
-            <p>
-              <span lang="en"
-                >ChatGPT, Claude, Azure OpenAI condition checks, GitHub Copilot,
-                Rovo, Notion, Microsoft Copilot and selected Zapier workflows.
-                Human-reviewed planning and retrospective support. Independent
-                coding-agent experiments with OpenCode, Cline and Ollama.</span
-              ><span lang="es"
-                >ChatGPT, Claude, Azure OpenAI para verificaciones, GitHub
-                Copilot, Rovo, Notion, Microsoft Copilot y determinados flujos
-                con Zapier. Los utilizo para apoyar la planificación y las
-                retrospectivas, revisando sus resultados. En proyectos
-                personales experimento con OpenCode, Cline y Ollama.</span
-              >
-            </p>
-          </article>
-          <article class="card skill">
-            <p class="eyebrow">
-              <span lang="en">Independent project</span
-              ><span lang="es">Proyecto independiente</span>
-            </p>
-            <h3>
-              <span lang="en">Product prototyping</span
-              ><span lang="es">Desarrollo de producto propio</span>
-            </h3>
-            <p>
-              <span lang="en"
-                >TUMzi: Python, FastAPI, Pydantic, HTTPX, HTML/CSS, JavaScript,
-                JSON and the Web Speech API. Visual reading guides, local
-                vocabulary and illustrated navigation. Full-stack studies at
-                Lyfter are in progress.</span
-              ><span lang="es"
-                >TUMzi: Python, FastAPI, Pydantic, HTTPX, HTML/CSS, JavaScript,
-                JSON y Web Speech API. Incluye guías de pronunciación,
-                vocabulario almacenado localmente y navegación ilustrada.
-                Actualmente curso formación en desarrollo full stack en
-                Lyfter.</span
-              >
-            </p>
-          </article>
-          <article class="card skill">
-            <p class="eyebrow">
-              <span lang="en">Delivery and management</span
-              ><span lang="es">Gestión y liderazgo</span>
-            </p>
-            <h3>
-              <span lang="en">Product and program leadership</span
-              ><span lang="es">Gestión de producto y programas</span>
-            </h3>
-            <p>
-              <span lang="en"
-                >Backlog ordering; acceptance criteria; roadmaps; risk and
-                dependency management; capacity; budgets and forecasts; hiring;
-                performance reviews; managers and technical leads.</span
-              ><span lang="es"
-                >Priorización del backlog; criterios de aceptación;
-                planificación de producto; gestión de riesgos, dependencias,
-                capacidad y presupuestos. Contratación, evaluaciones de
-                desempeño y coordinación de responsables técnicos y
-                gerentes.</span
-              >
-            </p>
-          </article>
-          <article class="card skill">
-            <p class="eyebrow">
-              <span lang="en">Hands-on</span
-              ><span lang="es">Experiencia práctica</span>
-            </p>
-            <h3>
-              <span lang="en">Jira and enterprise platforms</span
-              ><span lang="es">Jira y plataformas empresariales</span>
-            </h3>
-            <p>
-              <span lang="en"
-                >Jira; Confluence; ScriptRunner; Groovy; service portals; custom
-                fields; JQL; Jira Align; Advanced Roadmaps; LDAP role mapping;
-                Workday; Trello; HP PPM and Quality Center.</span
-              ><span lang="es"
-                >Jira, Confluence, ScriptRunner y Groovy; portales, campos
-                personalizados y consultas JQL; Jira Align y Advanced Roadmaps;
-                mapeo de roles en LDAP; Workday, Trello, HP PPM y Quality
-                Center.</span
-              >
-            </p>
-          </article>
-          <article class="card skill">
-            <p class="eyebrow">
-              <span lang="en">Hands-on</span
-              ><span lang="es">Experiencia práctica</span>
-            </p>
-            <h3>
-              <span lang="en">Automation and testing</span
-              ><span lang="es">Automatización y pruebas</span>
-            </h3>
-            <p>
-              <span lang="en"
-                >Python; JavaScript; Google Apps Script; Java; SQL; REST APIs;
-                Postman; webhooks; JSON/XML; Selenium WebDriver; Playwright;
-                PostgreSQL; SQL Server; MySQL.</span
-              ><span lang="es"
-                >Python; JavaScript; Google Apps Script; Java; SQL; API REST;
-                Postman; webhooks; JSON/XML; Selenium WebDriver; Playwright;
-                PostgreSQL; SQL Server; MySQL.</span
-              >
-            </p>
-          </article>
-          <article class="card skill">
-            <p class="eyebrow">
-              <span lang="en">Implementation and delivery</span
-              ><span lang="es">Implementación y coordinación</span>
-            </p>
-            <h3>
-              <span lang="en">Cloud and CI/CD</span
-              ><span lang="es">Nube y CI/CD</span>
-            </h3>
-            <p>
-              <span lang="en"
-                >AWS; GCP; IBM Cloud; Terraform; CloudFormation; GitLab;
-                Jenkins; Sonatype Nexus; Git/SVN; Bamboo; OpenStack; Docker;
-                Kubernetes; deployment validation and resource
-                optimization.</span
-              ><span lang="es"
-                >AWS; GCP; IBM Cloud; Terraform; CloudFormation; GitLab;
-                Jenkins; Sonatype Nexus; Git/SVN; Bamboo; OpenStack; Docker;
-                Kubernetes; validación de despliegues y optimización de
-                recursos.</span
-              >
-            </p>
-          </article>
-          <article class="card skill">
-            <p class="eyebrow">
-              <span lang="en">Production operations</span
-              ><span lang="es">Sistemas en producción</span>
-            </p>
-            <h3>
-              <span lang="en">SRE and observability</span
-              ><span lang="es">Confiabilidad y monitoreo</span>
-            </h3>
-            <p>
-              <span lang="en"
-                >Linux; incident management; RCA; postmortems; Instana; New
-                Relic; Dynatrace; Datadog; Prometheus; Grafana; AppDynamics;
-                CloudWatch; PagerDuty; ServiceNow; Ansible execution and
-                adjustments.</span
-              ><span lang="es"
-                >Linux; respuesta a incidentes, análisis de causa raíz y
-                revisiones posteriores. Instana, New Relic, Dynatrace, Datadog,
-                Prometheus, Grafana, AppDynamics, CloudWatch, PagerDuty y
-                ServiceNow. Ejecución y ajustes de procedimientos Ansible.</span
-              >
-            </p>
-          </article>
-          <article class="card skill">
-            <p class="eyebrow">
-              <span lang="en">Delivery coordination</span
-              ><span lang="es">Coordinación de equipos técnicos</span>
-            </p>
-            <h3>
-              <span lang="en">Additional engineering exposure</span
-              ><span lang="es">Otras tecnologías con las que he trabajado</span>
-            </h3>
-            <p>
-              <span lang="en"
-                >Node.js, React and Spark delivery coordination. Full-stack
-                learning is in progress; these are separate from independently
-                verified production development responsibilities.</span
-              ><span lang="es"
-                >He coordinado equipos que trabajan con Node.js, React y Spark.
-                Mi experiencia en estas tecnologías corresponde a la
-                coordinación de proyectos; continúo ampliando mis conocimientos
-                de desarrollo en mi formación full stack.</span
-              >
-            </p>
-          </article>
-        </div>
+        <div class="capability-grid"><article class="capability-card"><h3><span lang="en">Agile coaching</span><span lang="es">Coaching ágil</span></h3><p><span lang="en">I facilitate Scrum and Kanban for distributed teams and help them turn retrospective decisions into follow-up actions.</span><span lang="es">Facilito Scrum y Kanban para equipos distribuidos y doy seguimiento a las decisiones de las retrospectivas.</span></p><ul class="skill-tags"><li><span lang="en">Sprint planning</span><span lang="es">Planificación de sprints</span></li><li><span lang="en">Retrospectives</span><span lang="es">Retrospectivas</span></li><li><span lang="en">Team coaching</span><span lang="es">Coaching de equipos</span></li><li><span lang="en">Mentoring</span><span lang="es">Mentoría</span></li><li><span lang="en">Stakeholder communication</span><span lang="es">Comunicación con interesados</span></li><li><span lang="en">Waterfall</span><span lang="es">Cascada</span></li></ul></article>
+<article class="capability-card"><h3><span lang="en">AI-assisted workflows</span><span lang="es">Flujos con IA</span></h3><p><span lang="en">I build workflows and reusable skills that turn sprint history and meeting notes into charts and suggested actions for team review.</span><span lang="es">Creo flujos y habilidades reutilizables que convierten el historial de sprints y las notas de reuniones en gráficos y propuestas que el equipo revisa.</span></p><ul class="skill-tags"><li>ChatGPT</li><li>Claude</li><li>Azure OpenAI</li><li>GitHub Copilot</li><li>Rovo</li><li>Notion</li><li>Microsoft Copilot</li><li>Zapier</li></ul><a class="card-link" href="projects.html#sprint-audit"><span lang="en">See the retrospective workflow</span><span lang="es">Ver el flujo de retrospectivas</span></a></article>
+<article class="capability-card"><h3><span lang="en">Product prototyping</span><span lang="es">Prototipos de producto</span></h3><p><span lang="en">I built TUMzi, an illustrated English-learning app, and iterated on it using family feedback. I am studying full-stack development at Lyfter and experimenting with coding agents.</span><span lang="es">Creé TUMzi, una app ilustrada para aprender inglés, y la mejoré a partir de comentarios de mi familia. Estudio desarrollo full stack en Lyfter y experimento con agentes de programación.</span></p><ul class="skill-tags"><li>Python</li><li>FastAPI</li><li>Pydantic</li><li>HTTPX</li><li>HTML/CSS</li><li>JavaScript</li><li>JSON</li><li>Web Speech API</li><li>OpenCode</li><li>Cline</li><li>Ollama</li></ul><a class="card-link" href="projects.html#tumzi"><span lang="en">See the TUMzi case study</span><span lang="es">Ver el caso de TUMzi</span></a></article>
+<article class="capability-card"><h3><span lang="en">Product &amp; program leadership</span><span lang="es">Liderazgo de producto y programas</span></h3><p><span lang="en">I turn customer needs into backlog priorities and acceptance criteria, and coordinate capacity, delivery risks, and dependencies. My management responsibilities have included budgets, forecasts, hiring, and performance reviews.</span><span lang="es">Convierto las necesidades de clientes en prioridades del backlog y criterios de aceptación. Coordino capacidad, riesgos y dependencias, y he gestionado presupuestos, previsiones, contrataciones y evaluaciones.</span></p><ul class="skill-tags"><li><span lang="en">Roadmaps</span><span lang="es">Mapas de ruta</span></li><li><span lang="en">Capacity planning</span><span lang="es">Planificación de capacidad</span></li><li><span lang="en">Risk management</span><span lang="es">Gestión de riesgos</span></li><li><span lang="en">Team leadership</span><span lang="es">Liderazgo de equipos</span></li></ul><a class="card-link" href="projects.html#product-ownership"><span lang="en">See the product ownership case</span><span lang="es">Ver el caso de gestión de producto</span></a></article>
+<article class="capability-card"><h3><span lang="en">Jira &amp; enterprise platforms</span><span lang="es">Jira y plataformas empresariales</span></h3><p><span lang="en">I configure Jira workflows, service portals, fields, and reports. I have also worked with enterprise access roles and planning tools.</span><span lang="es">Configuro flujos, portales, campos y reportes en Jira. También he trabajado con roles de acceso y herramientas de planificación empresarial.</span></p><ul class="skill-tags"><li>Jira</li><li>Confluence</li><li>ScriptRunner</li><li>Groovy</li><li>JQL</li><li>Jira Align</li><li>Advanced Roadmaps</li><li>LDAP</li><li>Workday</li><li>Trello</li><li>HP PPM</li><li>Quality Center</li></ul><a class="card-link" href="projects.html#sprint-audit"><span lang="en">See the Jira reporting case</span><span lang="es">Ver el caso de reportes con Jira</span></a></article>
+<article class="capability-card"><h3><span lang="en">Automation &amp; testing</span><span lang="es">Automatización y pruebas</span></h3><p><span lang="en">I automate reporting and operational tasks, integrate REST APIs, and use browser automation to check workflows.</span><span lang="es">Automatizo reportes y tareas operativas, integro API REST y uso automatización de navegador para probar flujos.</span></p><ul class="skill-tags"><li>Python</li><li>JavaScript</li><li>Google Apps Script</li><li>Java</li><li>SQL</li><li>REST APIs</li><li>Postman</li><li>Webhooks</li><li>JSON/XML</li><li>Selenium WebDriver</li><li>Playwright</li><li>PostgreSQL</li><li>SQL Server</li><li>MySQL</li></ul></article>
+<article class="capability-card"><h3><span lang="en">Cloud &amp; CI/CD</span><span lang="es">Nube y CI/CD</span></h3><p><span lang="en">I have worked on cloud migrations, pipeline improvements, deployment validation, and resource optimization.</span><span lang="es">He trabajado en migraciones a la nube, mejoras de pipelines, validación de despliegues y optimización de recursos.</span></p><ul class="skill-tags"><li>AWS</li><li>GCP</li><li>IBM Cloud</li><li>Terraform</li><li>CloudFormation</li><li>GitLab</li><li>Jenkins</li><li>Sonatype Nexus</li><li>Git/SVN</li><li>Bamboo</li><li>OpenStack</li><li>Docker</li><li>Kubernetes</li></ul><a class="card-link" href="projects.html#cicd"><span lang="en">See the delivery pipeline case</span><span lang="es">Ver el caso del pipeline</span></a></article>
+<article class="capability-card"><h3><span lang="en">Reliability &amp; observability</span><span lang="es">Confiabilidad y observabilidad</span></h3><p><span lang="en">I handled production incidents, investigated root causes, and followed up on postmortem actions and Ansible checks.</span><span lang="es">Atendí incidentes en producción, investigué causas raíz y di seguimiento a acciones de postmortem y comprobaciones con Ansible.</span></p><ul class="skill-tags"><li>Linux</li><li>Instana</li><li>New Relic</li><li>Dynatrace</li><li>Datadog</li><li>Prometheus</li><li>Grafana</li><li>AppDynamics</li><li>CloudWatch</li><li>PagerDuty</li><li>ServiceNow</li><li>Ansible</li></ul><a class="card-link" href="projects.html#sre"><span lang="en">See the reliability case</span><span lang="es">Ver el caso de confiabilidad</span></a></article>
+<article class="capability-card"><h3><span lang="en">Engineering delivery coordination</span><span lang="es">Coordinación de ingeniería</span></h3><p><span lang="en">I coordinated delivery with teams using Node.js, React, and Spark.</span><span lang="es">Coordiné entregas con equipos que usaban Node.js, React y Spark.</span></p><ul class="skill-tags"><li>Node.js</li><li>React</li><li>Spark</li></ul></article>
+</div>
       </section>
-      <section id="teaching" class="full-only">
+      <section id="teaching">
         <div class="section-head">
           <div>
-            <p class="eyebrow">
-              <span lang="en">Ongoing independent instruction</span
-              ><span lang="es">Mi actividad como instructor</span>
-            </p>
-            <h2>
-              <span lang="en">Explain clearly. Build capability.</span
-              ><span lang="es">Aprender, practicar y ganar autonomía.</span>
-            </h2>
+            <p class="eyebrow"><span lang="en">Independent instructor</span><span lang="es">Instructor independiente</span></p>
+            <h2><span lang="en">Technical training and Scrum instruction</span><span lang="es">Formación técnica e instrucción en Scrum</span></h2>
           </div>
         </div>
         <div class="training-grid">
           <div class="card">
             <h3>
-              <span lang="en">Scrum training and team development</span
-              ><span lang="es"
-                >Formación Scrum y acompañamiento de equipos</span
-              >
+              <span lang="en">Scrum training and team development</span><span lang="es">Formación Scrum y acompañamiento de equipos</span>
             </h3>
             <p>
-              <span lang="en"
-                >As a SCRUMstudy Certified Trainer (SCT), I offer SBOK
+              <span lang="en">As a SCRUMstudy Certified Trainer (SCT), I offer SBOK
                 Guide-based Scrum training and mentoring through my VMEdu
-                partnership, covering SMC, SPOC, SDC and SAMC.</span
-              ><span lang="es"
-                >Como SCRUMstudy Certified Trainer (SCT), imparto formación y
+                partnership, covering SMC, SPOC, SDC and SAMC.</span><span lang="es">Como SCRUMstudy Certified Trainer (SCT), imparto formación y
                 mentoría Scrum basada en la guía SBOK a través de mi alianza con
-                VMEdu, para las certificaciones SMC, SPOC, SDC y SAMC.</span
-              >
+                VMEdu, para las certificaciones SMC, SPOC, SDC y SAMC.</span>
             </p>
             <p>
-              <span lang="en"
-                >My background includes technical onboarding, mentoring, English
-                communication coaching and developing junior engineers.</span
-              ><span lang="es"
-                >También he acompañado la incorporación de ingenieros junior, su
+              <span lang="en">My background includes technical onboarding, mentoring, English
+                communication coaching and developing junior engineers.</span><span lang="es">También he acompañado la incorporación de ingenieros junior, su
                 desarrollo técnico y su comunicación en inglés con clientes y
-                compañeros.</span
-              >
+                compañeros.</span>
             </p>
-            <a
-              class="card-link"
-              href="mailto:josean.111@gmail.com?subject=Training%20enquiry"
-              ><span lang="en">Discuss training</span
-              ><span lang="es">Consultar por cursos Scrum</span></a
-            >
+            <a class="card-link" href="mailto:josean.111@gmail.com?subject=Training%20enquiry"><span lang="en">Discuss training</span><span lang="es">Consultar por cursos Scrum</span></a>
           </div>
           <div class="card">
             <h3>
-              <span lang="en">Enterprise technical instruction</span
-              ><span lang="es">Formación técnica empresarial</span>
+              <span lang="en">Enterprise technical instruction</span><span lang="es">Formación técnica empresarial</span>
             </h3>
             <p>
-              <span lang="en"
-                >I teach through LearnQuest and Netec across AMER, EMEA and
+              <span lang="en">I teach through LearnQuest and Netec across AMER, EMEA and
                 APAC, including IBM enterprise courses and Walmart engineering
-                onboarding bootcamps.</span
-              ><span lang="es"
-                >Imparto cursos a través de LearnQuest y Netec para
+                onboarding bootcamps.</span><span lang="es">Imparto cursos a través de LearnQuest y Netec para
                 participantes de América, Europa, Oriente Medio, África y
                 Asia-Pacífico. Incluyen formación en plataformas IBM y programas
-                de incorporación de ingenieros para Walmart.</span
-              >
+                de incorporación de ingenieros para Walmart.</span>
             </p>
             <p>
-              <span lang="en"
-                >Live demonstrations, guided vendor labs and selected original
+              <span lang="en">Live demonstrations, guided vendor labs and selected original
                 or adapted exercises connect concepts to practical
-                operations.</span
-              ><span lang="es"
-                >Combino demostraciones, laboratorios del proveedor y ejercicios
+                operations.</span><span lang="es">Combino demostraciones, laboratorios del proveedor y ejercicios
                 propios o adaptados para conectar lo aprendido con situaciones
-                reales de trabajo.</span
-              >
+                reales de trabajo.</span>
             </p>
-          </div>
+          <a class="card-link" href="projects.html#technical-training"><span lang="en">See the engineering onboarding case</span><span lang="es">Ver el caso de formación para ingenieros</span></a></div>
         </div>
-        <details class="full-only">
-          <summary>
-            <span lang="en">Technical subjects taught · latest first</span
-            ><span lang="es"
-              >Cursos que he impartido · más recientes primero</span
-            >
-          </summary>
-          <label for="course-search" class="eyebrow"
-            ><span lang="en">Search course titles or codes</span
-            ><span lang="es">Buscar por nombre o código del curso</span></label
-          ><input
-            class="search"
-            id="course-search"
-            type="search"
-            aria-label="Course search"
-            data-label-en="Course search"
-            data-label-es="Buscar cursos"
-          />
-          <p
-            id="course-count"
-            class="course-count"
-            role="status"
-            aria-live="polite"
-          ></p>
-          <ul class="course-list">
-            <li>
-              <small>2026</small>WM686GRO IBM App Connect Enterprise 12
-              Application Development I (1543406/ WM686GRO)
-            </li>
-            <li>
-              <small>2026</small>WA590G WebSphere Application Server v9
-              Administration
-            </li>
-            <li>
-              <small>2026</small>RPG IV Programming Advanced Workshop for IBM i
-            </li>
-            <li><small>2026</small>AS06G RPG IV Programming</li>
-            <li><small>2026</small>TRIRIGA System Administration</li>
-            <li>
-              <small>2026</small>S-s2740-ES Cybersecurity 1: Fundamentals for
-              Employees
-            </li>
-            <li><small>2026</small>Mastering Virtual IO Server AN38G</li>
-            <li><small>2026</small>CV845G DB2 for z/OS DB Admin</li>
-            <li><small>2026</small>SS001DES Storage - Spain</li>
-            <li>
-              <small>2026</small>AS27G Advanced System Operator Workshop for IBM
-              i
-            </li>
-            <li><small>2026</small>OL20G Control Language Workshop</li>
-            <li>
-              <small>2026</small>Developing Decision Services in IBM Operational
-              Decision Manager I
-            </li>
-            <li><small>2026</small>OL66G IBM Performance Tuning</li>
-            <li><small>2025</small>OL19G IBM i System Administratio</li>
-            <li><small>2025</small>IBM Sterling B2b</li>
-            <li><small>2025</small>IBM Storage Protect</li>
-            <li><small>2025</small>OL23G IBM i Performance</li>
-            <li><small>2025</small>QRadar SIEM Advanced</li>
-            <li><small>2025</small>IBM App Connect</li>
-            <li><small>2025</small>operator for IBM i</li>
-            <li><small>2025</small>QRadar SIEM</li>
-            <li>
-              <small>2025</small>Advanced Administering Environments with IBM
-              Instana Observability
-            </li>
-            <li><small>2025</small>TN205GMX IBM Instana Foundations</li>
-            <li><small>2025</small>WM154G IBM MQ V9 System Administration</li>
-            <li><small>2025</small>AS24G System Operator for IBM i</li>
-            <li>
-              <small>2025</small>QN301G IBM Engineering Requirements Management
-              DOORS V9.6 - DXL (1317998/ QN301G)
-            </li>
-            <li>
-              <small>2025</small>QN101G IBM Engineering Requirements Management
-              DOORS V9.6 - Foundation (1352331/QN101G)
-            </li>
-            <li><small>2025</small>IBM Data Power Gateway 10</li>
-            <li>
-              <small>2025</small>W3751G Essentials of Service Development for
-              IBM Data Power Gateway 7.5
-            </li>
-            <li>
-              <small>2025</small>WE531GSI Administration of IBM DataPower
-              Gateway 10
-            </li>
-            <li><small>2025</small>B6320G Cognos Analytics</li>
-            <li><small>2025</small>BQ205GLT IBM QRadar SIEM Advanced Topics</li>
-            <li>
-              <small>2025</small>ODC6100G Managing IBM Sterling File Gateway
-            </li>
-            <li><small>2025</small>BQ105GLT IBM QRadar SIEM Foundations</li>
-            <li>
-              <small>2025</small>WM688G IBM App Connect Enterprise 12
-              Application Development III
-            </li>
-            <li>
-              <small>2024</small>IBM Engineering Requirements Management DOORS
-              V9.6 - Practitioner
-            </li>
-            <li>
-              <small>2024</small>6A630GIT IBM Safer Payments Modeling Training
-            </li>
-            <li><small>2024</small>WM213GHU IBM MQ V9 Advanced</li>
-            <li>
-              <small>2024</small>8G102G WTC IBM Security Guardium Data
-              Protection Foundations
-            </li>
-            <li>
-              <small>2024</small>QN101G IBM Engineering Requirements Management
-              DOORS V9.6 - Foundation
-            </li>
-            <li><small>2024</small>8D612G IBM Tririga Appl Platform</li>
-            <li>
-              <small>2024</small>SS01G Introduction to Storage (1247460/SS01G)
-            </li>
-            <li><small>2024</small>CE032G IBM DB2 LUW Family Fundamentals</li>
-            <li><small>2024</small>Planning Analytics</li>
-            <li><small>2024</small>BQ105G IBM Qradar SIEM Foundations</li>
-            <li><small>2024</small>Cloud Pack for AIOPs</li>
-            <li>
-              <small>2024</small>IBM Engineering Requirements Management DOORS
-              V9.6 - Foundational
-            </li>
-            <li>
-              <small>2024</small>IBM Security Guardium Data Protection
-              Foundations Protection Foundations
-            </li>
-            <li>
-              <small>2024</small>WF200GGB - IBM FileNet P8 Platform 5.5.x
-              Building and Configuring an Object Store
-            </li>
-            <li>
-              <small>2024</small>QN201G - IBM Engineering Requirements
-              Management DOORS V9.6
-            </li>
-            <li>
-              <small>2024</small>TS619GAT IBM Spectrum Protect version 8.1.12
-              Implementation and Administration
-            </li>
-            <li>
-              <small>2024</small>QN101G - IBM Engineering Requirements
-              Management DOORS V9.6
-            </li>
-            <li><small>2024</small>MQ Server and Adninistration</li>
-            <li><small>2024</small>MQ - WM103G</li>
-            <li><small>2024</small>DOORS - QN201G</li>
-            <li><small>2023</small>Maximo</li>
-            <li><small>2023</small>VMware Installation</li>
-            <li><small>2023 · AWS Developing</small>AWS Developing</li>
-            <li>
-              <small>2023 · QN101G</small>Engineering Requirements Management
-              DOORS
-            </li>
-            <li><small>2023 · </small>VMware Install Configure Manage</li>
-            <li><small>2023 · </small>VMware vSphere Fast Track</li>
-            <li>
-              <small>2023 · 230918 WD515G WTC</small>Create, Secure, and Publish
-              APIs with IBM API Connect 10
-            </li>
-            <li><small>2023 · </small>VMware</li>
-            <li>
-              <small>2023 · TW085G</small>IBM Directory Server 6.4Fundamentals
-            </li>
-            <li>
-              <small>2023 · WM686G</small>IBM App Connect Enterprise 12
-              Application Development I
-            </li>
-            <li>
-              <small>2023 · F175G</small>IBM Enterprise Records 5.1 -System
-              Administration
-            </li>
-            <li>
-              <small>2023 · H005G</small>IBM Spectrum Scale Basic Administration
-              for Linux
-            </li>
-            <li>
-              <small>2023 · OE98G</small>Introduction to IBM i for New Users
-            </li>
-            <li>
-              <small>2023 · AN15G</small>Power Systems for AIX III: Advanced
-              Administration and Problem Determination
-            </li>
-            <li>
-              <small>2023 · WB835G</small>Developing Workflow Solutions using
-              IBM Business Automation Workflow V20.0.0.1
-            </li>
-            <li>
-              <small>2023 · P8357G</small>IBM Planing Analytics :Analyze Data
-              and Create Reports
-            </li>
-            <li>
-              <small>2023 · H010G</small>IBM Spectrum LSF Basic and
-              Administration for Linux
-            </li>
-            <li>
-              <small>2022 · KM404G</small>IBM InfoSphere Advanced DataStage -
-              Parallel Framework v11.5
-            </li>
-            <li>
-              <small>2022 · QN101G</small>IBM Engineering Requirements
-              Management DOORS V9.6 - Foundation
-            </li>
-            <li>
-              <small>2022 · AS06G</small>RPG IV Programming Fundamentals
-              Workshop for IBM i
-            </li>
-            <li>
-              <small>2022 · QN101G</small>IBM Engineering Requirements
-              Management DOORS V9.6- Foundation
-            </li>
-            <li>
-              <small>2022 · KM020G</small>IBM InfoSphere Data Replication -
-              InfoSphere Change Data Capture Essentials
-            </li>
-            <li>
-              <small>2022 · OLEK-205</small>Getting the Results Without the
-              Authority
-            </li>
-            <li>
-              <small>2022 · WF318G</small>Developing Applications in IBM Datacap
-              V9.1.7
-            </li>
-            <li>
-              <small>2022 · WF262G</small>IBM Datacap 9.0.1:Configuration and
-              Administration
-            </li>
-            <li><small>2022 · Comptia</small>Comptia</li>
-            <li><small>2022 · WM666G</small>Integration Bus Development</li>
-            <li><small>2022 · COMP-235</small>CompTIA A+ Core 1 and Core 2</li>
-            <li>
-              <small>2022 · KM423G</small>IBM InfoSphere DataStage v11.5 -
-              Advanced Data Processing
-            </li>
-            <li><small>2022 · CL810G</small>Db2 11.1 HADR Workshop</li>
-            <li>
-              <small>2022 · KM423G</small>IBM InfoSphere DataStage Advanced
-            </li>
-            <li>
-              <small>2022 · 6F92G</small>IBM Sterling Order Management (V9.5)
-              Configuring Item and Pricing
-            </li>
-            <li><small>2022 · 6F91G</small>IBM Sterling Order Management</li>
-            <li>
-              <small>2021 · 0G09AG</small>Advanced Statistical Analysis Using
-              IBM SPSS Statistics
-            </li>
-            <li>
-              <small>2021 · P8362G</small>IBM Planning Analytics: Design and
-              Develop Models in Planning Analytics Workspace
-            </li>
-            <li>
-              <small>2021 · B6008G</small>B6008G Overview of IBM Cognos
-              Analytics
-            </li>
-            <li>
-              <small>2021 · F2810G</small>IBM FileNet P8 Platform Administration
-            </li>
-            <li><small>2021 · 0G53BG</small>IBM SPSS Statistics Essentials</li>
-            <li>
-              <small>2021 · U8RS204G</small>Essentials of IBM Rational
-              ClearQuest, V7.1
-            </li>
-            <li>
-              <small>2021 · 6F100G</small>IBM Sterling B2B Integrator Advanced
-              Business Process Modeling
-            </li>
-            <li>
-              <small>2021 · WF262G</small>IBM Datacap 9.0.1: Configuration and
-              Administration
-            </li>
-            <li><small>2021 · TS618G</small>Spectrum Protect</li>
-            <li>
-              <small>2020 · P8357G</small>IBM Planning Analytics: Analyze Data
-              and Create Reports (V2.0.x)
-            </li>
-            <li>
-              <small>2020 · P8362G</small>IBM Planning Analytics: Design and
-              Develop Models in Planning Analytics Workspace (V2.0.x)
-            </li>
-          </ul>
-        </details>
-        <div class="recent">
-          <div>
-            <strong
-              ><span lang="en">Agile credentials · November 2026</span
-              ><span lang="es"
-                >Certificaciones ágiles · noviembre 2026</span
-              ></strong
-            >
-            <p>
-              <a
-                href="https://www.scrumstudy.com/certification/verify?type=SAMC&amp;number=1209399"
-                >SCRUMstudy Agile Master Certified (SAMC)</a
-              >
-              ·
-              <a
-                href="https://www.scrumstudy.com/certification/verify?type=SDC&amp;number=1209326"
-                >Scrum Developer Certified (SDC)</a
-              >
-            </p>
-          </div>
-        </div>
-      </section>
+        
+        
+      <section class="course-catalog" id="course-catalog" aria-labelledby="course-heading">
+<div class="catalog-heading"><h3 id="course-heading"><span lang="en">Courses taught</span><span lang="es">Cursos impartidos</span></h3><p><span lang="en">Search by course name or code, filter by subject, or scroll to see earlier courses.</span><span lang="es">Busca por nombre o código, filtra por área o desplázate para ver cursos anteriores.</span></p></div>
+<div class="course-controls">
+<div><label for="course-search"><span lang="en">Search courses</span><span lang="es">Buscar cursos</span></label><input class="search" id="course-search" type="search" placeholder="Course title or code" data-placeholder-en="Course title or code" data-placeholder-es="Nombre o código del curso" aria-controls="course-results"></div>
+<div><label for="course-category"><span lang="en">Subject</span><span lang="es">Área</span></label><select id="course-category" aria-controls="course-results"><option value="all" data-en="All subjects" data-es="Todas las áreas">All subjects</option><option value="cloud" data-en="Cloud &amp; infrastructure" data-es="Nube e infraestructura">Cloud &amp; infrastructure</option><option value="security" data-en="Security &amp; observability" data-es="Seguridad y observabilidad">Security &amp; observability</option><option value="data" data-en="Data &amp; analytics" data-es="Datos y analítica">Data &amp; analytics</option><option value="integration" data-en="Integration &amp; automation" data-es="Integración y automatización">Integration &amp; automation</option><option value="systems" data-en="IBM i &amp; enterprise systems" data-es="IBM i y sistemas empresariales">IBM i &amp; enterprise systems</option><option value="engineering" data-en="Engineering &amp; product tools" data-es="Ingeniería y herramientas de producto">Engineering &amp; product tools</option></select></div>
+</div>
+<p id="course-count" class="course-count" role="status" aria-live="polite"><span lang="en">80 courses</span><span lang="es">80 cursos</span></p>
+<div class="course-scroll" id="course-results" role="region" tabindex="0" aria-labelledby="course-heading"><ul class="course-list"><li data-course-category="systems"><div class="course-row-title"><strong>Advanced System Operator Workshop for IBM i</strong><span class="course-meta"><span lang="en">IBM i &amp; enterprise systems</span><span lang="es">IBM i y sistemas empresariales</span> · AS27G</span></div><time datetime="2026">2026</time></li>
+<li data-course-category="systems"><div class="course-row-title"><strong>Control Language Workshop</strong><span class="course-meta"><span lang="en">IBM i &amp; enterprise systems</span><span lang="es">IBM i y sistemas empresariales</span> · OL20G</span></div><time datetime="2026">2026</time></li>
+<li data-course-category="data"><div class="course-row-title"><strong>Db2 for z/OS Database Administration</strong><span class="course-meta"><span lang="en">Data &amp; analytics</span><span lang="es">Datos y analítica</span> · CV845G</span></div><time datetime="2026">2026</time></li>
+<li data-course-category="integration"><div class="course-row-title"><strong>Developing Decision Services in IBM Operational Decision Manager I</strong><span class="course-meta"><span lang="en">Integration &amp; automation</span><span lang="es">Integración y automatización</span></span></div><time datetime="2026">2026</time></li>
+<li data-course-category="integration"><div class="course-row-title"><strong>IBM App Connect Enterprise 12 Application Development I</strong><span class="course-meta"><span lang="en">Integration &amp; automation</span><span lang="es">Integración y automatización</span> · WM686GRO · WM686G</span></div><time datetime="2026">2026</time></li>
+<li data-course-category="systems"><div class="course-row-title"><strong>IBM Performance Tuning</strong><span class="course-meta"><span lang="en">IBM i &amp; enterprise systems</span><span lang="es">IBM i y sistemas empresariales</span> · OL66G</span></div><time datetime="2026">2026</time></li>
+<li data-course-category="cloud"><div class="course-row-title"><strong>Mastering IBM PowerVM Virtual I/O Server</strong><span class="course-meta"><span lang="en">Cloud &amp; infrastructure</span><span lang="es">Nube e infraestructura</span> · AN38G</span></div><time datetime="2026">2026</time></li>
+<li data-course-category="systems"><div class="course-row-title"><strong>RPG IV Programming Advanced Workshop for IBM i</strong><span class="course-meta"><span lang="en">IBM i &amp; enterprise systems</span><span lang="es">IBM i y sistemas empresariales</span></span></div><time datetime="2026">2026</time></li>
+<li data-course-category="systems"><div class="course-row-title"><strong>RPG IV Programming Fundamentals Workshop for IBM i</strong><span class="course-meta"><span lang="en">IBM i &amp; enterprise systems</span><span lang="es">IBM i y sistemas empresariales</span> · AS06G</span></div><time datetime="2026">2026</time></li>
+<li data-course-category="security"><div class="course-row-title"><strong>S-s2740-ES Cybersecurity 1: Fundamentals for Employees</strong><span class="course-meta"><span lang="en">Security &amp; observability</span><span lang="es">Seguridad y observabilidad</span> · S-s2740-ES</span></div><time datetime="2026">2026</time></li>
+<li data-course-category="cloud"><div class="course-row-title"><strong>Storage - Spain</strong><span class="course-meta"><span lang="en">Cloud &amp; infrastructure</span><span lang="es">Nube e infraestructura</span> · SS001DES</span></div><time datetime="2026">2026</time></li>
+<li data-course-category="engineering"><div class="course-row-title"><strong>TRIRIGA System Administration</strong><span class="course-meta"><span lang="en">Engineering &amp; product tools</span><span lang="es">Ingeniería y herramientas de producto</span></span></div><time datetime="2026">2026</time></li>
+<li data-course-category="systems"><div class="course-row-title"><strong>WebSphere Application Server v9 Administration</strong><span class="course-meta"><span lang="en">IBM i &amp; enterprise systems</span><span lang="es">IBM i y sistemas empresariales</span> · WA590G</span></div><time datetime="2026">2026</time></li>
+<li data-course-category="integration"><div class="course-row-title"><strong>Administration of IBM DataPower Gateway 10</strong><span class="course-meta"><span lang="en">Integration &amp; automation</span><span lang="es">Integración y automatización</span> · WE531GSI</span></div><time datetime="2025">2025</time></li>
+<li data-course-category="security"><div class="course-row-title"><strong>Advanced Administering Environments with IBM Instana Observability</strong><span class="course-meta"><span lang="en">Security &amp; observability</span><span lang="es">Seguridad y observabilidad</span></span></div><time datetime="2025">2025</time></li>
+<li data-course-category="data"><div class="course-row-title"><strong>Cognos Analytics</strong><span class="course-meta"><span lang="en">Data &amp; analytics</span><span lang="es">Datos y analítica</span> · B6320G</span></div><time datetime="2025">2025</time></li>
+<li data-course-category="integration"><div class="course-row-title"><strong>Essentials of Service Development for IBM Data Power Gateway 7.5</strong><span class="course-meta"><span lang="en">Integration &amp; automation</span><span lang="es">Integración y automatización</span> · W3751G</span></div><time datetime="2025">2025</time></li>
+<li data-course-category="integration"><div class="course-row-title"><strong>IBM App Connect</strong><span class="course-meta"><span lang="en">Integration &amp; automation</span><span lang="es">Integración y automatización</span></span></div><time datetime="2025">2025</time></li>
+<li data-course-category="integration"><div class="course-row-title"><strong>IBM App Connect Enterprise 12 Application Development III</strong><span class="course-meta"><span lang="en">Integration &amp; automation</span><span lang="es">Integración y automatización</span> · WM688G</span></div><time datetime="2025">2025</time></li>
+<li data-course-category="integration"><div class="course-row-title"><strong>IBM Data Power Gateway 10</strong><span class="course-meta"><span lang="en">Integration &amp; automation</span><span lang="es">Integración y automatización</span></span></div><time datetime="2025">2025</time></li>
+<li data-course-category="engineering"><div class="course-row-title"><strong>IBM Engineering Requirements Management DOORS V9.6 - DXL</strong><span class="course-meta"><span lang="en">Engineering &amp; product tools</span><span lang="es">Ingeniería y herramientas de producto</span> · QN301G</span></div><time datetime="2025">2025</time></li>
+<li data-course-category="engineering"><div class="course-row-title"><strong>IBM Engineering Requirements Management DOORS V9.6 – Foundation</strong><span class="course-meta"><span lang="en">Engineering &amp; product tools</span><span lang="es">Ingeniería y herramientas de producto</span> · QN101G</span></div><time datetime="2025">2025</time></li>
+<li data-course-category="systems"><div class="course-row-title"><strong>IBM i Performance</strong><span class="course-meta"><span lang="en">IBM i &amp; enterprise systems</span><span lang="es">IBM i y sistemas empresariales</span> · OL23G</span></div><time datetime="2025">2025</time></li>
+<li data-course-category="systems"><div class="course-row-title"><strong>IBM i System Administration</strong><span class="course-meta"><span lang="en">IBM i &amp; enterprise systems</span><span lang="es">IBM i y sistemas empresariales</span> · OL19G</span></div><time datetime="2025">2025</time></li>
+<li data-course-category="security"><div class="course-row-title"><strong>IBM Instana Foundations</strong><span class="course-meta"><span lang="en">Security &amp; observability</span><span lang="es">Seguridad y observabilidad</span> · TN205GMX</span></div><time datetime="2025">2025</time></li>
+<li data-course-category="integration"><div class="course-row-title"><strong>IBM MQ V9 System Administration</strong><span class="course-meta"><span lang="en">Integration &amp; automation</span><span lang="es">Integración y automatización</span> · WM154G</span></div><time datetime="2025">2025</time></li>
+<li data-course-category="security"><div class="course-row-title"><strong>IBM QRadar SIEM Advanced Topics</strong><span class="course-meta"><span lang="en">Security &amp; observability</span><span lang="es">Seguridad y observabilidad</span> · BQ205GLT</span></div><time datetime="2025">2025</time></li>
+<li data-course-category="security"><div class="course-row-title"><strong>IBM QRadar SIEM Foundations</strong><span class="course-meta"><span lang="en">Security &amp; observability</span><span lang="es">Seguridad y observabilidad</span> · BQ105GLT · BQ105G</span></div><time datetime="2025">2025</time></li>
+<li data-course-category="integration"><div class="course-row-title"><strong>IBM Sterling B2B Integrator</strong><span class="course-meta"><span lang="en">Integration &amp; automation</span><span lang="es">Integración y automatización</span></span></div><time datetime="2025">2025</time></li>
+<li data-course-category="cloud"><div class="course-row-title"><strong>IBM Storage Protect</strong><span class="course-meta"><span lang="en">Cloud &amp; infrastructure</span><span lang="es">Nube e infraestructura</span></span></div><time datetime="2025">2025</time></li>
+<li data-course-category="integration"><div class="course-row-title"><strong>Managing IBM Sterling File Gateway</strong><span class="course-meta"><span lang="en">Integration &amp; automation</span><span lang="es">Integración y automatización</span> · ODC6100G</span></div><time datetime="2025">2025</time></li>
+<li data-course-category="systems"><div class="course-row-title"><strong>System Operator for IBM i</strong><span class="course-meta"><span lang="en">IBM i &amp; enterprise systems</span><span lang="es">IBM i y sistemas empresariales</span> · AS24G</span></div><time datetime="2025">2025</time></li>
+<li data-course-category="security"><div class="course-row-title"><strong>IBM Cloud Pak for AIOps</strong><span class="course-meta"><span lang="en">Security &amp; observability</span><span lang="es">Seguridad y observabilidad</span></span></div><time datetime="2024">2024</time></li>
+<li data-course-category="data"><div class="course-row-title"><strong>IBM DB2 LUW Family Fundamentals</strong><span class="course-meta"><span lang="en">Data &amp; analytics</span><span lang="es">Datos y analítica</span> · CE032G</span></div><time datetime="2024">2024</time></li>
+<li data-course-category="engineering"><div class="course-row-title"><strong>IBM Engineering Requirements Management DOORS V9.6</strong><span class="course-meta"><span lang="en">Engineering &amp; product tools</span><span lang="es">Ingeniería y herramientas de producto</span> · QN201G</span></div><time datetime="2024">2024</time></li>
+<li data-course-category="engineering"><div class="course-row-title"><strong>IBM Engineering Requirements Management DOORS V9.6 - Practitioner</strong><span class="course-meta"><span lang="en">Engineering &amp; product tools</span><span lang="es">Ingeniería y herramientas de producto</span></span></div><time datetime="2024">2024</time></li>
+<li data-course-category="engineering"><div class="course-row-title"><strong>IBM FileNet P8 Platform 5.5.x Building and Configuring an Object Store</strong><span class="course-meta"><span lang="en">Engineering &amp; product tools</span><span lang="es">Ingeniería y herramientas de producto</span> · WF200GGB</span></div><time datetime="2024">2024</time></li>
+<li data-course-category="integration"><div class="course-row-title"><strong>IBM MQ Server Administration</strong><span class="course-meta"><span lang="en">Integration &amp; automation</span><span lang="es">Integración y automatización</span></span></div><time datetime="2024">2024</time></li>
+<li data-course-category="integration"><div class="course-row-title"><strong>IBM MQ V9 Advanced</strong><span class="course-meta"><span lang="en">Integration &amp; automation</span><span lang="es">Integración y automatización</span> · WM213GHU</span></div><time datetime="2024">2024</time></li>
+<li data-course-category="security"><div class="course-row-title"><strong>IBM Safer Payments Modeling Training</strong><span class="course-meta"><span lang="en">Security &amp; observability</span><span lang="es">Seguridad y observabilidad</span> · 6A630GIT</span></div><time datetime="2024">2024</time></li>
+<li data-course-category="security"><div class="course-row-title"><strong>IBM Security Guardium Data Protection Foundations</strong><span class="course-meta"><span lang="en">Security &amp; observability</span><span lang="es">Seguridad y observabilidad</span> · 8G102G</span></div><time datetime="2024">2024</time></li>
+<li data-course-category="cloud"><div class="course-row-title"><strong>IBM Spectrum Protect version 8.1.12 Implementation and Administration</strong><span class="course-meta"><span lang="en">Cloud &amp; infrastructure</span><span lang="es">Nube e infraestructura</span> · TS619GAT</span></div><time datetime="2024">2024</time></li>
+<li data-course-category="engineering"><div class="course-row-title"><strong>IBM Tririga Appl Platform</strong><span class="course-meta"><span lang="en">Engineering &amp; product tools</span><span lang="es">Ingeniería y herramientas de producto</span> · 8D612G</span></div><time datetime="2024">2024</time></li>
+<li data-course-category="cloud"><div class="course-row-title"><strong>Introduction to Storage</strong><span class="course-meta"><span lang="en">Cloud &amp; infrastructure</span><span lang="es">Nube e infraestructura</span> · SS01G</span></div><time datetime="2024">2024</time></li>
+<li data-course-category="integration"><div class="course-row-title"><strong>MQ</strong><span class="course-meta"><span lang="en">Integration &amp; automation</span><span lang="es">Integración y automatización</span> · WM103G</span></div><time datetime="2024">2024</time></li>
+<li data-course-category="data"><div class="course-row-title"><strong>Planning Analytics</strong><span class="course-meta"><span lang="en">Data &amp; analytics</span><span lang="es">Datos y analítica</span></span></div><time datetime="2024">2024</time></li>
+<li data-course-category="cloud"><div class="course-row-title"><strong>AWS Developing</strong><span class="course-meta"><span lang="en">Cloud &amp; infrastructure</span><span lang="es">Nube e infraestructura</span></span></div><time datetime="2023">2023</time></li>
+<li data-course-category="integration"><div class="course-row-title"><strong>Create, Secure, and Publish APIs with IBM API Connect 10</strong><span class="course-meta"><span lang="en">Integration &amp; automation</span><span lang="es">Integración y automatización</span> · WD515G</span></div><time datetime="2023">2023</time></li>
+<li data-course-category="integration"><div class="course-row-title"><strong>Developing Workflow Solutions using IBM Business Automation Workflow V20.0.0.1</strong><span class="course-meta"><span lang="en">Integration &amp; automation</span><span lang="es">Integración y automatización</span> · WB835G</span></div><time datetime="2023">2023</time></li>
+<li data-course-category="security"><div class="course-row-title"><strong>IBM Directory Server 6.4 Fundamentals</strong><span class="course-meta"><span lang="en">Security &amp; observability</span><span lang="es">Seguridad y observabilidad</span> · TW085G</span></div><time datetime="2023">2023</time></li>
+<li data-course-category="engineering"><div class="course-row-title"><strong>IBM Enterprise Records 5.1 System Administration</strong><span class="course-meta"><span lang="en">Engineering &amp; product tools</span><span lang="es">Ingeniería y herramientas de producto</span> · F175G</span></div><time datetime="2023">2023</time></li>
+<li data-course-category="data"><div class="course-row-title"><strong>IBM Planning Analytics: Analyze Data and Create Reports</strong><span class="course-meta"><span lang="en">Data &amp; analytics</span><span lang="es">Datos y analítica</span> · P8357G</span></div><time datetime="2023">2023</time></li>
+<li data-course-category="cloud"><div class="course-row-title"><strong>IBM Spectrum LSF Basic and Administration for Linux</strong><span class="course-meta"><span lang="en">Cloud &amp; infrastructure</span><span lang="es">Nube e infraestructura</span> · H010G</span></div><time datetime="2023">2023</time></li>
+<li data-course-category="cloud"><div class="course-row-title"><strong>IBM Spectrum Scale Basic Administration for Linux</strong><span class="course-meta"><span lang="en">Cloud &amp; infrastructure</span><span lang="es">Nube e infraestructura</span> · H005G</span></div><time datetime="2023">2023</time></li>
+<li data-course-category="systems"><div class="course-row-title"><strong>Introduction to IBM i for New Users</strong><span class="course-meta"><span lang="en">IBM i &amp; enterprise systems</span><span lang="es">IBM i y sistemas empresariales</span> · OE98G</span></div><time datetime="2023">2023</time></li>
+<li data-course-category="engineering"><div class="course-row-title"><strong>Maximo</strong><span class="course-meta"><span lang="en">Engineering &amp; product tools</span><span lang="es">Ingeniería y herramientas de producto</span></span></div><time datetime="2023">2023</time></li>
+<li data-course-category="cloud"><div class="course-row-title"><strong>Power Systems for AIX III: Advanced Administration and Problem Determination</strong><span class="course-meta"><span lang="en">Cloud &amp; infrastructure</span><span lang="es">Nube e infraestructura</span> · AN15G</span></div><time datetime="2023">2023</time></li>
+<li data-course-category="cloud"><div class="course-row-title"><strong>VMware</strong><span class="course-meta"><span lang="en">Cloud &amp; infrastructure</span><span lang="es">Nube e infraestructura</span></span></div><time datetime="2023">2023</time></li>
+<li data-course-category="cloud"><div class="course-row-title"><strong>VMware Install Configure Manage</strong><span class="course-meta"><span lang="en">Cloud &amp; infrastructure</span><span lang="es">Nube e infraestructura</span></span></div><time datetime="2023">2023</time></li>
+<li data-course-category="cloud"><div class="course-row-title"><strong>VMware Installation</strong><span class="course-meta"><span lang="en">Cloud &amp; infrastructure</span><span lang="es">Nube e infraestructura</span></span></div><time datetime="2023">2023</time></li>
+<li data-course-category="cloud"><div class="course-row-title"><strong>VMware vSphere Fast Track</strong><span class="course-meta"><span lang="en">Cloud &amp; infrastructure</span><span lang="es">Nube e infraestructura</span></span></div><time datetime="2023">2023</time></li>
+<li data-course-category="engineering"><div class="course-row-title"><strong>CompTIA A+ Core 1 and Core 2</strong><span class="course-meta"><span lang="en">Engineering &amp; product tools</span><span lang="es">Ingeniería y herramientas de producto</span> · COMP-235</span></div><time datetime="2022">2022</time></li>
+<li data-course-category="data"><div class="course-row-title"><strong>Db2 11.1 HADR Workshop</strong><span class="course-meta"><span lang="en">Data &amp; analytics</span><span lang="es">Datos y analítica</span> · CL810G</span></div><time datetime="2022">2022</time></li>
+<li data-course-category="engineering"><div class="course-row-title"><strong>Developing Applications in IBM Datacap V9.1.7</strong><span class="course-meta"><span lang="en">Engineering &amp; product tools</span><span lang="es">Ingeniería y herramientas de producto</span> · WF318G</span></div><time datetime="2022">2022</time></li>
+<li data-course-category="engineering"><div class="course-row-title"><strong>Getting the Results Without the Authority</strong><span class="course-meta"><span lang="en">Engineering &amp; product tools</span><span lang="es">Ingeniería y herramientas de producto</span> · OLEK-205</span></div><time datetime="2022">2022</time></li>
+<li data-course-category="engineering"><div class="course-row-title"><strong>IBM Datacap 9.0.1: Configuration and Administration</strong><span class="course-meta"><span lang="en">Engineering &amp; product tools</span><span lang="es">Ingeniería y herramientas de producto</span> · WF262G</span></div><time datetime="2022">2022</time></li>
+<li data-course-category="data"><div class="course-row-title"><strong>IBM InfoSphere Advanced DataStage - Parallel Framework v11.5</strong><span class="course-meta"><span lang="en">Data &amp; analytics</span><span lang="es">Datos y analítica</span> · KM404G</span></div><time datetime="2022">2022</time></li>
+<li data-course-category="data"><div class="course-row-title"><strong>IBM InfoSphere Data Replication - InfoSphere Change Data Capture Essentials</strong><span class="course-meta"><span lang="en">Data &amp; analytics</span><span lang="es">Datos y analítica</span> · KM020G</span></div><time datetime="2022">2022</time></li>
+<li data-course-category="data"><div class="course-row-title"><strong>IBM InfoSphere DataStage v11.5 – Advanced Data Processing</strong><span class="course-meta"><span lang="en">Data &amp; analytics</span><span lang="es">Datos y analítica</span> · KM423G</span></div><time datetime="2022">2022</time></li>
+<li data-course-category="integration"><div class="course-row-title"><strong>IBM Sterling Order Management</strong><span class="course-meta"><span lang="en">Integration &amp; automation</span><span lang="es">Integración y automatización</span> · 6F91G</span></div><time datetime="2022">2022</time></li>
+<li data-course-category="integration"><div class="course-row-title"><strong>IBM Sterling Order Management (V9.5) Configuring Item and Pricing</strong><span class="course-meta"><span lang="en">Integration &amp; automation</span><span lang="es">Integración y automatización</span> · 6F92G</span></div><time datetime="2022">2022</time></li>
+<li data-course-category="integration"><div class="course-row-title"><strong>Integration Bus Development</strong><span class="course-meta"><span lang="en">Integration &amp; automation</span><span lang="es">Integración y automatización</span> · WM666G</span></div><time datetime="2022">2022</time></li>
+<li data-course-category="data"><div class="course-row-title"><strong>Advanced Statistical Analysis Using IBM SPSS Statistics</strong><span class="course-meta"><span lang="en">Data &amp; analytics</span><span lang="es">Datos y analítica</span> · 0G09AG</span></div><time datetime="2021">2021</time></li>
+<li data-course-category="engineering"><div class="course-row-title"><strong>Essentials of IBM Rational ClearQuest, V7.1</strong><span class="course-meta"><span lang="en">Engineering &amp; product tools</span><span lang="es">Ingeniería y herramientas de producto</span> · U8RS204G</span></div><time datetime="2021">2021</time></li>
+<li data-course-category="engineering"><div class="course-row-title"><strong>IBM FileNet P8 Platform Administration</strong><span class="course-meta"><span lang="en">Engineering &amp; product tools</span><span lang="es">Ingeniería y herramientas de producto</span> · F2810G</span></div><time datetime="2021">2021</time></li>
+<li data-course-category="data"><div class="course-row-title"><strong>IBM Planning Analytics: Design and Develop Models in Planning Analytics Workspace</strong><span class="course-meta"><span lang="en">Data &amp; analytics</span><span lang="es">Datos y analítica</span> · P8362G</span></div><time datetime="2021">2021</time></li>
+<li data-course-category="data"><div class="course-row-title"><strong>IBM SPSS Statistics Essentials</strong><span class="course-meta"><span lang="en">Data &amp; analytics</span><span lang="es">Datos y analítica</span> · 0G53BG</span></div><time datetime="2021">2021</time></li>
+<li data-course-category="integration"><div class="course-row-title"><strong>IBM Sterling B2B Integrator Advanced Business Process Modeling</strong><span class="course-meta"><span lang="en">Integration &amp; automation</span><span lang="es">Integración y automatización</span> · 6F100G</span></div><time datetime="2021">2021</time></li>
+<li data-course-category="data"><div class="course-row-title"><strong>Overview of IBM Cognos Analytics</strong><span class="course-meta"><span lang="en">Data &amp; analytics</span><span lang="es">Datos y analítica</span> · B6008G</span></div><time datetime="2021">2021</time></li>
+<li data-course-category="cloud"><div class="course-row-title"><strong>Spectrum Protect</strong><span class="course-meta"><span lang="en">Cloud &amp; infrastructure</span><span lang="es">Nube e infraestructura</span> · TS618G</span></div><time datetime="2021">2021</time></li>
+</ul><p id="course-empty" hidden><span lang="en">No courses match. Try another search or subject.</span><span lang="es">No hay coincidencias. Prueba otra búsqueda o área.</span></p></div>
+</section><p class="training-hours"><span lang="en">3,000+ hours of enterprise technical instruction</span><span lang="es">Más de 3.000 horas de formación técnica empresarial</span></p></section>
       <section id="credentials" class="full-only">
         <div class="section-head">
           <div>
             <p class="eyebrow">
-              <span lang="en">Education and learning</span
-              ><span lang="es">Estudios y certificaciones</span>
+              <span lang="en">Education and learning</span><span lang="es">Estudios y certificaciones</span>
             </p>
             <h2>
-              <span lang="en">Most recent first.</span
-              ><span lang="es">De lo más reciente a lo más antiguo.</span>
+              <span lang="en">Most recent first.</span><span lang="es">De lo más reciente a lo más antiguo.</span>
             </h2>
           </div>
         </div>
         <div class="two-col">
           <div>
             <h3>
-              <span lang="en">Credentials and professional learning</span
-              ><span lang="es"
-                >Certificaciones y cursos de especialización</span
-              >
+              <span lang="en">Credentials and professional learning</span><span lang="es">Certificaciones y cursos de especialización</span>
             </h3>
             <ul class="records">
               <li>
                 <h4>SCRUMstudy Certified Trainer (SCT)</h4>
                 <p>
-                  <span lang="en">VMEdu / SCRUMstudy · Nov 2026 · Expires Nov 2029</span>
-                  <span lang="es">VMEdu / SCRUMstudy · Noviembre 2026 · Vigencia Noviembre 2029</span>
+                  <span lang="en">VMEdu / SCRUMstudy · Nov 2026</span>
+                  <span lang="es">VMEdu / SCRUMstudy · Noviembre 2026</span>
                 </p>
                 <p class="record-id">ID SCT-SS20265496</p>
               </li>
               <li>
                 <h4>Agents and Workflows</h4>
                 <p>
-                  <span lang="en">OpenAI · Nov 2026 · </span
-                  ><span lang="es">OpenAI · Noviembre 2026 · </span
-                  ><span lang="en">Expires May 2027</span
-                  ><span lang="es"> Vigencia mayo 2027</span>
+                  <span lang="en">OpenAI · Nov 2026</span><span lang="es">OpenAI · Noviembre 2026</span>
                 </p>
                 <p class="record-id">ID 200362441</p>
-                <a
-                  href="https://oaiacademy.credential.net/259fd7e7-61b6-4fa4-8aa5-629d209c9dbb#acc.cmivdITY"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  ><span lang="en">View credential</span
-                  ><span lang="es">Ver credencial</span></a
-                >
+                <a href="https://oaiacademy.credential.net/259fd7e7-61b6-4fa4-8aa5-629d209c9dbb#acc.cmivdITY" target="_blank" rel="noopener noreferrer"><span lang="en">View credential</span><span lang="es">Ver credencial</span></a>
               </li>
               <li>
                 <h4>Applied AI Foundations</h4>
                 <p>
-                  <span lang="en">OpenAI · Nov 2026 · </span
-                  ><span lang="es">OpenAI · Noviembre 2026 · </span
-                  ><span lang="en">Expires May 2027</span
-                  ><span lang="es"> Vigencia mayo 2027</span>
+                  <span lang="en">OpenAI · Nov 2026</span><span lang="es">OpenAI · Noviembre 2026</span>
                 </p>
                 <p class="record-id">ID 200253316</p>
-                <a
-                  href="https://oaiacademy.credential.net/2a80a75d-92f9-4233-bc65-f0860ee3c129#acc.DY2d5eRb"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  ><span lang="en">View credential</span
-                  ><span lang="es">Ver credencial</span></a
-                >
+                <a href="https://oaiacademy.credential.net/2a80a75d-92f9-4233-bc65-f0860ee3c129#acc.DY2d5eRb" target="_blank" rel="noopener noreferrer"><span lang="en">View credential</span><span lang="es">Ver credencial</span></a>
               </li>
               <li>
                 <h4>AI Foundations</h4>
                 <p>
-                  <span lang="en">OpenAI · Nov 2026 · </span
-                  ><span lang="es">OpenAI · Noviembre 2026 · </span
-                  ><span lang="en">Expires May 2027</span
-                  ><span lang="es"> Vigencia mayo 2027</span>
+                  <span lang="en">OpenAI · Nov 2026</span><span lang="es">OpenAI · Noviembre 2026</span>
                 </p>
                 <p class="record-id">ID 200148711</p>
-                <a
-                  href="https://oaiacademy.credential.net/3248ace3-2fa0-4410-a9ff-d85eadae9a3d#acc.h6Ivw2Hi"
-                  ><span lang="en">Verify credential</span
-                  ><span lang="es">Ver credencial</span></a
-                >
+                <a href="https://oaiacademy.credential.net/3248ace3-2fa0-4410-a9ff-d85eadae9a3d#acc.h6Ivw2Hi"><span lang="en">Verify credential</span><span lang="es">Ver credencial</span></a>
               </li>
               <li>
                 <h4>SCRUMstudy Agile Master Certified (SAMC)</h4>
                 <p>
-                  <span lang="en"
-                    >SCRUMstudy - Accreditation Body for Scrum and Agile · Nov
-                    2026 · </span
-                  ><span lang="es"
-                    >SCRUMstudy - Accreditation Body for Scrum and Agile ·
-                    Noviembre 2026 · </span
-                  ><span lang="en">Expires Nov 2029</span
-                  ><span lang="es"> Vigencia noviembre 2029</span>
+                  <span lang="en">SCRUMstudy - Accreditation Body for Scrum and Agile · Nov
+                    2026</span><span lang="es">SCRUMstudy - Accreditation Body for Scrum and Agile ·
+                    Noviembre 2026</span>
                 </p>
                 <p class="record-id">ID 1209399</p>
-                <a
-                  href="https://www.scrumstudy.com/certification/verify?type=SAMC&amp;number=1209399"
-                  ><span lang="en">Verify credential</span
-                  ><span lang="es">Ver credencial</span></a
-                >
+                <a href="https://www.scrumstudy.com/certification/verify?type=SAMC&amp;number=1209399"><span lang="en">Verify credential</span><span lang="es">Ver credencial</span></a>
               </li>
               <li>
                 <h4>Scrum Developer Certified (SDC)</h4>
                 <p>
-                  <span lang="en"
-                    >SCRUMstudy - Accreditation Body for Scrum and Agile · Nov
-                    2026 · </span
-                  ><span lang="es"
-                    >SCRUMstudy - Accreditation Body for Scrum and Agile ·
-                    Noviembre 2026 · </span
-                  ><span lang="en">Expires Nov 2029</span
-                  ><span lang="es"> Vigencia noviembre 2029</span>
+                  <span lang="en">SCRUMstudy - Accreditation Body for Scrum and Agile · Nov
+                    2026</span><span lang="es">SCRUMstudy - Accreditation Body for Scrum and Agile ·
+                    Noviembre 2026</span>
                 </p>
                 <p class="record-id">ID 1209326</p>
-                <a
-                  href="https://www.scrumstudy.com/certification/verify?type=SDC&amp;number=1209326"
-                  ><span lang="en">Verify credential</span
-                  ><span lang="es">Ver credencial</span></a
-                >
+                <a href="https://www.scrumstudy.com/certification/verify?type=SDC&amp;number=1209326"><span lang="en">Verify credential</span><span lang="es">Ver credencial</span></a>
               </li>
               <li>
                 <h4>Python Developer</h4>
                 <p>
-                  <span lang="en">Sololearn · Sep 2026</span
-                  ><span lang="es">Sololearn · Septiembre 2026</span>
+                  <span lang="en">Sololearn · Sep 2026</span><span lang="es">Sololearn · Septiembre 2026</span>
                 </p>
                 <p class="record-id">ID CC-NRKPRSFC</p>
-                <a
-                  href="https://www.sololearn.com/certificates/CC-NRKPRSFC"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  ><span lang="en">View credential</span
-                  ><span lang="es">Ver credencial</span></a
-                >
+                <a href="https://www.sololearn.com/certificates/CC-NRKPRSFC" target="_blank" rel="noopener noreferrer"><span lang="en">View credential</span><span lang="es">Ver credencial</span></a>
               </li>
               <li>
                 <h4>Scrum Master Certified (SMC)</h4>
                 <p>
-                  <span lang="en">SCRUMstudy · May 2026 · </span
-                  ><span lang="es">SCRUMstudy · Mayo 2026 · </span
-                  ><span lang="en">Expires May 2029</span
-                  ><span lang="es"> Vigencia mayo 2029</span>
+                  <span lang="en">SCRUMstudy · May 2026</span><span lang="es">SCRUMstudy · Mayo 2026</span>
                 </p>
                 <p class="record-id">ID 561348</p>
               </li>
               <li>
                 <h4>Scrum Product Owner Certified (SPOC)</h4>
                 <p>
-                  <span lang="en">SCRUMstudy · May 2026 · </span
-                  ><span lang="es">SCRUMstudy · Mayo 2026 · </span
-                  ><span lang="en">Expires May 2029</span
-                  ><span lang="es"> Vigencia mayo 2029</span>
+                  <span lang="en">SCRUMstudy · May 2026</span><span lang="es">SCRUMstudy · Mayo 2026</span>
                 </p>
                 <p class="record-id">ID 1163139</p>
               </li>
               <li>
                 <h4>Containers &amp; Kubernetes Essentials</h4>
                 <p>
-                  <span lang="en">IBM · Sep 2025</span
-                  ><span lang="es">IBM · Septiembre 2025</span>
+                  <span lang="en">IBM · Sep 2025</span><span lang="es">IBM · Septiembre 2025</span>
                 </p>
               </li>
               <li>
                 <h4>Introduction to Containers, Kubernetes, and OpenShift</h4>
                 <p>
-                  <span lang="en">Cognitive Class · Sep 2025</span
-                  ><span lang="es">Cognitive Class · Septiembre 2025</span>
+                  <span lang="en">Cognitive Class · Sep 2025</span><span lang="es">Cognitive Class · Septiembre 2025</span>
                 </p>
                 <p class="record-id">ID d0d14aceb01447bc851cbb963fa78cd1</p>
               </li>
               <li>
                 <h4>Terraform on IBM Cloud</h4>
                 <p>
-                  <span lang="en">IBM · Jun 2024</span
-                  ><span lang="es">IBM · Junio 2024</span>
+                  <span lang="en">IBM · Jun 2024</span><span lang="es">IBM · Junio 2024</span>
                 </p>
-                <a
-                  href="https://www.credly.com/badges/ab4eb419-09d5-48dd-8f0b-0694d958dee1/public_url"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  ><span lang="en">View credential</span
-                  ><span lang="es">Ver credencial</span></a
-                >
+                <a href="https://www.credly.com/badges/ab4eb419-09d5-48dd-8f0b-0694d958dee1/public_url" target="_blank" rel="noopener noreferrer"><span lang="en">View credential</span><span lang="es">Ver credencial</span></a>
               </li>
               <li>
                 <h4>Kubernetes Fundamentals</h4>
                 <p>
-                  <span lang="en">Datadog · May 2024</span
-                  ><span lang="es">Datadog · Mayo 2024</span>
+                  <span lang="en">Datadog · May 2024</span><span lang="es">Datadog · Mayo 2024</span>
                 </p>
                 <p class="record-id">ID 7db08789-873d-4634-9268-71e836d96b9d</p>
               </li>
               <li>
                 <h4>Monitoring the Kubernetes Platform</h4>
                 <p>
-                  <span lang="en">Datadog · May 2024</span
-                  ><span lang="es">Datadog · Mayo 2024</span>
+                  <span lang="en">Datadog · May 2024</span><span lang="es">Datadog · Mayo 2024</span>
                 </p>
                 <p class="record-id">ID ckllzyh8kb</p>
               </li>
               <li>
                 <h4>Monitoring a Kubernetes Cluster: The Control Plane</h4>
                 <p>
-                  <span lang="en">Datadog · May 2024</span
-                  ><span lang="es">Datadog · Mayo 2024</span>
+                  <span lang="en">Datadog · May 2024</span><span lang="es">Datadog · Mayo 2024</span>
                 </p>
                 <p class="record-id">ID l5fukj44u1</p>
               </li>
               <li>
                 <h4>Progressive Delivery in Kubernetes</h4>
                 <p>
-                  <span lang="en">Datadog · May 2024</span
-                  ><span lang="es">Datadog · Mayo 2024</span>
+                  <span lang="en">Datadog · May 2024</span><span lang="es">Datadog · Mayo 2024</span>
                 </p>
                 <p class="record-id">ID cbwqxgogyl</p>
               </li>
               <li>
                 <h4>Introduction to Monitoring Kubernetes</h4>
                 <p>
-                  <span lang="en">Datadog · May 2024</span
-                  ><span lang="es">Datadog · Mayo 2024</span>
+                  <span lang="en">Datadog · May 2024</span><span lang="es">Datadog · Mayo 2024</span>
                 </p>
                 <p class="record-id">ID fdetximc85</p>
               </li>
             </ul>
-            <details>
-              <summary>
-                <span lang="en"
-                  >Historical credentials and leadership development</span
-                ><span lang="es"
-                  >Certificaciones anteriores y formación en liderazgo</span
-                >
-              </summary>
+            <details class="credential-archive">
+              <summary><span class="archive-copy"><strong><span lang="en">Earlier certifications &amp; leadership courses</span><span lang="es">Certificaciones anteriores y cursos de liderazgo</span></strong><span class="archive-preview"><span lang="en">AWS Cloud Practitioner, SAFe 4 Practitioner, and leadership development at Equifax</span><span lang="es">AWS Cloud Practitioner, SAFe 4 Practitioner y formación en liderazgo en Equifax</span></span></span><span class="archive-action"><span class="archive-show"><span lang="en">View history</span><span lang="es">Ver historial</span></span><span class="archive-hide"><span lang="en">Hide history</span><span lang="es">Ocultar historial</span></span></span></summary>
               <ul class="training-list">
                 <li>
-                  <span lang="en"
-                    >AWS Cloud Practitioner · Aug 2023–Aug 2026 · </span
-                  ><span lang="es"
-                    >AWS Cloud Practitioner · Agosto 2023–agosto 2026 · </span
-                  ><span lang="en">Expired</span
-                  ><span lang="es">Vigencia finalizada</span>
+                  <span lang="en">AWS Cloud Practitioner · Aug 2023</span><span lang="es">AWS Cloud Practitioner · Agosto 2023</span>
                 </li>
                 <li>
-                  <span lang="en"
-                    >SAFe 4 Practitioner · May 2017–Mar 2018 · </span
-                  ><span lang="es"
-                    >SAFe 4 Practitioner · Mayo 2017–marzo 2018 · </span
-                  ><span lang="en">Expired</span
-                  ><span lang="es">Vigencia finalizada</span>
+                  <span lang="en">SAFe 4 Practitioner · May 2017</span><span lang="es">SAFe 4 Practitioner · Mayo 2017</span>
                 </li>
                 <li>
-                  <span lang="en"
-                    >Original SMC award December 2016; renewed May 2026</span
-                  ><span lang="es"
-                    >SMC obtenida en diciembre 2016 y renovada en mayo de
-                    2026</span
-                  >
+                  <span lang="en">Original SMC award December 2016; renewed May 2026</span><span lang="es">SMC obtenida en diciembre 2016 y renovada en mayo de
+                    2026</span>
                 </li>
                 <li>
-                  <span lang="en"
-                    >During Equifax tenure: Gamelearn Pacific; FranklinCovey 7
+                  <span lang="en">During Equifax tenure: Gamelearn Pacific; FranklinCovey 7
                     Habits for Effective Managers; ADEN Managing Leadership
                     Development; Manager Journey; SMART Goals; STAR Behavioral
-                    Interviews. Exact dates unavailable.</span
-                  ><span lang="es"
-                    >Durante mi etapa en Equifax completé formación en
+                    Interviews. Exact dates unavailable.</span><span lang="es">Durante mi etapa en Equifax completé formación en
                     liderazgo: Gamelearn Pacific, FranklinCovey 7 Habits for
                     Effective Managers, ADEN Managing Leadership Development y
                     Manager Journey. También me formé en objetivos SMART y
-                    entrevistas STAR. No conservo las fechas exactas.</span
-                  >
+                    entrevistas STAR. No conservo las fechas exactas.</span>
                 </li>
               </ul>
             </details>
           </div>
           <div>
             <h3>
-              <span lang="en">Education</span
-              ><span lang="es">Formación académica</span>
+              <span lang="en">Education</span><span lang="es">Formación académica</span>
             </h3>
             <ul class="records">
               <li>
-                <span class="date"
-                  ><span lang="en">Sep 2026 - Present</span
-                  ><span lang="es">Sept. 2026 – Actualidad</span></span
-                >
+                <span class="date"><span lang="en">Sep 2026 - Present</span><span lang="es">Sept. 2026 – Actualidad</span></span>
                 <h4>
-                  <span lang="en">Full Stack Developer Program</span
-                  ><span lang="es">Programa de desarrollo full stack</span>
+                  <span lang="en">Full Stack Developer Program</span><span lang="es">Programa de desarrollo full stack</span>
                 </h4>
                 <p>Lyfter</p>
                 <p>
-                  <span lang="en">In progress</span
-                  ><span lang="es">En curso</span>
+                  <span lang="en">In progress</span><span lang="es">En curso</span>
                 </p>
               </li>
               <li>
-                <span class="date"
-                  ><span lang="en">2020 - 2021</span
-                  ><span lang="es">2020 - 2021</span></span
-                >
+                <span class="date"><span lang="en">2020 - 2021</span><span lang="es">2020 - 2021</span></span>
                 <h4>
-                  <span lang="en">Master of Business Administration</span
-                  ><span lang="es">Maestría en Administración de Empresas</span>
+                  <span lang="en">Master of Business Administration</span><span lang="es">Maestría en Administración de Empresas</span>
                 </h4>
                 <p>
-                  <span lang="en">Máster Cumlaude, Málaga, Spain</span
-                  ><span lang="es">Máster Cumlaude, Málaga, España</span>
+                  <span lang="en">Máster Cumlaude, Málaga, Spain</span><span lang="es">Máster Cumlaude, Málaga, España</span>
                 </p>
                 <p>
-                  <span lang="en">Academic recognition; score above 90</span
-                  ><span lang="es"
-                    >Reconocimiento académico por una calificación superior a
-                    90</span
-                  >
+                  <span lang="en">Academic recognition; score above 90</span><span lang="es">Reconocimiento académico por una calificación superior a
+                    90</span>
                 </p>
               </li>
               <li>
-                <span class="date"
-                  ><span lang="en">2020 - 2021</span
-                  ><span lang="es">2020 - 2021</span></span
-                >
+                <span class="date"><span lang="en">2020 - 2021</span><span lang="es">2020 - 2021</span></span>
                 <h4>
-                  <span lang="en">Master of Project Management</span
-                  ><span lang="es">Maestría en Dirección de Proyectos</span>
+                  <span lang="en">Master of Project Management</span><span lang="es">Maestría en Dirección de Proyectos</span>
                 </h4>
                 <p>
-                  <span lang="en">Máster Cumlaude, Málaga, Spain</span
-                  ><span lang="es">Máster Cumlaude, Málaga, España</span>
+                  <span lang="en">Máster Cumlaude, Málaga, Spain</span><span lang="es">Máster Cumlaude, Málaga, España</span>
                 </p>
                 <p>
-                  <span lang="en">Academic recognition; score above 90</span
-                  ><span lang="es"
-                    >Reconocimiento académico por una calificación superior a
-                    90</span
-                  >
+                  <span lang="en">Academic recognition; score above 90</span><span lang="es">Reconocimiento académico por una calificación superior a
+                    90</span>
                 </p>
               </li>
               <li>
-                <span class="date"
-                  ><span lang="en">2007 - 2010</span
-                  ><span lang="es">2007 - 2010</span></span
-                >
+                <span class="date"><span lang="en">2007 - 2010</span><span lang="es">2007 - 2010</span></span>
                 <h4>
-                  <span lang="en">Bachelor of Computer Science</span
-                  ><span lang="es"
-                    >Bachillerato en Ciencias de la Computación</span
-                  >
+                  <span lang="en">Bachelor of Computer Science</span><span lang="es">Bachillerato en Ciencias de la Computación</span>
                 </h4>
                 <p>ULACIT, Costa Rica</p>
               </li>
               <li>
-                <span class="date"
-                  ><span lang="en">2004 - 2006</span
-                  ><span lang="es">2004 - 2006</span></span
-                >
+                <span class="date"><span lang="en">2004 - 2006</span><span lang="es">2004 - 2006</span></span>
                 <h4>
-                  <span lang="en"
-                    >Technical secondary education in programming</span
-                  ><span lang="es"
-                    >Formación técnica secundaria en programación</span
-                  >
+                  <span lang="en">Technical secondary education in programming</span><span lang="es">Formación técnica secundaria en programación</span>
                 </h4>
                 <p>COTEPECOS, Costa Rica</p>
               </li>
             </ul>
-            <h3 style="margin-top: 25px">
+            <h3 class="language-heading">
               <span lang="en">Languages</span><span lang="es">Idiomas</span>
             </h3>
-            <ul>
-                <h4>
-                  <span lang="en"
-                    >Spanish - Native</span
-                  ><span lang="es"
-                    >Español - Nativo</span
-                  >
-                </h4>
-              </ul>
-            <ul>
-                <h4>
-                  <span lang="en"
-                    >English - C2 (Professoinal FLuency)</span
-                  ><span lang="es"
-                    >Ingles - Dominio Proifesional</span
-                  >
-                </h4>
-              </ul>
+            <ul class="records language-records"><li><h4><span lang="en">Spanish</span><span lang="es">Español</span></h4><p><span lang="en">Native</span><span lang="es">Nativo</span></p></li><li><h4><span lang="en">English</span><span lang="es">Inglés</span></h4><p><span lang="en">C2 (Professional Fluency)</span><span lang="es">Dominio profesional</span></p></li></ul>
+            
           </div>
         </div>
       </section>
       <section id="contact" class="contact">
         <div>
           <p class="eyebrow">
-            <span lang="en">Let us connect</span
-            ><span lang="es">Conversemos</span>
+            <span lang="en">Let us connect</span><span lang="es">Conversemos</span>
           </p>
           <h2>
-            <span lang="en">A conversation about your team.</span
-            ><span lang="es">Hablemos de lo que necesita tu equipo.</span>
+            <span lang="en">A conversation about your team.</span><span lang="es">Hablemos de lo que necesita tu equipo.</span>
           </h2>
           <p>
-            <span lang="en"
-              >Open to Scrum Master and Agile delivery roles, and Scrum training
+            <span lang="en">Open to Scrum Master and Agile delivery roles, and Scrum training
               engagements. Based in Costa Rica; available for remote and local
-              opportunities.</span
-            ><span lang="es"
-              >Busco oportunidades como Scrum Master y en gestión ágil de
+              opportunities.</span><span lang="es">Busco oportunidades como Scrum Master y en gestión ágil de
               proyectos. También ofrezco formación Scrum. Vivo en Costa Rica y
-              estoy abierto a trabajar de forma remota o en el país.</span
-            >
+              estoy abierto a trabajar de forma remota o en el país.</span>
           </p>
         </div>
         <div class="contacts">
-          <a class="contact-card" href="mailto:josean.111@gmail.com"
-            ><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24">
+          <a class="contact-card" href="mailto:josean.111@gmail.com"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24">
               <rect x="3" y="5" width="18" height="14" rx="2"></rect>
-              <path d="m3 6 9 7 9-7"></path></svg
-            ><span
-              ><small
-                ><span lang="en">Email</span
-                ><span lang="es">Correo</span></small
-              ><b
-                ><span lang="en">josean.111@gmail.com</span
-                ><span lang="es">josean.111@gmail.com</span></b
-              ></span
-            ></a
-          ><a
-            class="contact-card"
-            href="https://www.linkedin.com/in/jose-azuniga"
-            target="_blank"
-            rel="noopener noreferrer"
-            ><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24">
+              <path d="m3 6 9 7 9-7"></path></svg><span><small><span lang="en">Email</span><span lang="es">Correo</span></small><b><span lang="en">josean.111@gmail.com</span><span lang="es">josean.111@gmail.com</span></b></span></a><a class="contact-card" href="https://www.linkedin.com/in/jose-azuniga" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24">
               <circle cx="12" cy="12" r="10"></circle>
-              <path
-                d="M2 12h20M12 2c6 6 6 14 0 20M12 2c-6 6-6 14 0 20"
-              ></path></svg
-            ><span
-              ><small
-                ><span lang="en">LinkedIn</span
-                ><span lang="es">LinkedIn</span></small
-              ><b
-                ><span lang="en">jose-azuniga</span
-                ><span lang="es">jose-azuniga</span></b
-              ></span
-            ></a
-          ><a
-            class="contact-card"
-            href="https://wa.me/50688975841"
-            target="_blank"
-            rel="noopener noreferrer"
-            ><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24">
+              <path d="M2 12h20M12 2c6 6 6 14 0 20M12 2c-6 6-6 14 0 20"></path></svg><span><small><span lang="en">LinkedIn</span><span lang="es">LinkedIn</span></small><b><span lang="en">jose-azuniga</span><span lang="es">jose-azuniga</span></b></span></a><a class="contact-card" href="https://wa.me/50688975841" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24">
               <circle cx="9" cy="8" r="3"></circle>
-              <path
-                d="M3 21v-3a6 6 0 0 1 12 0v3M16 5a3 3 0 0 1 0 6M20 21v-3a6 6 0 0 0-3-5"
-              ></path></svg
-            ><span
-              ><small
-                ><span lang="en">WhatsApp</span
-                ><span lang="es">WhatsApp</span></small
-              ><b
-                ><span lang="en">+506 8897-5841</span
-                ><span lang="es">+506 8897-5841</span></b
-              ></span
-            ></a
-          ><a
-            class="contact-card"
-            href="https://calendar.app.google/YegybKZoepgHuMCa8"
-            target="_blank"
-            rel="noopener noreferrer"
-            ><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24">
+              <path d="M3 21v-3a6 6 0 0 1 12 0v3M16 5a3 3 0 0 1 0 6M20 21v-3a6 6 0 0 0-3-5"></path></svg><span><small><span lang="en">WhatsApp</span><span lang="es">WhatsApp</span></small><b><span lang="en">+506 8897-5841</span><span lang="es">+506 8897-5841</span></b></span></a><a class="contact-card" href="https://calendar.app.google/YegybKZoepgHuMCa8" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24">
               <rect x="3" y="4" width="18" height="16" rx="3"></rect>
-              <path d="M3 9h18M9 9v11M14 13h4M14 16h3"></path></svg
-            ><span
-              ><small
-                ><span lang="en">Meeting</span
-                ><span lang="es">Agendar una reunión</span></small
-              ><b
-                ><span lang="en">Book a conversation</span
-                ><span lang="es">Elegir un horario</span></b
-              ></span
-            ></a
-          ><a
-            class="contact-card"
-            href="https://github.com/josean111"
-            target="_blank"
-            rel="noopener noreferrer"
-            ><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24">
-              <path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"></path></svg
-            ><span
-              ><small
-                ><span lang="en">GitHub</span
-                ><span lang="es">GitHub</span></small
-              ><b
-                ><span lang="en">josean111</span
-                ><span lang="es">josean111</span></b
-              ></span
-            ></a
-          ><a
-            class="contact-card"
-            href="Jose_Zuniga_CV.pdf"
-            rel="noopener noreferrer"
-            download="Jose_Zuniga_CV.pdf"
-            ><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24">
-              <path
-                d="M12 3 3 8v9l9 5 9-5V8zM3 8l9 5 9-5M12 13v9M8 5l9 5"
-              ></path></svg
-            ><span
-              ><small
-                ><span lang="en">Resume PDF</span
-                ><span lang="es">CV en PDF</span></small
-              ><b
-                ><span lang="en">Download CV</span
-                ><span lang="es">Descargar CV</span></b
-              ></span
-            ></a
-          >
+              <path d="M3 9h18M9 9v11M14 13h4M14 16h3"></path></svg><span><small><span lang="en">Meeting</span><span lang="es">Agendar una reunión</span></small><b><span lang="en">Book a conversation</span><span lang="es">Elegir un horario</span></b></span></a><a class="contact-card" href="https://github.com/josean111" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24">
+              <path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"></path></svg><span><small><span lang="en">GitHub</span><span lang="es">GitHub</span></small><b><span lang="en">josean111</span><span lang="es">josean111</span></b></span></a><a class="contact-card" href="Jose_Zuniga_CV.pdf" rel="noopener noreferrer" download="Jose_Zuniga_CV.pdf"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24">
+              <path d="M12 3 3 8v9l9 5 9-5V8zM3 8l9 5 9-5M12 13v9M8 5l9 5"></path></svg><span><small><span lang="en">Resume PDF</span><span lang="es">CV en PDF</span></small><b><span lang="en">Download CV</span><span lang="es">Descargar CV</span></b></span></a>
         </div>
       </section>
     </main>
     <footer class="wrap footer">
-      <span>© <span id="year">2026</span> Jose Zuniga · Costa Rica</span
-      ><span
-        ><span lang="en">Scrum · Team coaching · AI-assisted delivery</span
-        ><span lang="es">Scrum · Coaching de equipos · IA aplicada</span></span
-      >
+      <span>© <span id="year">2026</span> Jose Zuniga · Costa Rica</span><span><span lang="en">Scrum · Team coaching · AI-assisted delivery</span><span lang="es">Scrum · Coaching de equipos · IA aplicada</span></span>
     </footer>
     <script>
       (function () {
@@ -4136,21 +2996,29 @@
           } catch (e) {}
           links();
         }
-        const courses = [...document.querySelectorAll(".course-list li")],
-          search = document.getElementById("course-search"),
-          count = document.getElementById("course-count");
-        function courseSearch() {
-          if (!search) return;
-          const value = search.value.toLocaleLowerCase().trim();
-          let n = 0;
-          courses.forEach((x) => {
-            x.hidden = !x.textContent.toLocaleLowerCase().includes(value);
-            if (!x.hidden) n++;
-          });
-          count.textContent =
-            b.dataset.language === "es"
-              ? n + (n === 1 ? " curso" : " cursos")
-              : n + " teaching records";
+        const courses = [...document.querySelectorAll(".course-list li")];
+        const search = document.getElementById("course-search");
+        const subject = document.getElementById("course-category");
+        const courseScroll = document.getElementById("course-results");
+        const courseCount = document.getElementById("course-count");
+        const noCourses = document.getElementById("course-empty");
+        const searchKey = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLocaleLowerCase().trim();
+        function courseSearch(resetScroll = false) {
+          const codeOrTitle = searchKey(search.value);
+          const lang = b.dataset.language;
+          search.placeholder = lang === "es" ? search.dataset.placeholderEs : search.dataset.placeholderEn;
+          for (const option of subject.options) option.textContent = option.dataset[lang];
+          let matches = 0;
+          for (const course of courses) {
+            course.hidden = (subject.value !== "all" && course.dataset.courseCategory !== subject.value)
+              || !searchKey(course.textContent).includes(codeOrTitle);
+            if (!course.hidden) matches += 1;
+          }
+          noCourses.hidden = matches > 0;
+          courseCount.textContent = lang === "es"
+            ? matches + " de " + courses.length + " cursos"
+            : matches + " of " + courses.length + " courses";
+          if (resetScroll) courseScroll.scrollTop = 0;
         }
         const projects = [...document.querySelectorAll(".project-card")],
           pc = document.getElementById("project-count");
@@ -4175,7 +3043,8 @@
         document
           .querySelectorAll(".open-detail")
           .forEach((x) => x.addEventListener("click", () => detail("full")));
-        if (search) search.addEventListener("input", courseSearch);
+        search.addEventListener("input", () => courseSearch(true));
+        subject.addEventListener("change", () => courseSearch(true));
         document.querySelectorAll("[data-filter]").forEach((x) =>
           x.addEventListener("click", () => {
             document
@@ -4193,12 +3062,12 @@
         document.querySelectorAll("a[href]").forEach((a) =>
           a.addEventListener("click", () => {
             const h = a.getAttribute("href");
-            if (/#(experience|skills|credentials|teaching)/.test(h))
+            if (/#(experience|skills|credentials)/.test(h))
               detail("full");
           }),
         );
         const hash = location.hash.slice(1);
-        if (["experience", "skills", "credentials", "teaching"].includes(hash))
+        if (["experience", "skills", "credentials"].includes(hash))
           view = "full";
         if (
           hash &&
