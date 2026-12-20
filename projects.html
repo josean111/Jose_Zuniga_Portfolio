@@ -2271,6 +2271,16 @@
     <meta name="twitter:image:alt" content="Jose Zuniga – Agile Delivery, Scrum and Applied AI Portfolio.">
     <style>.project-card.is-linked{outline:3px solid var(--accent);outline-offset:4px;box-shadow:0 0 0 9px rgba(115,226,182,.22)}</style>
     <noscript><style>body[data-view=quick] .project-detail{display:block}</style></noscript>
+    <style>
+        /* Even cards: pinned button + trimmed previews in Quick view; one readable column in Full Detail */
+        .project-card { display: flex; flex-direction: column }
+        .project-card .open-detail { margin-top: auto; align-self: flex-start }
+        .project-card .outcome { margin-bottom: 18px }
+        body[data-view=quick] .project-card .outcome { overflow: hidden }
+        body[data-view=quick] .project-card .intro { display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; -webkit-line-clamp: 3; line-clamp: 3 }
+        body[data-view=quick] .project-card .outcome { display: block; line-height: 1.55; max-height: calc(12px * 1.55 * 5 + 26px); -webkit-mask-image: linear-gradient(#000 calc(100% - 24px), transparent); mask-image: linear-gradient(#000 calc(100% - 24px), transparent) }
+        body[data-view=full] .project-grid { grid-template-columns: 1fr; max-width: 900px; margin-left: auto; margin-right: auto }
+    </style>
 </head>
 
 <body data-language="en" data-view="quick" data-title-en="Jose Zuniga | Scrum and Applied AI Case Studies" data-title-es="Jose Zuniga | Casos de Scrum e IA aplicada"><a class="skip" href="#main"><span lang="en">Skip to content</span><span lang="es">Ir al contenido</span></a>
