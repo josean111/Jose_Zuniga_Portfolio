@@ -2272,14 +2272,22 @@
     <style>.project-card.is-linked{outline:3px solid var(--accent);outline-offset:4px;box-shadow:0 0 0 9px rgba(115,226,182,.22)}</style>
     <noscript><style>body[data-view=quick] .project-detail{display:block}</style></noscript>
     <style>
-        /* Even cards: pinned button + trimmed previews in Quick view; one readable column in Full Detail */
+        /* Identical tiles in Quick view; clicking a tile opens that project full width */
         .project-card { display: flex; flex-direction: column }
-        .project-card .open-detail { margin-top: auto; align-self: flex-start }
-        .project-card .outcome { margin-bottom: 18px }
-        body[data-view=quick] .project-card .outcome { overflow: hidden }
-        body[data-view=quick] .project-card .intro { display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; -webkit-line-clamp: 3; line-clamp: 3 }
-        body[data-view=quick] .project-card .outcome { display: block; line-height: 1.55; max-height: calc(12px * 1.55 * 5 + 26px); -webkit-mask-image: linear-gradient(#000 calc(100% - 24px), transparent); mask-image: linear-gradient(#000 calc(100% - 24px), transparent) }
+        .project-card .open-detail { margin-top: auto; align-self: flex-start; padding-top: 14px }
         body[data-view=full] .project-grid { grid-template-columns: 1fr; max-width: 900px; margin-left: auto; margin-right: auto }
+        body[data-view=quick] .project-grid { grid-template-columns: repeat(3, 1fr) }
+        body[data-view=quick] .project-card:not(.is-open) { padding: 20px }
+        body[data-view=quick] .project-card:not(.is-open) .intro,
+        body[data-view=quick] .project-card:not(.is-open) > :not(.project-meta):not(h2):not(.outcome):not(.open-detail):not(.project-detail) { display: none }
+        body[data-view=quick] .project-card:not(.is-open) h2 { font-size: 17px; line-height: 1.25; height: calc(17px * 1.25 * 3); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden }
+        body[data-view=quick] .project-card:not(.is-open) .outcome { font-size: 12.5px; line-height: 1.5; height: calc(12.5px * 1.5 * 5 + 26px); overflow: hidden; -webkit-mask-image: linear-gradient(#000 calc(100% - 24px), transparent); mask-image: linear-gradient(#000 calc(100% - 24px), transparent) }
+        body[data-view=quick] .project-card:not(.is-open) .project-meta { height: calc(10px * 1.4 * 3); line-height: 1.4; overflow: hidden; align-items: flex-start; margin-bottom: 12px }
+        body[data-view=quick] .project-card:not(.is-open) .open-detail { height: 36px; overflow: hidden }
+        body[data-view=quick] .project-card.is-open { grid-column: 1 / -1 }
+        body[data-view=quick] .project-card.is-open .project-detail { display: block }
+        @media (max-width: 1000px) { body[data-view=quick] .project-grid { grid-template-columns: repeat(2, 1fr) } }
+        @media (max-width: 640px) { body[data-view=quick] .project-grid { grid-template-columns: 1fr } }
     </style>
 </head>
 
@@ -3375,27 +3383,40 @@
             function detail(v) { v = v === 'full' ? 'full' : 'quick'; b.dataset.view = v; document.querySelectorAll('[data-set-view]').forEach(x => x.setAttribute('aria-pressed', String(x.dataset.setView === v))); try { localStorage.setItem('jz-view-v3', v) } catch (e) { } links() }
             const courses = [...document.querySelectorAll('.course-list li')], search = document.getElementById('course-search'), count = document.getElementById('course-count'); function courseSearch() { if (!search) return; const value = search.value.toLocaleLowerCase().trim(); let n = 0; courses.forEach(x => { x.hidden = !x.textContent.toLocaleLowerCase().includes(value); if (!x.hidden) n++ }); count.textContent = b.dataset.language === 'es' ? n + (n === 1 ? ' curso' : ' cursos') : n + ' teaching records' }
             const projects = [...document.querySelectorAll('.project-card')], pc = document.getElementById('project-count'); function projectCount() { if (!pc) return; const n = projects.filter(x => !x.hidden).length; pc.textContent = b.dataset.language === 'es' ? n + (n === 1 ? ' proyecto' : ' proyectos') : n + (n === 1 ? ' project' : ' projects') }
-            document.querySelectorAll('[data-set-language]').forEach(x => x.addEventListener('click', () => lang(x.dataset.setLanguage))); document.querySelectorAll('[data-set-view]').forEach(x => x.addEventListener('click', () => detail(x.dataset.setView))); document.querySelectorAll('.open-detail').forEach(x => x.addEventListener('click', () => detail('full'))); if (search) search.addEventListener('input', courseSearch);
+            document.querySelectorAll('[data-set-language]').forEach(x => x.addEventListener('click', () => lang(x.dataset.setLanguage))); document.querySelectorAll('[data-set-view]').forEach(x => x.addEventListener('click', () => detail(x.dataset.setView))); document.querySelectorAll('.open-detail').forEach(x => x.addEventListener('click', () => toggleCard(x.closest('.project-card')))); if (search) search.addEventListener('input', courseSearch);
             document.querySelectorAll('[data-filter]').forEach(x => x.addEventListener('click', () => { document.querySelectorAll('[data-filter]').forEach(y => y.setAttribute('aria-pressed', String(x === y))); projects.forEach(p => p.hidden = x.dataset.filter !== 'all' && p.dataset.category !== x.dataset.filter); projectCount() }));
             document.querySelectorAll('a[href]').forEach(a => a.addEventListener('click', () => { const h = a.getAttribute('href'); if (/#(experience|skills|credentials|teaching)/.test(h)) detail('full') }));
-            const hash = location.hash.slice(1); if (['experience', 'skills', 'credentials', 'teaching'].includes(hash)) view = 'full'; if (hash && document.getElementById(hash)?.classList.contains('project-card')) view = 'full'; detail(view); lang(language); projectCount(); const yr = document.getElementById('year'); if (yr) yr.textContent = String(new Date().getFullYear());
+            const hash = location.hash.slice(1); if (['experience', 'skills', 'credentials', 'teaching'].includes(hash)) view = 'full'; detail(view); lang(language); projectCount(); const yr = document.getElementById('year'); if (yr) yr.textContent = String(new Date().getFullYear());
 
             // Deep links: #id, or ?project=id if the fragment was dropped
             let timers = [];
             const stop = () => { timers.forEach(clearTimeout); timers = [] };
             ['wheel', 'touchstart', 'pointerdown', 'keydown'].forEach(t => addEventListener(t, stop, { passive: true }));
+            function place(card) {
+                const top = document.querySelector('.top'), pos = top && getComputedStyle(top).position;
+                document.documentElement.style.scrollPaddingTop = (/sticky|fixed/.test(pos) ? top.offsetHeight + 16 : 16) + 'px';
+                card.scrollIntoView({ behavior: 'instant', block: 'start' });
+            }
+            function setOpen(c, on) {
+                c.classList.toggle('is-open', on);
+                const btn = c.querySelector('.open-detail'); if (!btn) return;
+                btn.setAttribute('aria-expanded', String(on));
+                const t = btn.lastChild; if (t && t.nodeType === 3) t.textContent = on ? ' \u2212' : ' +';
+            }
+            function toggleCard(c, force, quiet) {
+                const on = force === undefined ? !c.classList.contains('is-open') : force;
+                projects.forEach(p => { if (p !== c) setOpen(p, false) });
+                setOpen(c, on);
+                if (on && !quiet) requestAnimationFrame(() => place(c));
+            }
             function linked() {
                 const h = location.hash.slice(1), id = h || new URLSearchParams(location.search).get('project');
                 const card = projects.find(p => p.id === id);
                 stop(); projects.forEach(p => p.classList.toggle('is-linked', p === card));
                 if (!card) return;
                 document.querySelector('[data-filter="all"]').click();
-                detail('full');
-                const go = () => {
-                    const top = document.querySelector('.top'), pos = top && getComputedStyle(top).position;
-                    document.documentElement.style.scrollPaddingTop = (/sticky|fixed/.test(pos) ? top.offsetHeight + 16 : 16) + 'px';
-                    card.scrollIntoView({ behavior: 'instant', block: 'start' });
-                };
+                toggleCard(card, true, true);
+                const go = () => place(card);
                 requestAnimationFrame(() => requestAnimationFrame(go));
                 timers = [150, 500, 1200].map(ms => setTimeout(go, ms));
                 if (document.readyState !== 'complete') addEventListener('load', () => { if (timers.length) go() }, { once: true });
